@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+.agents/
+.system_generated/
+*.log
+
+# Data & Output (Do not commit generated dataset files)
+data/
+logs/
+models/
+reconstructed_views/
+
+# Streamlit
+.streamlit/

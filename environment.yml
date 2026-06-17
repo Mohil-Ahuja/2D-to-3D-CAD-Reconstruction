@@ -1,0 +1,19 @@
+name: drawing2part
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - cpuonly
+  - matplotlib
+  - numpy
+  - pillow
+  - pytest
+  - pip
+  - pip:
+    - build123d
+    - streamlit
+    - cadquery
