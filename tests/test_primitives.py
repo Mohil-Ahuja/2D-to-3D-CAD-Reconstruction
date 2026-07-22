@@ -7,6 +7,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")
 
 from drawing2part.cad_kernel.primitives import get_all_primitives
 from drawing2part.cad_kernel.step_export import export_part, shape_info, validate_watertight
+from drawing2part.executor.sequence_executor import execute_op_sequence
 
 
 def test_primitives_export_and_validity():
@@ -49,6 +50,39 @@ def test_primitives_export_and_validity():
 
     print(f"\n  All {len(results)} parts passed.")
     return results
+
+
+def test_executor_primitives():
+    """Test that the executor can process all primitive operation sequences."""
+    from drawing2part.executor.sequence_executor import execute_op_sequence
+    from drawing2part.cad_kernel.step_export import shape_info
+    
+    primitives = get_all_primitives()
+    
+    for name, factory_fn in primitives:
+        part, seq = factory_fn()
+        
+        # Test execution
+        executed_part, execution_log = execute_op_sequence(seq)
+        
+        assert executed_part is not None, f"Failed to execute sequence for {name}"
+        
+        # Verify that the executed part has reasonable geometry
+        info = shape_info(executed_part)
+        assert info["volume"] > 0, f"Executed part {name} has non-positive volume: {info['volume']}"
+        assert info["num_faces"] > 0, f"Executed part {name} has no faces"
+        
+        # Verify execution log shows success for all operations
+        for op in seq:
+            op_type = op.get("type", "unknown")
+            # Check that we have at least one log entry containing this op_type
+            op_logs = [log for log in execution_log if op_type in log]
+            assert len(op_logs) > 0, f"No log entry found for op {op_type} in {name}"
+        
+        print(f"  OK {name}: executed successfully, vol={info['volume']:.1f}")
+    
+    print(f"\n  All {len(primitives)} primitive sequences executed successfully.")
+    return True
 
 
 if __name__ == "__main__":

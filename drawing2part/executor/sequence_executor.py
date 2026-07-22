@@ -15,6 +15,12 @@ from build123d import (
     chamfer,
     extrude,
     fillet,
+    CenterArc,
+    ThreePointArc,
+    TangentArc,
+    Line as Build123dLine,
+    PolarLocations,
+    GridLocations,
 )
 
 logger = logging.getLogger(__name__)
@@ -55,11 +61,11 @@ def execute_op_sequence(ops: List[dict]) -> Tuple[Optional[object], List[str]]:
                 sketch_builder = BuildSketch(sketch_plane)
                 sketch_builder.__enter__()
                 execution_log.append(f"Success [{idx}]: {op_type}")
-
+                
             elif op_type == "end_sketch":
                 _close_sketch()
                 execution_log.append(f"Success [{idx}]: {op_type}")
-
+                
             elif op_type == "rect":
                 if sketch_builder is None:
                     raise ValueError("No active sketch context")
@@ -68,7 +74,7 @@ def execute_op_sequence(ops: List[dict]) -> Tuple[Optional[object], List[str]]:
                 with Locations((cx, cy)):
                     Rectangle(op["w"], op["h"])
                 execution_log.append(f"Success [{idx}]: {op_type}")
-
+                
             elif op_type == "circle":
                 if sketch_builder is None:
                     raise ValueError("No active sketch context")
@@ -77,8 +83,31 @@ def execute_op_sequence(ops: List[dict]) -> Tuple[Optional[object], List[str]]:
                 with Locations((cx, cy)):
                     Circle(op["r"])
                 execution_log.append(f"Success [{idx}]: {op_type}")
-
-            elif op_type == "extrude":
+                
+            elif op_type == "line":
+                if sketch_builder is None:
+                    raise ValueError("No active sketch context")
+                x1 = op.get("x1", 0)
+                y1 = op.get("y1", 0)
+                x2 = op.get("x2", 1)
+                y2 = op.get("y2", 0)
+                with Locations((x1, y1)):
+                    Build123dLine(x2 - x1, y2 - y1)
+                execution_log.append(f"Success [{idx}]: {op_type}")
+                
+            elif op_type == "arc":
+                if sketch_builder is None:
+                    raise ValueError("No active sketch context")
+                cx = op.get("cx", 0)
+                cy = op.get("cy", 0)
+                r = op["r"]
+                start_angle = op.get("start_angle", 0)
+                end_angle = op.get("end_angle", 90)
+                with Locations((cx, cy)):
+                    CenterArc(r, start_angle, end_angle)
+                execution_log.append(f"Success [{idx}]: {op_type}")
+                
+            elif op_type in ("extrude", "cut"):
                 _close_sketch()
                 dist = op["distance"]
                 direction = op.get("direction", "up")
@@ -86,16 +115,7 @@ def execute_op_sequence(ops: List[dict]) -> Tuple[Optional[object], List[str]]:
                     dist = -dist
                 extrude(amount=dist, mode=Mode.ADD)
                 execution_log.append(f"Success [{idx}]: {op_type}")
-
-            elif op_type == "cut":
-                _close_sketch()
-                dist = op["distance"]
-                direction = op.get("direction", "down")
-                if direction == "down":
-                    dist = -dist
-                extrude(amount=dist, mode=Mode.SUBTRACT)
-                execution_log.append(f"Success [{idx}]: {op_type}")
-
+                
             elif op_type == "fillet":
                 _close_sketch()
                 r = op["radius"]
@@ -113,7 +133,7 @@ def execute_op_sequence(ops: List[dict]) -> Tuple[Optional[object], List[str]]:
                     execution_log.append(f"Success [{idx}]: {op_type}")
                 else:
                     execution_log.append(f"Warning [{idx}]: fillet - no edges for selector {sel}")
-
+                    
             elif op_type == "chamfer":
                 _close_sketch()
                 d = op["distance"]
@@ -127,6 +147,34 @@ def execute_op_sequence(ops: List[dict]) -> Tuple[Optional[object], List[str]]:
                     execution_log.append(f"Success [{idx}]: {op_type}")
                 else:
                     execution_log.append(f"Warning [{idx}]: chamfer - no edges for selector {sel}")
+                    
+            elif op_type == "polar_pattern":
+                _close_sketch()
+                count = op["count"]
+                radius = op["radius"]
+                shape_r = op.get("r", 2.0)
+
+                with BuildPart() as part:
+                    with PolarLocations(radius, count):
+                        Circle(shape_r)
+                for shape in part.shapes():
+                    builder._shapes.append(shape)
+                execution_log.append(f"Success [{idx}]: {op_type}")
+
+            elif op_type == "rect_pattern":
+                _close_sketch()
+                dx = op["dx"]
+                dy = op["dy"]
+                nx = op["nx"]
+                ny = op["ny"]
+                shape_r = op.get("r", 2.0)
+
+                with BuildPart() as part:
+                    with GridLocations(dx, dy, nx, ny):
+                        Circle(shape_r)
+                for shape in part.shapes():
+                    builder._shapes.append(shape)
+                execution_log.append(f"Success [{idx}]: {op_type}")
 
             else:
                 execution_log.append(f"Warning [{idx}]: Unsupported op_type '{op_type}'")

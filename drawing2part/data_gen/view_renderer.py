@@ -245,5 +245,88 @@ def render_views(part, output_dir: str, part_name: str,
     """
     Render orthographic views using build123d's native edge API and Pillow.
     """
-    return render_views_fallback(part, output_dir, part_name, image_size)
+    paths = render_views_fallback(part, output_dir, part_name, image_size)
+    
+    # Add dimension annotations
+    if "front" in paths:
+        _add_dimension_annotations(part, paths["front"], part_name, "front")
+    if "top" in paths:
+        _add_dimension_annotations(part, paths["top"], part_name, "top")
+    if "right" in paths:
+        _add_dimension_annotations(part, paths["right"], part_name, "right")
+    
+    return paths
+
+
+def _add_dimension_annotations(part, image_path: str, part_name: str, view_name: str):
+    """Add dimension annotations to rendered views."""
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+        
+        # Open the image
+        img = Image.open(image_path).convert("RGB")
+        draw = ImageDraw.Draw(img)
+        
+        # Get bounding box
+        from OCP.Bnd import Bnd_Box
+        from OCP.BRepBndLib import BRepBndLib
+        
+        shape = part.wrapped if hasattr(part, "wrapped") else part
+        bbox = Bnd_Box()
+        BRepBndLib.Add_s(shape, bbox)
+        xmin, ymin, zmin, xmax, ymax, zmax = bbox.Get()
+        
+        # Calculate center
+        width = xmax - xmin
+        height = ymax - ymin
+        depth = zmax - zmin
+        center_x = (xmin + xmax) / 2
+        center_y = (ymin + ymax) / 2
+        
+        # Try to load a font (fallback to default if not available)
+        try:
+            font = ImageFont.truetype("arial.ttf", 20)
+        except:
+            try:
+                font = ImageFont.truetype("Arial.ttf", 20)
+            except:
+                font = ImageFont.load_default()
+        
+        # Add overall dimensions annotation
+        dimensions_text = f"W:{width:.1f} H:{height:.1f} D:{depth:.1f}mm"
+        draw.text((10, 10), dimensions_text, fill=(255, 255, 255), font=font)
+        
+        # Save modified image
+        img.save(image_path)
+        
+    except Exception:
+        # If annotation fails, just keep the original image
+        pass
+
+
+def get_part_dimensions(part):
+    """Get bounding box dimensions of a part."""
+    try:
+        from OCP.Bnd import Bnd_Box
+        from OCP.BRepBndLib import BRepBndLib
+        
+        shape = part.wrapped if hasattr(part, "wrapped") else part
+        bbox = Bnd_Box()
+        BRepBndLib.Add_s(shape, bbox)
+        
+        xmin, ymin, zmin, xmax, ymax, zmax = bbox.Get()
+        
+        return {
+            "width": xmax - xmin,
+            "height": ymax - ymin,
+            "depth": zmax - zmin,
+            "x_min": xmin,
+            "y_min": ymin,
+            "z_min": zmin,
+            "x_max": xmax,
+            "y_max": ymax,
+            "z_max": zmax
+        }
+    except Exception:
+        return {"width": 0, "height": 0, "depth": 0, "x_min": 0, "y_min": 0, "z_min": 0, "x_max": 0, "y_max": 0, "z_max": 0}
 

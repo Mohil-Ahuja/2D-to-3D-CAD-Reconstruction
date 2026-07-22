@@ -10,6 +10,19 @@ from torch.utils.data import Dataset
 import torchvision.transforms as transforms
 
 
+def _get_split_parts(data_dir: str, split: str) -> list:
+    """Get list of part IDs for a given split from saved split files."""
+    split_dir = os.path.join(data_dir, "splits")
+    split_file = os.path.join(split_dir, f"{split}.txt")
+    
+    if os.path.exists(split_file):
+        with open(split_file, 'r') as f:
+            parts = [line.strip() for line in f if line.strip()]
+        return parts
+    else:
+        raise FileNotFoundError(f"Split file not found: {split_file}")
+
+
 class Drawing2PartDataset(Dataset):
     def __init__(self, data_dir: str, split: str = "train", transform=None):
         """
@@ -22,25 +35,18 @@ class Drawing2PartDataset(Dataset):
         self.seq_dir = os.path.join(data_dir, "sequences")
         self.views_dir = os.path.join(data_dir, "views")
         
-        # In a real setup, you'd load a split file (e.g. data/splits/train.txt)
-        # For this prototype, we'll just scan the sequences dir and hash the ID 
-        # to deterministically assign to train/val/test (80/10/10)
-        # Filter to only load actual generated part files (starting with 'part_')
-        all_files = sorted([f for f in os.listdir(self.seq_dir) if f.endswith(".json") and f.startswith("part_")])
+        # Load parts for this split from saved split files
+        split_parts = _get_split_parts(data_dir, split)
         
+        # Build sample list from split parts
         self.samples = []
-        for f in all_files:
-            part_id = f.replace(".json", "")
-            # Simple hash-based split
-            h = hash(part_id) % 10
-            
-            if split == "train" and h < 8:
-                self.samples.append(f)
-            elif split == "val" and h == 8:
-                self.samples.append(f)
-            elif split == "test" and h == 9:
-                self.samples.append(f)
-
+        for part_id in split_parts:
+            filename = f"{part_id}.json"
+            if os.path.exists(os.path.join(self.seq_dir, filename)):
+                self.samples.append(filename)
+            else:
+                print(f"Warning: Split file contains part {part_id} which does not exist in {self.seq_dir}")
+        
         # Default transforms if none provided (convert to tensor, normalize)
         if transform is None:
             self.transform = transforms.Compose([
@@ -77,11 +83,8 @@ class Drawing2PartDataset(Dataset):
                 img = self.transform(img)
             views[view_name] = img
             
-        # Stack views into shape [3, 1, 256, 256] -> [3, 256, 256]
-        # Actually, let's keep them separate or stack as channels [3, H, W]
-        # Stacking as channels is common if using a single CNN, but if using 
-        # separate encoders, keeping them as [3, 1, H, W] is better.
-        # We will stack along the channel dimension for simplicity:
+        # Stack views to [3, 1, 256, 256] - keep as separate views with single channel
+        # Using torch.cat like in run_inference.py for consistency
         stacked_views = torch.cat([views["front"], views["top"], views["right"]], dim=0)
 
         # tokens to tensor
@@ -102,7 +105,7 @@ def collate_fn(batch):
     from drawing2part.data_gen.op_vocabulary import SPECIAL_TOKENS
     
     part_ids = [item["part_id"] for item in batch]
-    views = torch.stack([item["views"] for item in batch])
+    views = torch.stack([item["views"] for item in batch])  # Shape: [batch, 3, 1, 256, 256]
     
     tokens = [item["tokens"] for item in batch]
     # pad_sequence requires a list of tensors

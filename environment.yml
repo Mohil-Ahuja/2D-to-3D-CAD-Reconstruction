@@ -17,3 +17,5 @@ dependencies:
     - build123d
     - streamlit
     - cadquery
+    - tensorboard
+    - tensorflow>=2.13.0
