@@ -1,0 +1,140 @@
+{
+  "part_id": "part_000700",
+  "template": "stepped_shaft",
+  "geometry": {
+    "volume": 4934.4116,
+    "surface_area": 1877.5414,
+    "num_faces": 5,
+    "num_edges": 12,
+    "num_vertices": 24
+  },
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": 0,
+      "cy": 0,
+      "r": 7.8
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 18.7,
+      "direction": "up"
+    },
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        18.7
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": 0,
+      "cy": 0,
+      "r": 4.7
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 19.6,
+      "direction": "up"
+    }
+  ],
+  "tokens": [
+    1,
+    3,
+    15,
+    143,
+    143,
+    143,
+    0,
+    0,
+    0,
+    0,
+    6,
+    143,
+    143,
+    34,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    62,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    15,
+    143,
+    143,
+    190,
+    0,
+    0,
+    0,
+    0,
+    6,
+    143,
+    143,
+    27,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    65,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "views": {
+    "front": "part_000700_front.png",
+    "top": "part_000700_top.png",
+    "right": "part_000700_right.png"
+  }
+}

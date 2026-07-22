@@ -1,0 +1,199 @@
+{
+  "part_id": "part_000209",
+  "template": "stepped_shaft",
+  "geometry": {
+    "volume": 20136.5596,
+    "surface_area": 5242.0615,
+    "num_faces": 7,
+    "num_edges": 18,
+    "num_vertices": 36
+  },
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        0.0
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": 0,
+      "cy": 0,
+      "r": 11.4
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 29.6,
+      "direction": "up"
+    },
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        29.6
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": 0,
+      "cy": 0,
+      "r": 8.2
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 26.0,
+      "direction": "up"
+    },
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        55.6
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": 0,
+      "cy": 0,
+      "r": 5.3
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 29.0,
+      "direction": "up"
+    }
+  ],
+  "tokens": [
+    1,
+    3,
+    15,
+    143,
+    143,
+    143,
+    0,
+    0,
+    0,
+    0,
+    6,
+    143,
+    143,
+    44,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    90,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    15,
+    143,
+    143,
+    218,
+    0,
+    0,
+    0,
+    0,
+    6,
+    143,
+    143,
+    35,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    81,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    15,
+    143,
+    143,
+    270,
+    0,
+    0,
+    0,
+    0,
+    6,
+    143,
+    143,
+    28,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    89,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "views": {
+    "front": "part_000209_front.png",
+    "top": "part_000209_top.png",
+    "right": "part_000209_right.png"
+  }
+}

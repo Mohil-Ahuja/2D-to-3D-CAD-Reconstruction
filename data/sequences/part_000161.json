@@ -1,0 +1,162 @@
+{
+  "part_id": "part_000161",
+  "template": "flange_plate",
+  "geometry": {
+    "volume": 20722.4666,
+    "surface_area": 9226.5435,
+    "num_faces": 9,
+    "num_edges": 42,
+    "num_vertices": 84
+  },
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        -2.9
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": 0,
+      "cy": 0,
+      "r": 35.4
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 5.8,
+      "direction": "up"
+    },
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        2.9
+      ]
+    },
+    {
+      "type": "polar_pattern",
+      "count": 5,
+      "axis": "Z",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 31.0,
+      "shape": "circle",
+      "r": 2.5
+    },
+    {
+      "type": "circle",
+      "cx": 0,
+      "cy": 0,
+      "r": 9.2
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "cut",
+      "distance": 5.8,
+      "direction": "down"
+    }
+  ],
+  "tokens": [
+    1,
+    3,
+    15,
+    143,
+    143,
+    135,
+    0,
+    0,
+    0,
+    0,
+    6,
+    143,
+    143,
+    105,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    29,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    15,
+    143,
+    143,
+    150,
+    0,
+    0,
+    0,
+    0,
+    13,
+    68,
+    94,
+    21,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    143,
+    143,
+    38,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    29,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "views": {
+    "front": "part_000161_front.png",
+    "top": "part_000161_top.png",
+    "right": "part_000161_right.png"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "part_id": "part_000972",
+  "template": "filleted_bracket",
+  "geometry": {
+    "volume": 8055.5221,
+    "surface_area": 3097.7061,
+    "num_faces": 13,
+    "num_edges": 66,
+    "num_vertices": 132
+  },
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        -5.0
+      ]
+    },
+    {
+      "type": "rect",
+      "cx": 0,
+      "cy": 0,
+      "w": 42.5,
+      "h": 20.1
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 10.0,
+      "direction": "up"
+    },
+    {
+      "type": "fillet",
+      "radius": 5.0,
+      "edge_selector": "Z_axes"
+    },
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        5.0
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": 0.7,
+      "cy": 0.7,
+      "r": 1.7
+    },
+    {
+      "type": "circle",
+      "cx": 6.3,
+      "cy": -1.5,
+      "r": 1.7
+    },
+    {
+      "type": "circle",
+      "cx": -3.4,
+      "cy": 1.0,
+      "r": 1.7
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "cut",
+      "distance": 10.0,
+      "direction": "down"
+    }
+  ],
+  "tokens": [
+    1,
+    3,
+    15,
+    143,
+    143,
+    130,
+    0,
+    0,
+    0,
+    0,
+    5,
+    143,
+    143,
+    123,
+    66,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    40,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    27,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    15,
+    143,
+    143,
+    155,
+    0,
+    0,
+    0,
+    0,
+    6,
+    144,
+    144,
+    19,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    159,
+    139,
+    19,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    134,
+    145,
+    19,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    40,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "views": {
+    "front": "part_000972_front.png",
+    "top": "part_000972_top.png",
+    "right": "part_000972_right.png"
+  }
+}

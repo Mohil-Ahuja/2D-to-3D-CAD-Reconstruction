@@ -1,0 +1,96 @@
+{
+  "part_id": "part_000797",
+  "template": "chamfered_block",
+  "geometry": {
+    "volume": 4175.82,
+    "surface_area": 1676.4951,
+    "num_faces": 10,
+    "num_edges": 48,
+    "num_vertices": 96
+  },
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        -4.5
+      ]
+    },
+    {
+      "type": "rect",
+      "cx": 0,
+      "cy": 0,
+      "w": 27.7,
+      "h": 17.4
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 9.0,
+      "direction": "up"
+    },
+    {
+      "type": "chamfer",
+      "distance": 3.0,
+      "edge_selector": "Z_axes"
+    }
+  ],
+  "tokens": [
+    1,
+    3,
+    15,
+    143,
+    143,
+    131,
+    0,
+    0,
+    0,
+    0,
+    5,
+    143,
+    143,
+    85,
+    59,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    38,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    22,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "views": {
+    "front": "part_000797_front.png",
+    "top": "part_000797_top.png",
+    "right": "part_000797_right.png"
+  }
+}

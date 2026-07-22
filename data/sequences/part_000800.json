@@ -1,0 +1,142 @@
+{
+  "part_id": "part_000800",
+  "template": "pocket_block",
+  "geometry": {
+    "volume": 14884.742,
+    "surface_area": 4423.9,
+    "num_faces": 11,
+    "num_edges": 48,
+    "num_vertices": 96
+  },
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        -7.4
+      ]
+    },
+    {
+      "type": "rect",
+      "cx": 0,
+      "cy": 0,
+      "w": 46.9,
+      "h": 22.6
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 14.8,
+      "direction": "up"
+    },
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        7.4
+      ]
+    },
+    {
+      "type": "rect",
+      "cx": -11.1,
+      "cy": -4.1,
+      "w": 20.6,
+      "h": 9.5
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "cut",
+      "distance": 4.1,
+      "direction": "down"
+    }
+  ],
+  "tokens": [
+    1,
+    3,
+    15,
+    143,
+    143,
+    124,
+    0,
+    0,
+    0,
+    0,
+    5,
+    143,
+    143,
+    135,
+    72,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    52,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    15,
+    143,
+    143,
+    161,
+    0,
+    0,
+    0,
+    0,
+    5,
+    114,
+    132,
+    67,
+    39,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    25,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "views": {
+    "front": "part_000800_front.png",
+    "top": "part_000800_top.png",
+    "right": "part_000800_right.png"
+  }
+}

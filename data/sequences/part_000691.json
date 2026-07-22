@@ -1,0 +1,96 @@
+{
+  "part_id": "part_000691",
+  "template": "filleted_bracket",
+  "geometry": {
+    "volume": 22436.8,
+    "surface_area": 5231.0423,
+    "num_faces": 10,
+    "num_edges": 48,
+    "num_vertices": 96
+  },
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        -7.55
+      ]
+    },
+    {
+      "type": "rect",
+      "cx": 0,
+      "cy": 0,
+      "w": 39.5,
+      "h": 37.8
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 15.1,
+      "direction": "up"
+    },
+    {
+      "type": "fillet",
+      "radius": 2.9,
+      "edge_selector": "Z_axes"
+    }
+  ],
+  "tokens": [
+    1,
+    3,
+    15,
+    143,
+    143,
+    123,
+    0,
+    0,
+    0,
+    0,
+    5,
+    143,
+    143,
+    116,
+    111,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    53,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    22,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "views": {
+    "front": "part_000691_front.png",
+    "top": "part_000691_top.png",
+    "right": "part_000691_right.png"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "part_id": "part_000445",
+  "template": "boss_plate",
+  "geometry": {
+    "volume": 8867.4664,
+    "surface_area": 5650.1373,
+    "num_faces": 10,
+    "num_edges": 36,
+    "num_vertices": 72
+  },
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        -1.5
+      ]
+    },
+    {
+      "type": "rect",
+      "cx": 0,
+      "cy": 0,
+      "w": 54.7,
+      "h": 39.6
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 3.0,
+      "direction": "up"
+    },
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        1.5
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": 17.5,
+      "cy": 4.2,
+      "r": 6.3
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 9.5,
+      "direction": "up"
+    },
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        1.5
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": -6.8,
+      "cy": 9.6,
+      "r": 6.3
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 9.5,
+      "direction": "up"
+    }
+  ],
+  "tokens": [
+    1,
+    3,
+    15,
+    143,
+    143,
+    139,
+    0,
+    0,
+    0,
+    0,
+    5,
+    143,
+    143,
+    155,
+    116,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    22,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    15,
+    143,
+    143,
+    146,
+    0,
+    0,
+    0,
+    0,
+    6,
+    187,
+    153,
+    31,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    39,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    15,
+    143,
+    143,
+    146,
+    0,
+    0,
+    0,
+    0,
+    6,
+    125,
+    167,
+    31,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    39,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "views": {
+    "front": "part_000445_front.png",
+    "top": "part_000445_top.png",
+    "right": "part_000445_right.png"
+  }
+}

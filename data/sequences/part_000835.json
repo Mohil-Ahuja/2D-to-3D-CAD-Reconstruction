@@ -1,0 +1,141 @@
+{
+  "part_id": "part_000835",
+  "template": "boss_plate",
+  "geometry": {
+    "volume": 6833.688,
+    "surface_area": 2952.6743,
+    "num_faces": 8,
+    "num_edges": 30,
+    "num_vertices": 60
+  },
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        -3.25
+      ]
+    },
+    {
+      "type": "rect",
+      "cx": 0,
+      "cy": 0,
+      "w": 38.0,
+      "h": 23.0
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 6.5,
+      "direction": "up"
+    },
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        3.25
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": 9.7,
+      "cy": -0.5,
+      "r": 5.6
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 11.7,
+      "direction": "up"
+    }
+  ],
+  "tokens": [
+    1,
+    3,
+    15,
+    143,
+    143,
+    134,
+    0,
+    0,
+    0,
+    0,
+    5,
+    143,
+    143,
+    112,
+    73,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    31,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    15,
+    143,
+    143,
+    151,
+    0,
+    0,
+    0,
+    0,
+    6,
+    167,
+    141,
+    29,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    44,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "views": {
+    "front": "part_000835_front.png",
+    "top": "part_000835_top.png",
+    "right": "part_000835_right.png"
+  }
+}

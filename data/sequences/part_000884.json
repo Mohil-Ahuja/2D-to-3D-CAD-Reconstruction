@@ -1,0 +1,156 @@
+{
+  "part_id": "part_000884",
+  "template": "block_holes",
+  "geometry": {
+    "volume": 7617.1597,
+    "surface_area": 2676.4594,
+    "num_faces": 8,
+    "num_edges": 36,
+    "num_vertices": 72
+  },
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        -7.0
+      ]
+    },
+    {
+      "type": "rect",
+      "cx": 0.0,
+      "cy": 0.0,
+      "w": 24.7,
+      "h": 22.6
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 14.0,
+      "direction": "up"
+    },
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        7.0
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": -2.9,
+      "cy": 5.9,
+      "r": 1.5
+    },
+    {
+      "type": "circle",
+      "cx": 5.4,
+      "cy": 7.6,
+      "r": 1.5
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "cut",
+      "distance": 14.0,
+      "direction": "down"
+    }
+  ],
+  "tokens": [
+    1,
+    3,
+    15,
+    143,
+    143,
+    125,
+    0,
+    0,
+    0,
+    0,
+    5,
+    143,
+    143,
+    78,
+    72,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    50,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    15,
+    143,
+    143,
+    160,
+    0,
+    0,
+    0,
+    0,
+    6,
+    135,
+    158,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    156,
+    162,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    50,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "views": {
+    "front": "part_000884_front.png",
+    "top": "part_000884_top.png",
+    "right": "part_000884_right.png"
+  }
+}

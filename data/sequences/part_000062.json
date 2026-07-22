@@ -1,0 +1,170 @@
+{
+  "part_id": "part_000062",
+  "template": "filleted_bracket",
+  "geometry": {
+    "volume": 16522.8608,
+    "surface_area": 4594.9707,
+    "num_faces": 12,
+    "num_edges": 60,
+    "num_vertices": 120
+  },
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        -7.55
+      ]
+    },
+    {
+      "type": "rect",
+      "cx": 0,
+      "cy": 0,
+      "w": 48.5,
+      "h": 24.0
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 15.1,
+      "direction": "up"
+    },
+    {
+      "type": "fillet",
+      "radius": 7.0,
+      "edge_selector": "Z_axes"
+    },
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        7.55
+      ]
+    },
+    {
+      "type": "circle",
+      "cx": 9.9,
+      "cy": 0.4,
+      "r": 2.1
+    },
+    {
+      "type": "circle",
+      "cx": -10.7,
+      "cy": 1.8,
+      "r": 2.1
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "cut",
+      "distance": 15.1,
+      "direction": "down"
+    }
+  ],
+  "tokens": [
+    1,
+    3,
+    15,
+    143,
+    143,
+    123,
+    0,
+    0,
+    0,
+    0,
+    5,
+    143,
+    143,
+    139,
+    76,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    53,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    32,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    15,
+    143,
+    143,
+    162,
+    0,
+    0,
+    0,
+    0,
+    6,
+    168,
+    144,
+    20,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    115,
+    147,
+    20,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    53,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "views": {
+    "front": "part_000062_front.png",
+    "top": "part_000062_top.png",
+    "right": "part_000062_right.png"
+  }
+}

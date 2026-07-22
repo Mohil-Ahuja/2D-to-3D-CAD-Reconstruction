@@ -1,0 +1,43 @@
+{
+  "name": "l_bracket",
+  "ops": [
+    {
+      "type": "new_sketch",
+      "plane": "XY",
+      "origin": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "rect",
+      "cx": 15.0,
+      "cy": 5.0,
+      "w": 30.0,
+      "h": 10.0
+    },
+    {
+      "type": "rect",
+      "cx": 5.0,
+      "cy": 20.0,
+      "w": 10.0,
+      "h": 40.0
+    },
+    {
+      "type": "end_sketch"
+    },
+    {
+      "type": "extrude",
+      "distance": 10.0,
+      "direction": "up"
+    }
+  ],
+  "geometry": {
+    "volume": 6000.0,
+    "surface_area": 2600.0,
+    "num_faces": 8,
+    "num_edges": 36,
+    "num_vertices": 72
+  }
+}

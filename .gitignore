@@ -13,11 +13,11 @@ __pycache__/
 .system_generated/
 *.log
 
-# Data & Output (Do not commit generated dataset files)
-data/
-logs/
-models/
-reconstructed_views/
+# # Data & Output (Do not commit generated dataset files)
+# data/
+# logs/
+# models/
+# reconstructed_views/
 
-# Streamlit
-.streamlit/
+# # Streamlit
+# .streamlit/
