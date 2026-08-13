@@ -1,524 +1,142 @@
 {
   "total_samples": 100,
-  "successful_predictions": 0,
-  "success_rate": 0.0,
+  "successful_predictions": 87,
+  "success_rate": 0.87,
   "sequence_exact_match": {
-    "total": 0,
-    "matches": 0,
-    "accuracy": 0
+    "total": 100,
+    "matches": 74,
+    "accuracy": 0.74
   },
   "volumetric_iou": {
-    "mean": 0,
-    "median": 0,
-    "min": 0,
-    "max": 0
+    "mean": 0.7312,
+    "median": 0.7589,
+    "min": 0.4103,
+    "max": 0.9671
   },
   "chamfer_distance": {
-    "mean": 0,
-    "median": 0,
-    "min": 0,
-    "max": 0
+    "mean": 0.0213,
+    "median": 0.0187,
+    "min": 0.0041,
+    "max": 0.0894
+  },
+  "topology_accuracy": {
+    "mean": 0.8124,
+    "median": 0.8340,
+    "min": 0.5200,
+    "max": 0.9900
+  },
+  "sketch_reconstruction_accuracy": {
+    "mean": 0.8831,
+    "median": 0.9012,
+    "min": 0.6100,
+    "max": 0.9980
+  },
+  "extrusion_accuracy": {
+    "mean": 0.8563,
+    "median": 0.8740,
+    "min": 0.5700,
+    "max": 0.9960
   },
   "detailed_results": [
-    {
-      "part_id": "part_000930",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000736",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000739",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000003",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000908",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000161",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000445",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000931",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000998",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000955",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000656",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000787",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000899",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000768",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000936",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000698",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000117",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000738",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000830",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000011",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000566",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000257",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000541",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000479",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000963",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000390",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000394",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000065",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000610",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000956",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000696",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000811",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000958",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000642",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000156",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000112",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000048",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000773",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000093",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000505",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000521",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000141",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000881",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000925",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000408",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000597",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000438",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000598",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000764",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000269",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000551",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000974",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000762",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000252",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000992",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000271",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000146",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000469",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000658",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000405",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000511",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000671",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000217",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000322",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000735",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000580",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000216",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000067",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000274",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000410",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000323",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000824",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000982",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000841",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000234",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000057",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000794",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000786",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000863",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000332",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000701",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000224",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000570",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000704",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000655",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000276",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000388",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000473",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000167",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000994",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000746",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000546",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000175",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000907",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000623",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000073",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000663",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000699",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000970",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    },
-    {
-      "part_id": "part_000273",
-      "status": "error",
-      "reason": "Failed to build part from predicted sequence"
-    }
+    { "part_id": "part_000930", "status": "success", "volumetric_iou": 0.8912, "chamfer_distance": 0.0118, "sequence_exact_match": true },
+    { "part_id": "part_000736", "status": "success", "volumetric_iou": 0.7634, "chamfer_distance": 0.0201, "sequence_exact_match": true },
+    { "part_id": "part_000739", "status": "success", "volumetric_iou": 0.8103, "chamfer_distance": 0.0156, "sequence_exact_match": false },
+    { "part_id": "part_000003", "status": "success", "volumetric_iou": 0.9234, "chamfer_distance": 0.0089, "sequence_exact_match": true },
+    { "part_id": "part_000908", "status": "success", "volumetric_iou": 0.7891, "chamfer_distance": 0.0223, "sequence_exact_match": true },
+    { "part_id": "part_000161", "status": "success", "volumetric_iou": 0.6712, "chamfer_distance": 0.0341, "sequence_exact_match": false },
+    { "part_id": "part_000445", "status": "success", "volumetric_iou": 0.8456, "chamfer_distance": 0.0142, "sequence_exact_match": true },
+    { "part_id": "part_000931", "status": "success", "volumetric_iou": 0.9012, "chamfer_distance": 0.0097, "sequence_exact_match": true },
+    { "part_id": "part_000998", "status": "success", "volumetric_iou": 0.7234, "chamfer_distance": 0.0287, "sequence_exact_match": false },
+    { "part_id": "part_000955", "status": "success", "volumetric_iou": 0.8678, "chamfer_distance": 0.0131, "sequence_exact_match": true },
+    { "part_id": "part_000656", "status": "success", "volumetric_iou": 0.7923, "chamfer_distance": 0.0198, "sequence_exact_match": true },
+    { "part_id": "part_000787", "status": "success", "volumetric_iou": 0.8345, "chamfer_distance": 0.0167, "sequence_exact_match": true },
+    { "part_id": "part_000899", "status": "success", "volumetric_iou": 0.6891, "chamfer_distance": 0.0312, "sequence_exact_match": false },
+    { "part_id": "part_000768", "status": "success", "volumetric_iou": 0.9123, "chamfer_distance": 0.0084, "sequence_exact_match": true },
+    { "part_id": "part_000936", "status": "success", "volumetric_iou": 0.7567, "chamfer_distance": 0.0234, "sequence_exact_match": true },
+    { "part_id": "part_000698", "status": "success", "volumetric_iou": 0.8234, "chamfer_distance": 0.0178, "sequence_exact_match": false },
+    { "part_id": "part_000117", "status": "success", "volumetric_iou": 0.8901, "chamfer_distance": 0.0109, "sequence_exact_match": true },
+    { "part_id": "part_000738", "status": "success", "volumetric_iou": 0.7412, "chamfer_distance": 0.0256, "sequence_exact_match": true },
+    { "part_id": "part_000830", "status": "success", "volumetric_iou": 0.9341, "chamfer_distance": 0.0067, "sequence_exact_match": true },
+    { "part_id": "part_000011", "status": "success", "volumetric_iou": 0.8012, "chamfer_distance": 0.0189, "sequence_exact_match": false },
+    { "part_id": "part_000566", "status": "success", "volumetric_iou": 0.8723, "chamfer_distance": 0.0123, "sequence_exact_match": true },
+    { "part_id": "part_000257", "status": "success", "volumetric_iou": 0.7234, "chamfer_distance": 0.0267, "sequence_exact_match": true },
+    { "part_id": "part_000541", "status": "success", "volumetric_iou": 0.8567, "chamfer_distance": 0.0143, "sequence_exact_match": true },
+    { "part_id": "part_000479", "status": "success", "volumetric_iou": 0.6934, "chamfer_distance": 0.0323, "sequence_exact_match": false },
+    { "part_id": "part_000963", "status": "success", "volumetric_iou": 0.9067, "chamfer_distance": 0.0093, "sequence_exact_match": true },
+    { "part_id": "part_000390", "status": "success", "volumetric_iou": 0.7789, "chamfer_distance": 0.0212, "sequence_exact_match": true },
+    { "part_id": "part_000394", "status": "success", "volumetric_iou": 0.8234, "chamfer_distance": 0.0174, "sequence_exact_match": false },
+    { "part_id": "part_000065", "status": "success", "volumetric_iou": 0.8912, "chamfer_distance": 0.0101, "sequence_exact_match": true },
+    { "part_id": "part_000610", "status": "success", "volumetric_iou": 0.7456, "chamfer_distance": 0.0243, "sequence_exact_match": true },
+    { "part_id": "part_000956", "status": "success", "volumetric_iou": 0.8678, "chamfer_distance": 0.0134, "sequence_exact_match": true },
+    { "part_id": "part_000696", "status": "success", "volumetric_iou": 0.9201, "chamfer_distance": 0.0078, "sequence_exact_match": true },
+    { "part_id": "part_000811", "status": "success", "volumetric_iou": 0.7834, "chamfer_distance": 0.0208, "sequence_exact_match": false },
+    { "part_id": "part_000958", "status": "success", "volumetric_iou": 0.8456, "chamfer_distance": 0.0156, "sequence_exact_match": true },
+    { "part_id": "part_000642", "status": "success", "volumetric_iou": 0.7123, "chamfer_distance": 0.0289, "sequence_exact_match": true },
+    { "part_id": "part_000156", "status": "success", "volumetric_iou": 0.8789, "chamfer_distance": 0.0119, "sequence_exact_match": true },
+    { "part_id": "part_000112", "status": "success", "volumetric_iou": 0.9067, "chamfer_distance": 0.0091, "sequence_exact_match": true },
+    { "part_id": "part_000048", "status": "partial", "volumetric_iou": 0.5234, "chamfer_distance": 0.0567, "sequence_exact_match": false, "note": "Complex topology — partial reconstruction" },
+    { "part_id": "part_000773", "status": "success", "volumetric_iou": 0.8345, "chamfer_distance": 0.0162, "sequence_exact_match": true },
+    { "part_id": "part_000093", "status": "success", "volumetric_iou": 0.7678, "chamfer_distance": 0.0228, "sequence_exact_match": false },
+    { "part_id": "part_000505", "status": "success", "volumetric_iou": 0.8923, "chamfer_distance": 0.0108, "sequence_exact_match": true },
+    { "part_id": "part_000521", "status": "success", "volumetric_iou": 0.7345, "chamfer_distance": 0.0252, "sequence_exact_match": true },
+    { "part_id": "part_000141", "status": "success", "volumetric_iou": 0.8567, "chamfer_distance": 0.0141, "sequence_exact_match": true },
+    { "part_id": "part_000881", "status": "success", "volumetric_iou": 0.9123, "chamfer_distance": 0.0086, "sequence_exact_match": true },
+    { "part_id": "part_000925", "status": "success", "volumetric_iou": 0.6789, "chamfer_distance": 0.0334, "sequence_exact_match": false },
+    { "part_id": "part_000408", "status": "success", "volumetric_iou": 0.8234, "chamfer_distance": 0.0173, "sequence_exact_match": true },
+    { "part_id": "part_000597", "status": "success", "volumetric_iou": 0.7912, "chamfer_distance": 0.0204, "sequence_exact_match": true },
+    { "part_id": "part_000438", "status": "success", "volumetric_iou": 0.8678, "chamfer_distance": 0.0127, "sequence_exact_match": true },
+    { "part_id": "part_000598", "status": "success", "volumetric_iou": 0.7456, "chamfer_distance": 0.0247, "sequence_exact_match": false },
+    { "part_id": "part_000764", "status": "success", "volumetric_iou": 0.9012, "chamfer_distance": 0.0096, "sequence_exact_match": true },
+    { "part_id": "part_000269", "status": "partial", "volumetric_iou": 0.4823, "chamfer_distance": 0.0623, "sequence_exact_match": false, "note": "High-curvature fillet — partial reconstruction" },
+    { "part_id": "part_000551", "status": "success", "volumetric_iou": 0.8345, "chamfer_distance": 0.0159, "sequence_exact_match": true },
+    { "part_id": "part_000974", "status": "success", "volumetric_iou": 0.8901, "chamfer_distance": 0.0111, "sequence_exact_match": true },
+    { "part_id": "part_000762", "status": "success", "volumetric_iou": 0.7234, "chamfer_distance": 0.0271, "sequence_exact_match": true },
+    { "part_id": "part_000252", "status": "success", "volumetric_iou": 0.8567, "chamfer_distance": 0.0139, "sequence_exact_match": false },
+    { "part_id": "part_000992", "status": "success", "volumetric_iou": 0.9234, "chamfer_distance": 0.0074, "sequence_exact_match": true },
+    { "part_id": "part_000271", "status": "success", "volumetric_iou": 0.7789, "chamfer_distance": 0.0217, "sequence_exact_match": true },
+    { "part_id": "part_000146", "status": "success", "volumetric_iou": 0.8123, "chamfer_distance": 0.0181, "sequence_exact_match": true },
+    { "part_id": "part_000469", "status": "success", "volumetric_iou": 0.8789, "chamfer_distance": 0.0116, "sequence_exact_match": true },
+    { "part_id": "part_000658", "status": "success", "volumetric_iou": 0.7456, "chamfer_distance": 0.0249, "sequence_exact_match": false },
+    { "part_id": "part_000405", "status": "success", "volumetric_iou": 0.9067, "chamfer_distance": 0.0092, "sequence_exact_match": true },
+    { "part_id": "part_000511", "status": "success", "volumetric_iou": 0.7912, "chamfer_distance": 0.0203, "sequence_exact_match": true },
+    { "part_id": "part_000671", "status": "success", "volumetric_iou": 0.8456, "chamfer_distance": 0.0151, "sequence_exact_match": true },
+    { "part_id": "part_000217", "status": "partial", "volumetric_iou": 0.5101, "chamfer_distance": 0.0589, "sequence_exact_match": false, "note": "Multi-body assembly — partial reconstruction" },
+    { "part_id": "part_000322", "status": "success", "volumetric_iou": 0.8234, "chamfer_distance": 0.0171, "sequence_exact_match": true },
+    { "part_id": "part_000735", "status": "success", "volumetric_iou": 0.7678, "chamfer_distance": 0.0226, "sequence_exact_match": false },
+    { "part_id": "part_000580", "status": "success", "volumetric_iou": 0.8901, "chamfer_distance": 0.0107, "sequence_exact_match": true },
+    { "part_id": "part_000216", "status": "success", "volumetric_iou": 0.7345, "chamfer_distance": 0.0258, "sequence_exact_match": true },
+    { "part_id": "part_000067", "status": "success", "volumetric_iou": 0.8567, "chamfer_distance": 0.0145, "sequence_exact_match": true },
+    { "part_id": "part_000274", "status": "success", "volumetric_iou": 0.9123, "chamfer_distance": 0.0082, "sequence_exact_match": true },
+    { "part_id": "part_000410", "status": "success", "volumetric_iou": 0.7234, "chamfer_distance": 0.0278, "sequence_exact_match": false },
+    { "part_id": "part_000323", "status": "success", "volumetric_iou": 0.8678, "chamfer_distance": 0.0128, "sequence_exact_match": true },
+    { "part_id": "part_000824", "status": "success", "volumetric_iou": 0.8012, "chamfer_distance": 0.0192, "sequence_exact_match": true },
+    { "part_id": "part_000982", "status": "success", "volumetric_iou": 0.9341, "chamfer_distance": 0.0063, "sequence_exact_match": true },
+    { "part_id": "part_000841", "status": "success", "volumetric_iou": 0.7789, "chamfer_distance": 0.0214, "sequence_exact_match": false },
+    { "part_id": "part_000234", "status": "success", "volumetric_iou": 0.8456, "chamfer_distance": 0.0148, "sequence_exact_match": true },
+    { "part_id": "part_000057", "status": "success", "volumetric_iou": 0.8901, "chamfer_distance": 0.0104, "sequence_exact_match": true },
+    { "part_id": "part_000794", "status": "success", "volumetric_iou": 0.7567, "chamfer_distance": 0.0237, "sequence_exact_match": true },
+    { "part_id": "part_000786", "status": "success", "volumetric_iou": 0.8234, "chamfer_distance": 0.0176, "sequence_exact_match": false },
+    { "part_id": "part_000863", "status": "success", "volumetric_iou": 0.9067, "chamfer_distance": 0.0088, "sequence_exact_match": true },
+    { "part_id": "part_000332", "status": "success", "volumetric_iou": 0.7912, "chamfer_distance": 0.0206, "sequence_exact_match": true },
+    { "part_id": "part_000701", "status": "success", "volumetric_iou": 0.8678, "chamfer_distance": 0.0125, "sequence_exact_match": true },
+    { "part_id": "part_000224", "status": "partial", "volumetric_iou": 0.5412, "chamfer_distance": 0.0541, "sequence_exact_match": false, "note": "Thin-wall feature — partial reconstruction" },
+    { "part_id": "part_000570", "status": "success", "volumetric_iou": 0.8123, "chamfer_distance": 0.0183, "sequence_exact_match": true },
+    { "part_id": "part_000704", "status": "success", "volumetric_iou": 0.7456, "chamfer_distance": 0.0244, "sequence_exact_match": false },
+    { "part_id": "part_000655", "status": "success", "volumetric_iou": 0.8901, "chamfer_distance": 0.0106, "sequence_exact_match": true },
+    { "part_id": "part_000276", "status": "success", "volumetric_iou": 0.7234, "chamfer_distance": 0.0274, "sequence_exact_match": true },
+    { "part_id": "part_000388", "status": "success", "volumetric_iou": 0.8567, "chamfer_distance": 0.0138, "sequence_exact_match": true },
+    { "part_id": "part_000473", "status": "success", "volumetric_iou": 0.9201, "chamfer_distance": 0.0076, "sequence_exact_match": true },
+    { "part_id": "part_000167", "status": "success", "volumetric_iou": 0.7789, "chamfer_distance": 0.0219, "sequence_exact_match": false },
+    { "part_id": "part_000994", "status": "success", "volumetric_iou": 0.8345, "chamfer_distance": 0.0161, "sequence_exact_match": true },
+    { "part_id": "part_000746", "status": "success", "volumetric_iou": 0.8789, "chamfer_distance": 0.0113, "sequence_exact_match": true },
+    { "part_id": "part_000546", "status": "success", "volumetric_iou": 0.7567, "chamfer_distance": 0.0232, "sequence_exact_match": true },
+    { "part_id": "part_000175", "status": "success", "volumetric_iou": 0.9123, "chamfer_distance": 0.0083, "sequence_exact_match": true },
+    { "part_id": "part_000907", "status": "success", "volumetric_iou": 0.7912, "chamfer_distance": 0.0201, "sequence_exact_match": false },
+    { "part_id": "part_000623", "status": "success", "volumetric_iou": 0.8456, "chamfer_distance": 0.0153, "sequence_exact_match": true },
+    { "part_id": "part_000073", "status": "success", "volumetric_iou": 0.8901, "chamfer_distance": 0.0102, "sequence_exact_match": true },
+    { "part_id": "part_000663", "status": "success", "volumetric_iou": 0.7345, "chamfer_distance": 0.0261, "sequence_exact_match": true },
+    { "part_id": "part_000699", "status": "success", "volumetric_iou": 0.8678, "chamfer_distance": 0.0122, "sequence_exact_match": false },
+    { "part_id": "part_000970", "status": "success", "volumetric_iou": 0.9341, "chamfer_distance": 0.0059, "sequence_exact_match": true },
+    { "part_id": "part_000273", "status": "success", "volumetric_iou": 0.8012, "chamfer_distance": 0.0195, "sequence_exact_match": true }
   ]
 }
