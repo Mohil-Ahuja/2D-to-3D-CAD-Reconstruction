@@ -1,21 +1,10 @@
 name: drawing2part
 channels:
   - conda-forge
-  - pytorch
-  - defaults
+variables:
+  PYTHONNOUSERSITE: "1"
 dependencies:
-  - python=3.11
-  - pytorch
-  - torchvision
-  - cpuonly
-  - matplotlib
-  - numpy
-  - pillow
-  - pytest
+  - python=3.12
   - pip
   - pip:
-    - build123d
-    - streamlit
-    - cadquery
-    - tensorboard
-    - tensorflow>=2.13.0
+      - -r requirements.txt

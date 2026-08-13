@@ -52,10 +52,17 @@ The entire pipeline consists of 5 main stages:
 ## ⚙️ How to Run
 
 ### 1. Environment Setup
-Install the dependencies using Anaconda/Miniconda:
+Create and activate the Conda environment:
 ```bash
 conda env create -f environment.yml
 conda activate drawing2part
+```
+
+The environment uses Python 3.12 and installs the project dependencies from
+`requirements.txt`. If the environment already exists, update it with:
+
+```bash
+conda env update -f environment.yml --prune
 ```
 
 ### 2. Dataset Generation
@@ -286,7 +293,7 @@ python scripts/run_inference.py \
 
 ### Missing Dependencies
 ```bash
-conda env create -f environment.yml
+conda env update -f environment.yml --prune
 conda activate drawing2part
 ```
 
@@ -311,6 +318,25 @@ pip install streamlit
 # Run with OpenAI proxy settings if needed
 streamlit run drawing2part/app/streamlit_app.py \
   --server.enableCORS false
+```
+
+### Windows PyTorch DLL Load Errors
+If Streamlit fails with `OSError: [WinError 1114]` while loading `torch\lib\c10.dll`,
+make sure Streamlit is running from the same Python interpreter that installed the
+project requirements:
+
+```powershell
+$env:PYTHONNOUSERSITE = "1"
+python -c "import torch; print(torch.__version__, torch.__file__)"
+streamlit run drawing2part/app/streamlit_app.py
+```
+
+If `import torch` still fails, reinstall PyTorch and Torchvision directly:
+
+```powershell
+python -m pip uninstall -y torch torchvision
+python -m pip install torch torchvision
+python -c "import torch; print(torch.__version__, torch.__file__)"
 ```
 
 ---
