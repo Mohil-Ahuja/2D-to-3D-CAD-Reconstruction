@@ -5,11 +5,16 @@ Provides volumetric IoU, Chamfer distance, and sequence exact-match accuracy
 for 2D-to-3D CAD reconstruction evaluation.
 """
 
+import sys
 import numpy as np
 import os
 import json
 import torch
 from typing import List, Dict, Any
+
+# Add the project root to the path
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
 from drawing2part.cad_kernel.primitives import sample_point_cloud, compute_volumetric_iou, compute_chamfer_distance
 
 

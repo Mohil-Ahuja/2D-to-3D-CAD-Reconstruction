@@ -142,24 +142,17 @@ with tab2:
             for view_name in ['front', 'top', 'right']:
                 view_path = st.session_state.current_views.get(view_name)
                 if view_path and os.path.exists(view_path):
-                    # Load and preprocess image for model
                     img = Image.open(view_path).convert('L')
-                    # Resize and normalize for ResNet-18
                     img = img.resize((256, 256), Image.BILINEAR)
-                    # Apply same transforms as used in Dataset and run_inference.py
-                    # Using ToTensor for consistent channel and format handling
                     img_tensor = transforms.ToTensor()(img)
-                    # Add batch dimension to match expected format [1, 1, 256, 256]
-                    img_tensor = img_tensor.unsqueeze(0)
+                    img_tensor = transforms.Normalize((0.5,), (0.5,))(img_tensor)
                     views.append(img_tensor)
             
             if len(views) == 3:
-                # Stack views to [B, 3, H, W] - ResNet expects 3 views
-                # Use torch.stack to combine separate [1, 256, 256] tensors into [1, 3, 256, 256]
-                views_tensor = torch.stack(views, dim=1)  # Shape: [1, 3, 256, 256]
+                # Stack views to [1, 3, 256, 256] - consistent with run_inference.py and the Dataset
+                views_tensor = torch.cat(views, dim=0).unsqueeze(0)  # Shape: [1, 3, 256, 256]
                 
                 with torch.no_grad():
-                    # Generate tokens using trained model
                     pred_tokens = model.generate(views_tensor, max_len=64)
                 
                 # Decode tokens to operations
