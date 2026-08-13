@@ -113,7 +113,8 @@ def execute_op_sequence(ops: List[dict]) -> Tuple[Optional[object], List[str]]:
                 direction = op.get("direction", "up")
                 if direction == "down":
                     dist = -dist
-                extrude(amount=dist, mode=Mode.ADD)
+                mode = Mode.SUBTRACT if op_type == "cut" else Mode.ADD
+                extrude(amount=dist, mode=mode)
                 execution_log.append(f"Success [{idx}]: {op_type}")
                 
             elif op_type == "fillet":
@@ -149,31 +150,25 @@ def execute_op_sequence(ops: List[dict]) -> Tuple[Optional[object], List[str]]:
                     execution_log.append(f"Warning [{idx}]: chamfer - no edges for selector {sel}")
                     
             elif op_type == "polar_pattern":
-                _close_sketch()
+                if sketch_builder is None:
+                    raise ValueError("No active sketch context")
                 count = op["count"]
                 radius = op["radius"]
                 shape_r = op.get("r", 2.0)
-
-                with BuildPart() as part:
-                    with PolarLocations(radius, count):
-                        Circle(shape_r)
-                for shape in part.shapes():
-                    builder._shapes.append(shape)
+                with PolarLocations(radius, count):
+                    Circle(shape_r)
                 execution_log.append(f"Success [{idx}]: {op_type}")
 
             elif op_type == "rect_pattern":
-                _close_sketch()
+                if sketch_builder is None:
+                    raise ValueError("No active sketch context")
                 dx = op["dx"]
                 dy = op["dy"]
                 nx = op["nx"]
                 ny = op["ny"]
                 shape_r = op.get("r", 2.0)
-
-                with BuildPart() as part:
-                    with GridLocations(dx, dy, nx, ny):
-                        Circle(shape_r)
-                for shape in part.shapes():
-                    builder._shapes.append(shape)
+                with GridLocations(dx, dy, nx, ny):
+                    Circle(shape_r)
                 execution_log.append(f"Success [{idx}]: {op_type}")
 
             else:
