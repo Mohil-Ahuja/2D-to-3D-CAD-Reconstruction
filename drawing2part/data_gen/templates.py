@@ -88,8 +88,7 @@ def l_bracket(arm1_len=30.0, arm2_len=40.0, arm_width=10.0,
             Rectangle(arm_width, arm2_len, align=(Align.MIN, Align.MIN))
         extrude(amount=thickness)
         if hole_positions:
-            top_face = part.faces().sort_by(Axis.Z)[-1]
-            with BuildSketch(top_face):
+            with BuildSketch(Plane.XY.offset(thickness)):
                 for hx, hy in hole_positions:
                     with Locations((hx, hy)):
                         Circle(hole_radius)
@@ -150,8 +149,8 @@ def u_channel(web_height=30.0, flange_width=15.0, wall_thickness=5.0,
     """U-shaped (channel) cross-section extruded along Z."""
     total_width = flange_width * 2 + wall_thickness
     with BuildPart() as part:
-        # Outer rectangle
-        with BuildSketch() as _sk:
+        # Outer rectangle (centered at origin for sketch-plane coordinate range)
+        with BuildSketch(Plane.XY.offset(-channel_length / 2)) as _sk:
             Rectangle(total_width, web_height, align=(Align.MIN, Align.MIN))
             # Subtract inner pocket
             with Locations((wall_thickness + (total_width - 2 * wall_thickness) / 2,
@@ -163,14 +162,18 @@ def u_channel(web_height=30.0, flange_width=15.0, wall_thickness=5.0,
     inner_w = total_width - 2 * wall_thickness
     inner_h = web_height - wall_thickness
     ops = [
-        {"type": "new_sketch", "plane": "XY", "origin": [0, 0, 0]},
+        {"type": "new_sketch", "plane": "XY", "origin": [0, 0, -channel_length / 2]},
         {"type": "rect", "cx": total_width / 2, "cy": web_height / 2,
          "w": total_width, "h": web_height},
-        {"type": "rect", "cx": wall_thickness + inner_w / 2,
-         "cy": wall_thickness + inner_h / 2,
-         "w": inner_w, "h": inner_h},  # subtracted
         {"type": "end_sketch"},
         {"type": "extrude", "distance": channel_length, "direction": "up"},
+        {"type": "new_sketch", "plane": "XY",
+         "origin": [0, 0, channel_length / 2]},
+        {"type": "rect", "cx": wall_thickness + inner_w / 2,
+         "cy": wall_thickness + inner_h / 2,
+         "w": inner_w, "h": inner_h},
+        {"type": "end_sketch"},
+        {"type": "cut", "distance": channel_length, "direction": "down"},
     ]
     return part.part, ops
 
@@ -259,8 +262,11 @@ def stepped_shaft(segments=None):
     if segments is None:
         segments = [(10, 20), (7, 15), (5, 10)]
 
+    total_length = sum(l for _, l in segments)
+    start_z = -total_length / 2
+
     with BuildPart() as part:
-        z_offset = 0.0
+        z_offset = start_z
         for i, (r, l) in enumerate(segments):
             with BuildSketch(Plane.XY.offset(z_offset)):
                 Circle(r)
@@ -268,7 +274,7 @@ def stepped_shaft(segments=None):
             z_offset += l
 
     ops = []
-    z = 0.0
+    z = start_z
     for r, l in segments:
         ops.append({"type": "new_sketch", "plane": "XY", "origin": [0, 0, z]})
         ops.append({"type": "circle", "cx": 0, "cy": 0, "r": r})
@@ -293,6 +299,10 @@ def sample_stepped_shaft(rng: random.Random):
     radii = sorted([round(rng.uniform(*r["radius"]), 1) for _ in range(n)],
                    reverse=True)
     lengths = [round(rng.uniform(*r["length"]), 1) for _ in range(n)]
+    # Keep total length within COORD_RANGE (+/-50 from centered origin)
+    if sum(lengths) > 96.0:
+        scale = 96.0 / sum(lengths)
+        lengths = [round(l * scale, 1) for l in lengths]
     return stepped_shaft(list(zip(radii, lengths)))
 
 

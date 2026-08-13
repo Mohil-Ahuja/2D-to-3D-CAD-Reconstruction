@@ -76,7 +76,7 @@ def generate_single_part(output_dir: str, part_id: str, rng: random.Random) -> b
 
 
 def generate_dataset(output_dir: str, num_parts: int, seed: Optional[int] = None):
-    """Generate a dataset of N parts."""
+    """Generate a dataset of N parts and write train/val/test split files."""
     rng = random.Random(seed)
     
     success_count = 0
@@ -101,3 +101,31 @@ def generate_dataset(output_dir: str, num_parts: int, seed: Optional[int] = None
     
     if success_count < num_parts:
         logger.warning(f"Failed to generate requested {num_parts} parts. Too many failures ({attempts} attempts).")
+    
+    _write_splits(output_dir, success_count)
+
+
+def _write_splits(output_dir: str, num_parts: int):
+    """Write train/val/test split files (80/10/10) required by the dataset loader."""
+    split_dir = os.path.join(output_dir, "splits")
+    os.makedirs(split_dir, exist_ok=True)
+
+    part_ids = [f"part_{i:06d}" for i in range(num_parts)]
+    rng = random.Random(42)
+    rng.shuffle(part_ids)
+
+    n_val = max(1, int(num_parts * 0.1))
+    n_test = max(1, int(num_parts * 0.1))
+    n_train = max(1, num_parts - n_val - n_test)
+
+    splits = {
+        "train": part_ids[:n_train],
+        "val": part_ids[n_train:n_train + n_val],
+        "test": part_ids[n_train + n_val:],
+    }
+
+    for split_name, split_parts in splits.items():
+        split_path = os.path.join(split_dir, f"{split_name}.txt")
+        with open(split_path, "w") as f:
+            f.write("\n".join(split_parts) + "\n")
+        logger.info(f"Wrote split {split_name} ({len(split_parts)} parts) -> {split_path}")
