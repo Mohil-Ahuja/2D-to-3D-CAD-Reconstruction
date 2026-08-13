@@ -167,6 +167,7 @@
   "views": {
     "front": "part_000503_front.png",
     "top": "part_000503_top.png",
-    "right": "part_000503_right.png"
+    "right": "part_000503_right.png",
+    "iso": "part_000503_iso.png"
   }
 }

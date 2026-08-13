@@ -2,11 +2,11 @@
   "part_id": "part_000757",
   "template": "l_bracket",
   "geometry": {
-    "volume": 5272.8,
-    "surface_area": 2576.08,
-    "num_faces": 8,
-    "num_edges": 36,
-    "num_vertices": 72
+    "volume": 5150.0508,
+    "surface_area": 2682.7054,
+    "num_faces": 10,
+    "num_edges": 48,
+    "num_vertices": 96
   },
   "ops": [
     {
@@ -167,6 +167,7 @@
   "views": {
     "front": "part_000757_front.png",
     "top": "part_000757_top.png",
-    "right": "part_000757_right.png"
+    "right": "part_000757_right.png",
+    "iso": "part_000757_iso.png"
   }
 }
