@@ -9,12 +9,36 @@ def _volume(shape) -> float:
     return sum(_volume(s) for s in shape)
 
 
+def sampled_iou(a, b, count=4000) -> float:
+    """Intersection over union estimated from random points."""
+    import random
+
+    boxes = [s.bounding_box() for s in (a, b)]
+    low = [min(getattr(x.min, n) for x in boxes) for n in "XYZ"]
+    high = [max(getattr(x.max, n) for x in boxes) for n in "XYZ"]
+    rng = random.Random(0)
+    both = either = 0
+    for _ in range(count):
+        p = tuple(rng.uniform(*r) for r in zip(low, high))
+        x, y = (any(s.is_inside(p) for s in shape.solids()) for shape in (a, b))
+        both += x and y
+        either += x or y
+    return both / either if either else 0.0
+
+
 def volumetric_iou(a, b) -> float:
-    """Exact intersection over union of two solids, from a boolean intersection."""
+    """Exact intersection over union of two solids, from boolean operations.
+
+    The CAD kernel can return an empty intersection for solids whose faces
+    nearly coincide. The union gives a second value for the same volume, and
+    if the two disagree the result is estimated from points instead.
+    """
     va, vb = _volume(a), _volume(b)
     if va <= 0 or vb <= 0:
         return 0.0
     common = _volume(a & b)
+    if abs(va + vb - _volume(a + b) - common) > 1e-4 * max(va, vb):
+        return sampled_iou(a, b)
     return common / (va + vb - common)
 
 

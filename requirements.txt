@@ -1,5 +1,7 @@
 build123d>=0.15
+ezdxf
 numpy
+ortools
 pillow
 pytest
 streamlit

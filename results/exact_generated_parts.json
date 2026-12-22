@@ -1,0 +1,8054 @@
+{
+ "summary": {
+  "parts": 1005,
+  "exact": 1003,
+  "verified": 1002,
+  "verified_but_wrong": 0,
+  "ambiguous": 0,
+  "errors": 0,
+  "mean_iou": 0.999,
+  "median_seconds": 0.17
+ },
+ "rows": [
+  {
+   "part": "block_with_hole.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.21,
+   "steps": 1
+  },
+  {
+   "part": "bolt_circle_flange.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.93,
+   "steps": 1
+  },
+  {
+   "part": "filleted_plate.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.52,
+   "steps": 1
+  },
+  {
+   "part": "keyed_shaft.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.36,
+   "steps": 2
+  },
+  {
+   "part": "l_bracket.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000000.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.29,
+   "steps": 1
+  },
+  {
+   "part": "part_000001.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.41,
+   "steps": 1
+  },
+  {
+   "part": "part_000002.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000003.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.25,
+   "steps": 1
+  },
+  {
+   "part": "part_000004.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.89,
+   "steps": 1
+  },
+  {
+   "part": "part_000005.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000006.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 1,
+   "seconds": 1.34,
+   "steps": 1
+  },
+  {
+   "part": "part_000007.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 2
+  },
+  {
+   "part": "part_000008.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000009.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000010.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000011.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000012.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 1
+  },
+  {
+   "part": "part_000013.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.35,
+   "steps": 4
+  },
+  {
+   "part": "part_000014.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.38,
+   "steps": 2
+  },
+  {
+   "part": "part_000015.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.44,
+   "steps": 1
+  },
+  {
+   "part": "part_000016.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.77,
+   "steps": 2
+  },
+  {
+   "part": "part_000017.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 2
+  },
+  {
+   "part": "part_000018.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.29,
+   "steps": 1
+  },
+  {
+   "part": "part_000019.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000020.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.64,
+   "steps": 1
+  },
+  {
+   "part": "part_000021.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000022.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.34,
+   "steps": 2
+  },
+  {
+   "part": "part_000023.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.4,
+   "steps": 1
+  },
+  {
+   "part": "part_000024.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.62,
+   "steps": 1
+  },
+  {
+   "part": "part_000025.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.71,
+   "steps": 1
+  },
+  {
+   "part": "part_000026.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.46,
+   "steps": 1
+  },
+  {
+   "part": "part_000027.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.25,
+   "steps": 2
+  },
+  {
+   "part": "part_000028.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000029.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000030.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 2
+  },
+  {
+   "part": "part_000031.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.95,
+   "steps": 4
+  },
+  {
+   "part": "part_000032.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.25,
+   "steps": 1
+  },
+  {
+   "part": "part_000033.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000034.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000035.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000036.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000037.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000038.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000039.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.27,
+   "steps": 1
+  },
+  {
+   "part": "part_000040.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.35,
+   "steps": 1
+  },
+  {
+   "part": "part_000041.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000042.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000043.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 2
+  },
+  {
+   "part": "part_000044.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000045.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 3
+  },
+  {
+   "part": "part_000046.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000047.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.93,
+   "steps": 4
+  },
+  {
+   "part": "part_000048.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.38,
+   "steps": 1
+  },
+  {
+   "part": "part_000049.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.21,
+   "steps": 1
+  },
+  {
+   "part": "part_000050.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.79,
+   "steps": 2
+  },
+  {
+   "part": "part_000051.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.41,
+   "steps": 2
+  },
+  {
+   "part": "part_000052.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000053.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000054.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000055.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.55,
+   "steps": 2
+  },
+  {
+   "part": "part_000056.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000057.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.74,
+   "steps": 1
+  },
+  {
+   "part": "part_000058.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000059.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.49,
+   "steps": 1
+  },
+  {
+   "part": "part_000060.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000061.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000062.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.29,
+   "steps": 1
+  },
+  {
+   "part": "part_000063.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.32,
+   "steps": 1
+  },
+  {
+   "part": "part_000064.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000065.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000066.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000067.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000068.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 1
+  },
+  {
+   "part": "part_000069.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000070.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.3,
+   "steps": 2
+  },
+  {
+   "part": "part_000071.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.8,
+   "steps": 1
+  },
+  {
+   "part": "part_000072.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000073.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000074.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000075.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000076.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.21,
+   "steps": 2
+  },
+  {
+   "part": "part_000077.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000078.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000079.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000080.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.29,
+   "steps": 2
+  },
+  {
+   "part": "part_000081.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.7,
+   "steps": 1
+  },
+  {
+   "part": "part_000082.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000083.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.84,
+   "steps": 4
+  },
+  {
+   "part": "part_000084.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000085.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000086.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000087.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000088.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.39,
+   "steps": 1
+  },
+  {
+   "part": "part_000089.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.51,
+   "steps": 1
+  },
+  {
+   "part": "part_000090.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.24,
+   "steps": 2
+  },
+  {
+   "part": "part_000091.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000092.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000093.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.3,
+   "steps": 2
+  },
+  {
+   "part": "part_000094.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000095.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.87,
+   "steps": 4
+  },
+  {
+   "part": "part_000096.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.44,
+   "steps": 2
+  },
+  {
+   "part": "part_000097.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000098.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000099.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000100.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 2
+  },
+  {
+   "part": "part_000101.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000102.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000103.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.66,
+   "steps": 1
+  },
+  {
+   "part": "part_000104.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000105.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 3
+  },
+  {
+   "part": "part_000106.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000107.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.25,
+   "steps": 1
+  },
+  {
+   "part": "part_000108.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000109.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000110.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000111.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.71,
+   "steps": 2
+  },
+  {
+   "part": "part_000112.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.45,
+   "steps": 1
+  },
+  {
+   "part": "part_000113.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000114.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.82,
+   "steps": 4
+  },
+  {
+   "part": "part_000115.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000116.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000117.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000118.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.47,
+   "steps": 1
+  },
+  {
+   "part": "part_000119.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.76,
+   "steps": 1
+  },
+  {
+   "part": "part_000120.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000121.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000122.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000123.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000124.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000125.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000126.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000127.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000128.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.92,
+   "steps": 2
+  },
+  {
+   "part": "part_000129.step",
+   "iou": 1.0,
+   "verified": false,
+   "answers": 1,
+   "seconds": 0.21,
+   "steps": 1
+  },
+  {
+   "part": "part_000130.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000131.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000132.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.87,
+   "steps": 4
+  },
+  {
+   "part": "part_000133.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000134.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000135.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.49,
+   "steps": 1
+  },
+  {
+   "part": "part_000136.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000137.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.24,
+   "steps": 1
+  },
+  {
+   "part": "part_000138.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.31,
+   "steps": 1
+  },
+  {
+   "part": "part_000139.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.83,
+   "steps": 2
+  },
+  {
+   "part": "part_000140.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.31,
+   "steps": 1
+  },
+  {
+   "part": "part_000141.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 3
+  },
+  {
+   "part": "part_000142.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000143.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000144.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000145.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000146.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000147.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.57,
+   "steps": 1
+  },
+  {
+   "part": "part_000148.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000149.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.38,
+   "steps": 3
+  },
+  {
+   "part": "part_000150.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000151.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000152.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 1
+  },
+  {
+   "part": "part_000153.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.26,
+   "steps": 2
+  },
+  {
+   "part": "part_000154.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000155.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.27,
+   "steps": 2
+  },
+  {
+   "part": "part_000156.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000157.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.68,
+   "steps": 1
+  },
+  {
+   "part": "part_000158.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000159.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000160.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.24,
+   "steps": 2
+  },
+  {
+   "part": "part_000161.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.67,
+   "steps": 1
+  },
+  {
+   "part": "part_000162.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.0,
+   "steps": 1
+  },
+  {
+   "part": "part_000163.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000164.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.34,
+   "steps": 1
+  },
+  {
+   "part": "part_000165.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000166.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.04,
+   "steps": 1
+  },
+  {
+   "part": "part_000167.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.57,
+   "steps": 2
+  },
+  {
+   "part": "part_000168.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000169.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000170.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000171.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.36,
+   "steps": 2
+  },
+  {
+   "part": "part_000172.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.4,
+   "steps": 1
+  },
+  {
+   "part": "part_000173.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000174.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.41,
+   "steps": 3
+  },
+  {
+   "part": "part_000175.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000176.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000177.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000178.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000179.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000180.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.87,
+   "steps": 4
+  },
+  {
+   "part": "part_000181.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000182.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 3
+  },
+  {
+   "part": "part_000183.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000184.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.61,
+   "steps": 2
+  },
+  {
+   "part": "part_000185.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000186.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000187.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000188.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 2
+  },
+  {
+   "part": "part_000189.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000190.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.35,
+   "steps": 1
+  },
+  {
+   "part": "part_000191.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000192.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000193.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000194.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000195.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000196.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.26,
+   "steps": 2
+  },
+  {
+   "part": "part_000197.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000198.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.68,
+   "steps": 1
+  },
+  {
+   "part": "part_000199.step",
+   "iou": 0.975689,
+   "verified": false,
+   "answers": 1,
+   "seconds": 0.92,
+   "steps": 1
+  },
+  {
+   "part": "part_000200.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.58,
+   "steps": 2
+  },
+  {
+   "part": "part_000201.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000202.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000203.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000204.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000205.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000206.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000207.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.46,
+   "steps": 2
+  },
+  {
+   "part": "part_000208.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.48,
+   "steps": 3
+  },
+  {
+   "part": "part_000209.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 3
+  },
+  {
+   "part": "part_000210.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000211.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000212.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000213.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 2
+  },
+  {
+   "part": "part_000214.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000215.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000216.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000217.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000218.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.55,
+   "steps": 1
+  },
+  {
+   "part": "part_000219.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000220.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.27,
+   "steps": 2
+  },
+  {
+   "part": "part_000221.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000222.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.51,
+   "steps": 3
+  },
+  {
+   "part": "part_000223.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000224.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.82,
+   "steps": 4
+  },
+  {
+   "part": "part_000225.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000226.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000227.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000228.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.66,
+   "steps": 2
+  },
+  {
+   "part": "part_000229.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000230.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.65,
+   "steps": 2
+  },
+  {
+   "part": "part_000231.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 1
+  },
+  {
+   "part": "part_000232.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.64,
+   "steps": 1
+  },
+  {
+   "part": "part_000233.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000234.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000235.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000236.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.34,
+   "steps": 1
+  },
+  {
+   "part": "part_000237.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000238.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000239.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.58,
+   "steps": 1
+  },
+  {
+   "part": "part_000240.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.63,
+   "steps": 2
+  },
+  {
+   "part": "part_000241.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.68,
+   "steps": 1
+  },
+  {
+   "part": "part_000242.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000243.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000244.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000245.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000246.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000247.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.77,
+   "steps": 2
+  },
+  {
+   "part": "part_000248.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000249.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.39,
+   "steps": 1
+  },
+  {
+   "part": "part_000250.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000251.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.38,
+   "steps": 1
+  },
+  {
+   "part": "part_000252.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.63,
+   "steps": 2
+  },
+  {
+   "part": "part_000253.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000254.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000255.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.69,
+   "steps": 1
+  },
+  {
+   "part": "part_000256.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.15,
+   "steps": 4
+  },
+  {
+   "part": "part_000257.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.61,
+   "steps": 1
+  },
+  {
+   "part": "part_000258.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.3,
+   "steps": 1
+  },
+  {
+   "part": "part_000259.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000260.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000261.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000262.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000263.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000264.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.53,
+   "steps": 1
+  },
+  {
+   "part": "part_000265.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000266.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000267.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000268.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000269.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.5,
+   "steps": 1
+  },
+  {
+   "part": "part_000270.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000271.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000272.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000273.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000274.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000275.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 1
+  },
+  {
+   "part": "part_000276.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.58,
+   "steps": 1
+  },
+  {
+   "part": "part_000277.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.55,
+   "steps": 3
+  },
+  {
+   "part": "part_000278.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.61,
+   "steps": 1
+  },
+  {
+   "part": "part_000279.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 2
+  },
+  {
+   "part": "part_000280.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000281.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000282.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000283.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.21,
+   "steps": 1
+  },
+  {
+   "part": "part_000284.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000285.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000286.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000287.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000288.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000289.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000290.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000291.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000292.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000293.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000294.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000295.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 1
+  },
+  {
+   "part": "part_000296.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000297.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000298.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000299.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.21,
+   "steps": 1
+  },
+  {
+   "part": "part_000300.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.9,
+   "steps": 1
+  },
+  {
+   "part": "part_000301.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.34,
+   "steps": 1
+  },
+  {
+   "part": "part_000302.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000303.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000304.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000305.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 1
+  },
+  {
+   "part": "part_000306.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000307.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.21,
+   "steps": 1
+  },
+  {
+   "part": "part_000308.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.57,
+   "steps": 1
+  },
+  {
+   "part": "part_000309.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.94,
+   "steps": 1
+  },
+  {
+   "part": "part_000310.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000311.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000312.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000313.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000314.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000315.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000316.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 2
+  },
+  {
+   "part": "part_000317.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000318.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000319.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000320.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.39,
+   "steps": 2
+  },
+  {
+   "part": "part_000321.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000322.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000323.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000324.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.32,
+   "steps": 2
+  },
+  {
+   "part": "part_000325.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.38,
+   "steps": 1
+  },
+  {
+   "part": "part_000326.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000327.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000328.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000329.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.64,
+   "steps": 1
+  },
+  {
+   "part": "part_000330.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000331.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.97,
+   "steps": 4
+  },
+  {
+   "part": "part_000332.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.02,
+   "steps": 1
+  },
+  {
+   "part": "part_000333.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.32,
+   "steps": 1
+  },
+  {
+   "part": "part_000334.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000335.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000336.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000337.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 2
+  },
+  {
+   "part": "part_000338.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.26,
+   "steps": 1
+  },
+  {
+   "part": "part_000339.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.26,
+   "steps": 1
+  },
+  {
+   "part": "part_000340.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000341.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.34,
+   "steps": 2
+  },
+  {
+   "part": "part_000342.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 1
+  },
+  {
+   "part": "part_000343.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000344.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000345.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000346.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 2
+  },
+  {
+   "part": "part_000347.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000348.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 1
+  },
+  {
+   "part": "part_000349.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.38,
+   "steps": 1
+  },
+  {
+   "part": "part_000350.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000351.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000352.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.27,
+   "steps": 2
+  },
+  {
+   "part": "part_000353.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000354.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000355.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.51,
+   "steps": 1
+  },
+  {
+   "part": "part_000356.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000357.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000358.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000359.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000360.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.6,
+   "steps": 1
+  },
+  {
+   "part": "part_000361.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000362.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000363.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.36,
+   "steps": 1
+  },
+  {
+   "part": "part_000364.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000365.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 2
+  },
+  {
+   "part": "part_000366.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000367.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000368.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000369.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000370.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000371.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000372.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.27,
+   "steps": 2
+  },
+  {
+   "part": "part_000373.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000374.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000375.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000376.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000377.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000378.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.34,
+   "steps": 1
+  },
+  {
+   "part": "part_000379.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.7,
+   "steps": 1
+  },
+  {
+   "part": "part_000380.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.45,
+   "steps": 3
+  },
+  {
+   "part": "part_000381.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000382.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000383.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000384.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000385.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.32,
+   "steps": 1
+  },
+  {
+   "part": "part_000386.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000387.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.88,
+   "steps": 1
+  },
+  {
+   "part": "part_000388.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000389.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.39,
+   "steps": 3
+  },
+  {
+   "part": "part_000390.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000391.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000392.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000393.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000394.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.26,
+   "steps": 1
+  },
+  {
+   "part": "part_000395.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 2
+  },
+  {
+   "part": "part_000396.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.31,
+   "steps": 2
+  },
+  {
+   "part": "part_000397.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000398.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.35,
+   "steps": 2
+  },
+  {
+   "part": "part_000399.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000400.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000401.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.26,
+   "steps": 1
+  },
+  {
+   "part": "part_000402.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 1
+  },
+  {
+   "part": "part_000403.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.47,
+   "steps": 3
+  },
+  {
+   "part": "part_000404.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000405.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000406.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000407.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.41,
+   "steps": 1
+  },
+  {
+   "part": "part_000408.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000409.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000410.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000411.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000412.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.39,
+   "steps": 3
+  },
+  {
+   "part": "part_000413.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000414.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000415.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000416.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.34,
+   "steps": 1
+  },
+  {
+   "part": "part_000417.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000418.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000419.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.45,
+   "steps": 2
+  },
+  {
+   "part": "part_000420.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000421.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000422.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000423.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 1
+  },
+  {
+   "part": "part_000424.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.68,
+   "steps": 1
+  },
+  {
+   "part": "part_000425.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 1
+  },
+  {
+   "part": "part_000426.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.62,
+   "steps": 2
+  },
+  {
+   "part": "part_000427.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000428.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.7,
+   "steps": 2
+  },
+  {
+   "part": "part_000429.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000430.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.68,
+   "steps": 1
+  },
+  {
+   "part": "part_000431.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000432.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000433.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000434.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000435.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000436.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.86,
+   "steps": 4
+  },
+  {
+   "part": "part_000437.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.54,
+   "steps": 2
+  },
+  {
+   "part": "part_000438.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.49,
+   "steps": 2
+  },
+  {
+   "part": "part_000439.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000440.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000441.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000442.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000443.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000444.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.71,
+   "steps": 1
+  },
+  {
+   "part": "part_000445.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.33,
+   "steps": 2
+  },
+  {
+   "part": "part_000446.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000447.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000448.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.74,
+   "steps": 2
+  },
+  {
+   "part": "part_000449.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 1
+  },
+  {
+   "part": "part_000450.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000451.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.62,
+   "steps": 3
+  },
+  {
+   "part": "part_000452.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000453.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000454.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.33,
+   "steps": 1
+  },
+  {
+   "part": "part_000455.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000456.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.29,
+   "steps": 1
+  },
+  {
+   "part": "part_000457.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000458.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.76,
+   "steps": 2
+  },
+  {
+   "part": "part_000459.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.21,
+   "steps": 2
+  },
+  {
+   "part": "part_000460.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000461.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 2
+  },
+  {
+   "part": "part_000462.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000463.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000464.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.52,
+   "steps": 2
+  },
+  {
+   "part": "part_000465.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000466.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000467.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000468.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.36,
+   "steps": 2
+  },
+  {
+   "part": "part_000469.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000470.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000471.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000472.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000473.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000474.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000475.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000476.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000477.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 2
+  },
+  {
+   "part": "part_000478.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.92,
+   "steps": 1
+  },
+  {
+   "part": "part_000479.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 2
+  },
+  {
+   "part": "part_000480.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000481.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000482.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000483.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.39,
+   "steps": 1
+  },
+  {
+   "part": "part_000484.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000485.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000486.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.37,
+   "steps": 1
+  },
+  {
+   "part": "part_000487.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000488.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000489.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000490.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000491.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000492.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.3,
+   "steps": 2
+  },
+  {
+   "part": "part_000493.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000494.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000495.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000496.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000497.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000498.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.5,
+   "steps": 1
+  },
+  {
+   "part": "part_000499.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000500.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.37,
+   "steps": 2
+  },
+  {
+   "part": "part_000501.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.49,
+   "steps": 1
+  },
+  {
+   "part": "part_000502.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000503.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000504.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.67,
+   "steps": 2
+  },
+  {
+   "part": "part_000505.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000506.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.74,
+   "steps": 1
+  },
+  {
+   "part": "part_000507.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000508.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.65,
+   "steps": 1
+  },
+  {
+   "part": "part_000509.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 1
+  },
+  {
+   "part": "part_000510.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.33,
+   "steps": 1
+  },
+  {
+   "part": "part_000511.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 2
+  },
+  {
+   "part": "part_000512.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.26,
+   "steps": 2
+  },
+  {
+   "part": "part_000513.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000514.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.7,
+   "steps": 1
+  },
+  {
+   "part": "part_000515.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000516.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000517.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000518.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.4,
+   "steps": 3
+  },
+  {
+   "part": "part_000519.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000520.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000521.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000522.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000523.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000524.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000525.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.3,
+   "steps": 2
+  },
+  {
+   "part": "part_000526.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000527.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.39,
+   "steps": 3
+  },
+  {
+   "part": "part_000528.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000529.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000530.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000531.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000532.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 3
+  },
+  {
+   "part": "part_000533.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.24,
+   "steps": 1
+  },
+  {
+   "part": "part_000534.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.3,
+   "steps": 1
+  },
+  {
+   "part": "part_000535.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000536.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000537.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000538.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000539.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000540.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.62,
+   "steps": 2
+  },
+  {
+   "part": "part_000541.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000542.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000543.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000544.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000545.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000546.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000547.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000548.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.62,
+   "steps": 1
+  },
+  {
+   "part": "part_000549.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000550.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000551.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000552.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000553.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.47,
+   "steps": 2
+  },
+  {
+   "part": "part_000554.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000555.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000556.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000557.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000558.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.58,
+   "steps": 1
+  },
+  {
+   "part": "part_000559.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.29,
+   "steps": 1
+  },
+  {
+   "part": "part_000560.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.68,
+   "steps": 2
+  },
+  {
+   "part": "part_000561.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.25,
+   "steps": 2
+  },
+  {
+   "part": "part_000562.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000563.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 2
+  },
+  {
+   "part": "part_000564.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000565.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.34,
+   "steps": 1
+  },
+  {
+   "part": "part_000566.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.26,
+   "steps": 2
+  },
+  {
+   "part": "part_000567.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000568.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000569.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.83,
+   "steps": 4
+  },
+  {
+   "part": "part_000570.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.97,
+   "steps": 1
+  },
+  {
+   "part": "part_000571.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.41,
+   "steps": 3
+  },
+  {
+   "part": "part_000572.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000573.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.88,
+   "steps": 1
+  },
+  {
+   "part": "part_000574.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000575.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.21,
+   "steps": 1
+  },
+  {
+   "part": "part_000576.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 1
+  },
+  {
+   "part": "part_000577.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000578.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000579.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.38,
+   "steps": 3
+  },
+  {
+   "part": "part_000580.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000581.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000582.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000583.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000584.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.4,
+   "steps": 3
+  },
+  {
+   "part": "part_000585.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000586.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000587.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 2
+  },
+  {
+   "part": "part_000588.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 3
+  },
+  {
+   "part": "part_000589.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000590.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000591.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000592.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000593.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000594.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000595.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000596.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000597.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.53,
+   "steps": 1
+  },
+  {
+   "part": "part_000598.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000599.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000600.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000601.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000602.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000603.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 2
+  },
+  {
+   "part": "part_000604.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000605.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000606.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000607.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000608.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000609.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 2
+  },
+  {
+   "part": "part_000610.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000611.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000612.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000613.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.83,
+   "steps": 4
+  },
+  {
+   "part": "part_000614.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.53,
+   "steps": 2
+  },
+  {
+   "part": "part_000615.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000616.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.31,
+   "steps": 2
+  },
+  {
+   "part": "part_000617.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.96,
+   "steps": 4
+  },
+  {
+   "part": "part_000618.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000619.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000620.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000621.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000622.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000623.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000624.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.76,
+   "steps": 4
+  },
+  {
+   "part": "part_000625.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000626.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000627.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000628.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000629.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000630.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.39,
+   "steps": 2
+  },
+  {
+   "part": "part_000631.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000632.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000633.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000634.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.67,
+   "steps": 1
+  },
+  {
+   "part": "part_000635.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000636.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.34,
+   "steps": 1
+  },
+  {
+   "part": "part_000637.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 1
+  },
+  {
+   "part": "part_000638.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000639.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.57,
+   "steps": 1
+  },
+  {
+   "part": "part_000640.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.46,
+   "steps": 1
+  },
+  {
+   "part": "part_000641.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000642.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000643.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000644.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000645.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000646.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000647.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.03,
+   "steps": 4
+  },
+  {
+   "part": "part_000648.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 2
+  },
+  {
+   "part": "part_000649.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000650.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000651.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000652.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.24,
+   "steps": 1
+  },
+  {
+   "part": "part_000653.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000654.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000655.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.26,
+   "steps": 1
+  },
+  {
+   "part": "part_000656.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000657.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 1
+  },
+  {
+   "part": "part_000658.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000659.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000660.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000661.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000662.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000663.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 1
+  },
+  {
+   "part": "part_000664.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000665.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000666.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.36,
+   "steps": 1
+  },
+  {
+   "part": "part_000667.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 1
+  },
+  {
+   "part": "part_000668.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000669.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000670.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000671.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000672.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000673.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000674.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000675.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000676.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000677.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000678.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000679.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000680.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.27,
+   "steps": 1
+  },
+  {
+   "part": "part_000681.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.6,
+   "steps": 2
+  },
+  {
+   "part": "part_000682.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000683.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000684.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000685.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.54,
+   "steps": 2
+  },
+  {
+   "part": "part_000686.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 1
+  },
+  {
+   "part": "part_000687.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000688.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000689.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000690.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.29,
+   "steps": 1
+  },
+  {
+   "part": "part_000691.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000692.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.52,
+   "steps": 1
+  },
+  {
+   "part": "part_000693.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 1
+  },
+  {
+   "part": "part_000694.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000695.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000696.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.0,
+   "steps": 1
+  },
+  {
+   "part": "part_000697.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000698.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.22,
+   "steps": 1
+  },
+  {
+   "part": "part_000699.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.81,
+   "steps": 1
+  },
+  {
+   "part": "part_000700.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 2
+  },
+  {
+   "part": "part_000701.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000702.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000703.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000704.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.37,
+   "steps": 2
+  },
+  {
+   "part": "part_000705.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000706.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.0,
+   "steps": 4
+  },
+  {
+   "part": "part_000707.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000708.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000709.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000710.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.27,
+   "steps": 2
+  },
+  {
+   "part": "part_000711.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.29,
+   "steps": 2
+  },
+  {
+   "part": "part_000712.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000713.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.54,
+   "steps": 1
+  },
+  {
+   "part": "part_000714.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.27,
+   "steps": 2
+  },
+  {
+   "part": "part_000715.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000716.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000717.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.3,
+   "steps": 2
+  },
+  {
+   "part": "part_000718.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000719.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000720.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000721.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.59,
+   "steps": 2
+  },
+  {
+   "part": "part_000722.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 3
+  },
+  {
+   "part": "part_000723.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000724.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000725.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000726.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.45,
+   "steps": 3
+  },
+  {
+   "part": "part_000727.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000728.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.52,
+   "steps": 3
+  },
+  {
+   "part": "part_000729.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.29,
+   "steps": 2
+  },
+  {
+   "part": "part_000730.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000731.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000732.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000733.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000734.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000735.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000736.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000737.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000738.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000739.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000740.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000741.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000742.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000743.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000744.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.68,
+   "steps": 2
+  },
+  {
+   "part": "part_000745.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000746.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000747.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 1
+  },
+  {
+   "part": "part_000748.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000749.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000750.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000751.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.83,
+   "steps": 4
+  },
+  {
+   "part": "part_000752.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 2
+  },
+  {
+   "part": "part_000753.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.87,
+   "steps": 1
+  },
+  {
+   "part": "part_000754.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000755.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000756.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 1
+  },
+  {
+   "part": "part_000757.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.33,
+   "steps": 1
+  },
+  {
+   "part": "part_000758.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.21,
+   "steps": 1
+  },
+  {
+   "part": "part_000759.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.88,
+   "steps": 1
+  },
+  {
+   "part": "part_000760.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.24,
+   "steps": 1
+  },
+  {
+   "part": "part_000761.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000762.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000763.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000764.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000765.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000766.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000767.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.34,
+   "steps": 1
+  },
+  {
+   "part": "part_000768.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.47,
+   "steps": 3
+  },
+  {
+   "part": "part_000769.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 1
+  },
+  {
+   "part": "part_000770.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.46,
+   "steps": 1
+  },
+  {
+   "part": "part_000771.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000772.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000773.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000774.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000775.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.63,
+   "steps": 1
+  },
+  {
+   "part": "part_000776.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.86,
+   "steps": 4
+  },
+  {
+   "part": "part_000777.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000778.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000779.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.01,
+   "steps": 1
+  },
+  {
+   "part": "part_000780.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000781.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.03,
+   "steps": 1
+  },
+  {
+   "part": "part_000782.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.39,
+   "steps": 1
+  },
+  {
+   "part": "part_000783.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.01,
+   "steps": 4
+  },
+  {
+   "part": "part_000784.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000785.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 3
+  },
+  {
+   "part": "part_000786.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000787.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000788.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.24,
+   "steps": 2
+  },
+  {
+   "part": "part_000789.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.81,
+   "steps": 1
+  },
+  {
+   "part": "part_000790.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000791.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000792.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000793.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000794.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000795.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000796.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000797.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000798.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.93,
+   "steps": 1
+  },
+  {
+   "part": "part_000799.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.31,
+   "steps": 1
+  },
+  {
+   "part": "part_000800.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000801.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.84,
+   "steps": 4
+  },
+  {
+   "part": "part_000802.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000803.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000804.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000805.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000806.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000807.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000808.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 2
+  },
+  {
+   "part": "part_000809.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000810.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000811.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.25,
+   "steps": 1
+  },
+  {
+   "part": "part_000812.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.36,
+   "steps": 1
+  },
+  {
+   "part": "part_000813.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000814.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000815.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000816.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000817.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 2
+  },
+  {
+   "part": "part_000818.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000819.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000820.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000821.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.35,
+   "steps": 1
+  },
+  {
+   "part": "part_000822.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000823.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.05,
+   "steps": 1
+  },
+  {
+   "part": "part_000824.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.45,
+   "steps": 1
+  },
+  {
+   "part": "part_000825.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000826.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.45,
+   "steps": 1
+  },
+  {
+   "part": "part_000827.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000828.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.36,
+   "steps": 1
+  },
+  {
+   "part": "part_000829.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000830.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000831.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000832.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.47,
+   "steps": 1
+  },
+  {
+   "part": "part_000833.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.47,
+   "steps": 1
+  },
+  {
+   "part": "part_000834.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.27,
+   "steps": 2
+  },
+  {
+   "part": "part_000835.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000836.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000837.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000838.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000839.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000840.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000841.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 1
+  },
+  {
+   "part": "part_000842.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 2
+  },
+  {
+   "part": "part_000843.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000844.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.41,
+   "steps": 2
+  },
+  {
+   "part": "part_000845.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000846.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000847.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 1
+  },
+  {
+   "part": "part_000848.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 2
+  },
+  {
+   "part": "part_000849.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.88,
+   "steps": 4
+  },
+  {
+   "part": "part_000850.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.02,
+   "steps": 1
+  },
+  {
+   "part": "part_000851.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000852.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000853.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000854.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.46,
+   "steps": 1
+  },
+  {
+   "part": "part_000855.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.5,
+   "steps": 1
+  },
+  {
+   "part": "part_000856.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000857.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.29,
+   "steps": 2
+  },
+  {
+   "part": "part_000858.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000859.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000860.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000861.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000862.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000863.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.39,
+   "steps": 3
+  },
+  {
+   "part": "part_000864.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000865.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000866.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000867.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000868.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 2
+  },
+  {
+   "part": "part_000869.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000870.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000871.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.64,
+   "steps": 1
+  },
+  {
+   "part": "part_000872.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.8,
+   "steps": 2
+  },
+  {
+   "part": "part_000873.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.44,
+   "steps": 1
+  },
+  {
+   "part": "part_000874.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000875.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.65,
+   "steps": 2
+  },
+  {
+   "part": "part_000876.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 1
+  },
+  {
+   "part": "part_000877.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.24,
+   "steps": 1
+  },
+  {
+   "part": "part_000878.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000879.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000880.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.94,
+   "steps": 4
+  },
+  {
+   "part": "part_000881.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000882.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.42,
+   "steps": 1
+  },
+  {
+   "part": "part_000883.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000884.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000885.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.77,
+   "steps": 1
+  },
+  {
+   "part": "part_000886.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.25,
+   "steps": 1
+  },
+  {
+   "part": "part_000887.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000888.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000889.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000890.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000891.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000892.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000893.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000894.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000895.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000896.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.91,
+   "steps": 4
+  },
+  {
+   "part": "part_000897.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000898.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000899.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000900.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000901.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.53,
+   "steps": 1
+  },
+  {
+   "part": "part_000902.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.12,
+   "steps": 1
+  },
+  {
+   "part": "part_000903.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000904.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.3,
+   "steps": 1
+  },
+  {
+   "part": "part_000905.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000906.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.4,
+   "steps": 3
+  },
+  {
+   "part": "part_000907.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000908.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000909.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 2
+  },
+  {
+   "part": "part_000910.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000911.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.43,
+   "steps": 2
+  },
+  {
+   "part": "part_000912.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.81,
+   "steps": 1
+  },
+  {
+   "part": "part_000913.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.0,
+   "steps": 4
+  },
+  {
+   "part": "part_000914.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000915.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000916.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000917.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000918.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.32,
+   "steps": 1
+  },
+  {
+   "part": "part_000919.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.71,
+   "steps": 1
+  },
+  {
+   "part": "part_000920.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000921.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 2
+  },
+  {
+   "part": "part_000922.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000923.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.18,
+   "steps": 1
+  },
+  {
+   "part": "part_000924.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.21,
+   "steps": 2
+  },
+  {
+   "part": "part_000925.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000926.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000927.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000928.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000929.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.33,
+   "steps": 2
+  },
+  {
+   "part": "part_000930.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000931.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000932.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.07,
+   "steps": 1
+  },
+  {
+   "part": "part_000933.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000934.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000935.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.3,
+   "steps": 1
+  },
+  {
+   "part": "part_000936.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.7,
+   "steps": 2
+  },
+  {
+   "part": "part_000937.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000938.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000939.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 2
+  },
+  {
+   "part": "part_000940.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000941.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000942.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000943.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.39,
+   "steps": 1
+  },
+  {
+   "part": "part_000944.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.64,
+   "steps": 1
+  },
+  {
+   "part": "part_000945.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.21,
+   "steps": 1
+  },
+  {
+   "part": "part_000946.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 2
+  },
+  {
+   "part": "part_000947.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000948.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.64,
+   "steps": 1
+  },
+  {
+   "part": "part_000949.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.77,
+   "steps": 1
+  },
+  {
+   "part": "part_000950.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 2
+  },
+  {
+   "part": "part_000951.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000952.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.23,
+   "steps": 1
+  },
+  {
+   "part": "part_000953.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.52,
+   "steps": 1
+  },
+  {
+   "part": "part_000954.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.38,
+   "steps": 1
+  },
+  {
+   "part": "part_000955.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.77,
+   "steps": 1
+  },
+  {
+   "part": "part_000956.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.27,
+   "steps": 1
+  },
+  {
+   "part": "part_000957.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000958.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.86,
+   "steps": 1
+  },
+  {
+   "part": "part_000959.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000960.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.62,
+   "steps": 1
+  },
+  {
+   "part": "part_000961.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.22,
+   "steps": 1
+  },
+  {
+   "part": "part_000962.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.69,
+   "steps": 1
+  },
+  {
+   "part": "part_000963.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.16,
+   "steps": 1
+  },
+  {
+   "part": "part_000964.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.49,
+   "steps": 1
+  },
+  {
+   "part": "part_000965.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 2
+  },
+  {
+   "part": "part_000966.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000967.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.1,
+   "steps": 1
+  },
+  {
+   "part": "part_000968.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.19,
+   "steps": 1
+  },
+  {
+   "part": "part_000969.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.08,
+   "steps": 1
+  },
+  {
+   "part": "part_000970.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 1
+  },
+  {
+   "part": "part_000971.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.09,
+   "steps": 1
+  },
+  {
+   "part": "part_000972.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.38,
+   "steps": 1
+  },
+  {
+   "part": "part_000973.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.56,
+   "steps": 1
+  },
+  {
+   "part": "part_000974.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.38,
+   "steps": 1
+  },
+  {
+   "part": "part_000975.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000976.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000977.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 1
+  },
+  {
+   "part": "part_000978.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 2
+  },
+  {
+   "part": "part_000979.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.14,
+   "steps": 1
+  },
+  {
+   "part": "part_000980.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.52,
+   "steps": 1
+  },
+  {
+   "part": "part_000981.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 1
+  },
+  {
+   "part": "part_000982.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.11,
+   "steps": 1
+  },
+  {
+   "part": "part_000983.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000984.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.13,
+   "steps": 2
+  },
+  {
+   "part": "part_000985.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.29,
+   "steps": 2
+  },
+  {
+   "part": "part_000986.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 1
+  },
+  {
+   "part": "part_000987.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.06,
+   "steps": 4
+  },
+  {
+   "part": "part_000988.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.06,
+   "steps": 1
+  },
+  {
+   "part": "part_000989.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.38,
+   "steps": 1
+  },
+  {
+   "part": "part_000990.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 1.4,
+   "steps": 1
+  },
+  {
+   "part": "part_000991.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.53,
+   "steps": 1
+  },
+  {
+   "part": "part_000992.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.74,
+   "steps": 2
+  },
+  {
+   "part": "part_000993.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000994.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.17,
+   "steps": 2
+  },
+  {
+   "part": "part_000995.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.15,
+   "steps": 1
+  },
+  {
+   "part": "part_000996.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.33,
+   "steps": 1
+  },
+  {
+   "part": "part_000997.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.28,
+   "steps": 1
+  },
+  {
+   "part": "part_000998.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.2,
+   "steps": 1
+  },
+  {
+   "part": "part_000999.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "seconds": 0.34,
+   "steps": 1
+  }
+ ]
+}

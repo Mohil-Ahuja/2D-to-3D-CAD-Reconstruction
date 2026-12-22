@@ -1,68 +1,84 @@
 # 2D-to-3D CAD reconstruction
 
-Turns three drawing views of a part (front, top and right) into an editable 3D model, saved as a STEP file.
+Turns a three-view drawing of a part into a 3D model, then draws the model again to check that it matches.
 
-A neural network reads the views and writes a list of CAD operations: draw a rectangle, extrude it, cut a hole, round the edges. [build123d](https://github.com/gumyr/build123d) then runs those operations to build the solid. The result is a sequence of steps you can change, not a mesh.
+You give it a DXF file with front, top and right views. You get a STEP file and a short [build123d](https://github.com/gumyr/build123d) script you can edit. It runs on an ordinary CPU and needs no training.
 
-This is an early research project. **It does not reconstruct parts accurately yet.** The measured results are below.
+```console
+$ python -m drawing2part plate.dxf
+Saved plate.step and plate.py (1 steps)
+Verified: drawing the part again gives the same lines.
+```
 
 ## Results
 
-Measured on the 100 test parts, none of which were used in training. A part that fails to build counts as zero overlap.
+Each part was drawn, rebuilt from the drawing alone, and compared with the original.
 
-| | Unrestricted output | Valid sequences only |
-|:--|--:|--:|
-| Parts that build | 0% | 70% |
-| Right list of operations | 0% | 29% |
-| Average overlap with the true part (IoU) | 0.00 | 0.11 |
-| Average overlap, ignoring size | 0.00 | 0.17 |
-| Exactly right | 0% | 0% |
+| 1,005 generated parts | |
+|:--|--:|
+| Rebuilt exactly (IoU above 0.9999) | 1,003 |
+| Passed the redraw check | 1,002 |
+| Passed the check but wrong | 0 |
+| Median time per part | 0.2 s |
 
-Both columns use the same trained model. Training ignores the blank slots inside each operation, so the model never learned to write them and lost its place after the first operation. The decoder now fills those slots in and only allows values that are valid at each position.
+These are simple parts from ten families, such as plates with holes, brackets and flanges. They are the easy case, and results on real-world parts have not been measured yet. The result for each part is in [`results/exact_generated_parts.json`](results/exact_generated_parts.json).
 
-**Correction, December 2026:** earlier versions of this page and `data/eval_results.json` gave much higher scores. Those numbers can't be reproduced with this model, so they have been removed. Every number above comes from `scripts/evaluate_model.py`, and the result for each part is in [`results/`](results).
+## How it works
 
-## Why it is hard for this model
+1. **Cut space into cells.** A face seen edge-on is drawn as a line. So for the parts described below, material can only start or stop along the drawn lines, and extending those lines through space gives a small set of cells.
+2. **Work out which cells are solid.** Every line, visible or hidden, becomes a rule about the cells behind it, and so does every place where a line is absent. A constraint solver ([OR-Tools](https://developers.google.com/optimization)) finds the cells that satisfy all of them.
+3. **Write it as CAD steps.** The solid cells become a short list of extrudes and cuts.
+4. **Check it.** The finished part is drawn again and compared with the input line by line.
 
-- **The drawings leave out the size.** Each view is scaled to fit its image and has no dimensions, so a 20 mm block and a 40 mm block can look the same.
-- **Hidden edges look like visible ones.** Both are solid lines, so a hole and a boss can be hard to tell apart.
-- **Detail is lost early.** The three views are squeezed into a single vector before any operation is written.
-- **There is little training data:** 800 generated parts from 10 families.
+If more than one part fits the drawing, the solver returns the others too. If the drawing contradicts itself, it reports the lines that don't fit.
 
-## Next
+## What it can't do yet
 
-1. Draw real engineering views, with dashed hidden lines and dimensions.
-2. Let the model look at each region of the drawing instead of one summary vector.
-3. Check each answer by drawing the finished part again and comparing it with the input.
+- **Shapes:** every face must be edge-on in at least one view. That covers extrudes, cuts, holes and rounded edges along the three main directions. Cones, spheres, countersinks and faces tilted in two directions don't work, and fail the check.
+- **Drawings:** the DXF must be to scale, in third-angle layout, with hidden lines on their own layer or linetype. Remove borders, dimensions and notes first. Scans and photos don't work.
+- **Section views** are not read.
 
-## Try it
+## Install
 
-You need Python 3.12 and [Git LFS](https://git-lfs.com), which downloads the trained model (123 MB).
+You need Python 3.12.
 
 ```bash
 git clone https://github.com/Mohil-Ahuja/2D-to-3D-CAD-Reconstruction
 cd 2D-to-3D-CAD-Reconstruction
 pip install -r requirements.txt
+```
 
-python scripts/run_inference.py --model models/best_model.pt \
-  --views data/views/part_000930_front.png data/views/part_000930_top.png data/views/part_000930_right.png \
-  --output part.step
+To try it without a drawing, make one from a STEP file first:
+
+```bash
+python -m drawing2part data/parts/part_000214.step --draw -o plate.dxf
+python -m drawing2part plate.dxf
 ```
 
 | To do this | Run |
 |:--|:--|
-| Open the demo in a browser | `streamlit run drawing2part/app/streamlit_app.py` |
-| Repeat the evaluation | `python scripts/evaluate_model.py --split test` |
-| Make a new dataset | `python scripts/generate_dataset.py --num-parts 1000 --output-dir data/` |
-| Train | `python scripts/train_model.py --data-dir data/ --epochs 50` |
+| Repeat the benchmark | `python scripts/evaluate_exact.py data/parts` |
 | Run the tests | `python -m pytest` |
 
-The demo also lists holes that are hard to drill and gives a rough cost. The cost uses fixed example rates, so don't quote from it.
+## The earlier neural network
+
+This project began as a neural network that reads pictures of the three views and writes CAD operations. The code and trained model are still here, but it isn't accurate. On 100 test parts it had not been trained on:
+
+| | Unrestricted output | Valid sequences only |
+|:--|--:|--:|
+| Parts that build | 0% | 70% |
+| Average overlap with the true part (IoU) | 0.00 | 0.11 |
+| Exactly right | 0% | 0% |
+
+These numbers can't be compared directly with the table at the top. The network gets small pictures with no scale, while the solver gets exact lines at true size.
+
+**Correction, December 2026:** earlier versions of this page and `data/eval_results.json` gave much higher scores for the network. Those numbers can't be reproduced with this model, so they have been removed. The numbers above come from `scripts/evaluate_model.py`.
 
 ## Related work
 
-- [DeepCAD](https://arxiv.org/abs/2105.09492), which introduced generating CAD models as a sequence of operations
-- [Drawing2CAD](https://github.com/lllssc/Drawing2CAD), which generates CAD models from vector drawings
+- [Ortho2CAD](https://arxiv.org/abs/2607.08891) and [Drawing2CAD](https://arxiv.org/abs/2508.18733) train neural networks to turn drawings into CAD models.
+- [ICAD](https://arxiv.org/abs/2611.37246) rebuilds CAD models from 3D meshes by search, without training.
+- [Solid reconstruction using two-stage extrusion](https://www.sciencedirect.com/science/article/abs/pii/S0010448500000798) is an earlier geometric method for three-view drawings.
 
 ## License
 
