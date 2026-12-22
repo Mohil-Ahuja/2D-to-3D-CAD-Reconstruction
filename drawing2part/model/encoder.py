@@ -73,11 +73,11 @@ class MultiViewEncoder(nn.Module):
     """
     Encodes 3 views independently, then fuses them into a single embedding.
     """
-    def __init__(self, view_dim=512, fused_dim=512):
+    def __init__(self, view_dim=512, fused_dim=512, pretrained=True):
         super().__init__()
         
         # We share weights across views
-        self.encoder = ViewEncoder(output_dim=view_dim, pretrained=True)
+        self.encoder = ViewEncoder(output_dim=view_dim, pretrained=pretrained)
         
         # Fusion layer (3 views * view_dim -> fused_dim)
         self.fusion = nn.Sequential(

@@ -16,7 +16,7 @@ from drawing2part.analysis.ballooning import generate_bill_of_characteristics
 from drawing2part.executor.sequence_executor import execute_op_sequence
 from drawing2part.cad_kernel.step_export import export_part
 from drawing2part.data_gen.op_vocabulary import encode_sequence, decode_sequence
-from drawing2part.cad_kernel.primitives import compute_volumetric_iou, compute_chamfer_distance
+from drawing2part.cad_kernel.metrics import scale_free_iou, volumetric_iou
 from drawing2part.model.drawing2part_model import Drawing2PartModel
 
 st.set_page_config(page_title="Drawing2Part", layout="wide")
@@ -26,7 +26,7 @@ def load_model():
     model_path = os.path.join(os.path.dirname(__file__), '..', '..', 'models', 'best_model.pt')
     if os.path.exists(model_path):
         try:
-            model = Drawing2PartModel()
+            model = Drawing2PartModel(pretrained=False)
             model.load_state_dict(torch.load(model_path, map_location='cpu'))
             model.eval()
             return model, True
@@ -153,7 +153,7 @@ with tab2:
                 views_tensor = torch.cat(views, dim=0).unsqueeze(0)  # Shape: [1, 3, 256, 256]
                 
                 with torch.no_grad():
-                    pred_tokens = model.generate(views_tensor, max_len=64)
+                    pred_tokens = model.generate(views_tensor)
                 
                 # Decode tokens to operations
                 pred_ops = decode_sequence(pred_tokens) if pred_tokens else []
@@ -236,8 +236,8 @@ with tab3:
             stored_pred_tokens = encode_sequence(st.session_state.predicted_ops) if st.session_state.predicted_ops else []
             
             # Compute evaluation metrics
-            vol_iou = compute_volumetric_iou(part, gt_part) if gt_part else 0.0
-            chamfer_dist = compute_chamfer_distance(part, gt_part) if gt_part else 0.0
+            vol_iou = volumetric_iou(part, gt_part) if gt_part else 0.0
+            shape_iou = scale_free_iou(part, gt_part) if gt_part else 0.0
             seq_match = stored_pred_tokens == stored_gt_tokens
             
             st.subheader("🤖 Prediction Metrics")
@@ -252,8 +252,8 @@ with tab3:
                 st.caption("Volume Intersection over Union (0-1, higher better)")
             
             with metric_col3:
-                st.metric("Chamfer Distance (mm)", f"{chamfer_dist:.2f}")
-                st.caption("Point cloud distance between shapes")
+                st.metric("Shape-only IoU", f"{shape_iou:.3f}")
+                st.caption("IoU after matching the overall size, which the views do not show")
         
         st.subheader("🛠️ Design for Manufacturability (DFM)")
         dfm_report = run_dfm_checks(part)
@@ -268,7 +268,7 @@ with tab3:
         if dfm_report["warnings"]:
             st.write("**Warnings & Recommendations:**")
             for w in dfm_report["warnings"]:
-                priority = "🔴 HIGH" if w["type"] in ["deep_hole", "missing_fillets"] else "🟡 MEDIUM"
+                priority = "🔴 HIGH" if w["type"] == "deep_hole" else "🟡 MEDIUM"
                 st.write(f"{priority} - **{w['type']}**: {w['message']}")
         
         st.subheader("🎈 Auto-Ballooning (Bill of Characterisitcs)")

@@ -26,7 +26,7 @@ def main():
     device = torch.device(args.device)
     
     # 1. Load model
-    model = Drawing2PartModel().to(device)
+    model = Drawing2PartModel(pretrained=False).to(device)
     try:
         model.load_state_dict(torch.load(args.model, map_location=device))
         print(f"Loaded model weights from {args.model}")
@@ -55,7 +55,7 @@ def main():
     
     # 3. Generate tokens
     print("Generating CAD sequence autoregressively...")
-    pred_tokens = model.generate(stacked_views, max_len=64)
+    pred_tokens = model.generate(stacked_views)
     
     # 4. Decode to sequence of op dicts
     pred_ops = decode_sequence(pred_tokens)

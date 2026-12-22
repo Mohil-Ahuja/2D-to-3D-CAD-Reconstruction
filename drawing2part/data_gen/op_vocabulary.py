@@ -271,3 +271,43 @@ def decode_sequence(tokens: List[int]) -> List[dict]:
             continue  # skip malformed ops
 
     return ops
+
+
+# ---------------------------------------------------------------------------
+# Sequence grammar
+# ---------------------------------------------------------------------------
+# How many values each parameter slot can take. Slots past the end of the list
+# always hold PAD.
+_SLOT_SIZES = {
+    "new_sketch": [len(PLANES), N_BINS, N_BINS, N_BINS],
+    "end_sketch": [],
+    "rect": [N_BINS] * 4,
+    "circle": [N_BINS] * 3,
+    "line": [N_BINS] * 4,
+    "arc": [N_BINS] * 5,
+    "extrude": [N_BINS, len(DIRECTIONS)],
+    "cut": [N_BINS, len(DIRECTIONS)],
+    "fillet": [N_BINS, len(EDGE_SELECTORS)],
+    "chamfer": [N_BINS, len(EDGE_SELECTORS)],
+    "polar_pattern": [N_BINS] * 3,
+    "rect_pattern": [N_BINS] * 5,
+}
+
+
+def allowed_tokens(tokens: List[int]) -> range:
+    """Token IDs that can legally follow `tokens`, which starts with SOS.
+
+    The training loss ignores PAD, so the model never learns to emit the PAD
+    slots inside an operation. Decoding has to supply them, otherwise every
+    token after the first operation is read from the wrong slot.
+    """
+    body = tokens[1:]
+    slot = len(body) % (1 + MAX_PARAMS_PER_OP)
+    if slot == 0:
+        # EOS sits directly before the op-type tokens.
+        first = SPECIAL_TOKENS["EOS"] if body else _op_type_offset()
+        return range(first, PARAM_TOKEN_OFFSET)
+    sizes = _SLOT_SIZES[token_to_op_type(body[len(body) - slot])]
+    if slot > len(sizes):
+        return range(SPECIAL_TOKENS["PAD"], SPECIAL_TOKENS["PAD"] + 1)
+    return range(PARAM_TOKEN_OFFSET, PARAM_TOKEN_OFFSET + sizes[slot - 1])

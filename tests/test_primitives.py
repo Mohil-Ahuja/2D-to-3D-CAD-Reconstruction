@@ -10,10 +10,10 @@ from drawing2part.cad_kernel.step_export import export_part, shape_info, validat
 from drawing2part.executor.sequence_executor import execute_op_sequence
 
 
-def test_primitives_export_and_validity():
+def test_primitives_export_and_validity(tmp_path):
     """Phase 0: Generate 5 parts, export STEP, verify watertight + positive volume."""
-    out_dir = os.path.join(os.path.dirname(__file__), "..", "data", "parts")
-    seq_dir = os.path.join(os.path.dirname(__file__), "..", "data", "sequences")
+    out_dir = str(tmp_path / "parts")
+    seq_dir = str(tmp_path / "sequences")
     os.makedirs(out_dir, exist_ok=True)
     os.makedirs(seq_dir, exist_ok=True)
 
@@ -49,7 +49,6 @@ def test_primitives_export_and_validity():
               f"edges={info['num_edges']}  verts={info['num_vertices']}")
 
     print(f"\n  All {len(results)} parts passed.")
-    return results
 
 
 def test_executor_primitives():
@@ -82,9 +81,5 @@ def test_executor_primitives():
         print(f"  OK {name}: executed successfully, vol={info['volume']:.1f}")
     
     print(f"\n  All {len(primitives)} primitive sequences executed successfully.")
-    return True
 
-
-if __name__ == "__main__":
-    test_primitives_export_and_validity()
 

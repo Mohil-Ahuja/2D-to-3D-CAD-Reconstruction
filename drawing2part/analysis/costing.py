@@ -32,13 +32,13 @@ def estimate_cost(part, material: str = "aluminum_6061") -> Dict[str, Any]:
     feature_breakdown = {"holes": 0, "fillets": 0, "other": 0}
     
     for feat in features:
-        if feat["type"] == "cylindrical":
+        if feat["type"] == "cylindrical" and feat["is_hole"]:
             machining_cost += MACHINE_RATES["hole"]
             feature_breakdown["holes"] += 1
         elif feat["type"] == "toroidal_fillet":
             machining_cost += MACHINE_RATES["fillet"]
             feature_breakdown["fillets"] += 1
-        elif feat["type"] not in ["planar"]:
+        elif feat["type"] not in ["planar", "cylindrical"]:
             machining_cost += MACHINE_RATES["complex"]
             feature_breakdown["other"] += 1
             

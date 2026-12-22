@@ -1,0 +1,926 @@
+{
+ "summary": {
+  "split": "test",
+  "samples": 100,
+  "exact_match": 0.0,
+  "op_types_match": 0.29,
+  "built": 0.7,
+  "mean_iou": 0.1056,
+  "median_iou": 0.081,
+  "mean_scale_free_iou": 0.1669,
+  "mean_iou_by_template": {
+   "block_holes": 0.118,
+   "boss_plate": 0.041,
+   "chamfered_block": 0.2222,
+   "filleted_bracket": 0.0968,
+   "flange_plate": 0.012,
+   "l_bracket": 0.1295,
+   "pocket_block": 0.2381,
+   "slotted_plate": 0.047,
+   "stepped_shaft": 0.0249,
+   "u_channel": 0.0574
+  }
+ },
+ "rows": [
+  {
+   "part_id": "part_000686",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000214",
+   "template": "slotted_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000363",
+   "template": "block_holes",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1569,
+   "scale_free_iou": 0.5093
+  },
+  {
+   "part_id": "part_000379",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.0367,
+   "scale_free_iou": 0.2529
+  },
+  {
+   "part_id": "part_000166",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000373",
+   "template": "block_holes",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000854",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000650",
+   "template": "l_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1423,
+   "scale_free_iou": 0.3157
+  },
+  {
+   "part_id": "part_000464",
+   "template": "boss_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.0859,
+   "scale_free_iou": 0.024
+  },
+  {
+   "part_id": "part_000954",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.2054,
+   "scale_free_iou": 0.3855
+  },
+  {
+   "part_id": "part_000947",
+   "template": "u_channel",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0459,
+   "scale_free_iou": 0.1027
+  },
+  {
+   "part_id": "part_000103",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000887",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.3402,
+   "scale_free_iou": 0.3759
+  },
+  {
+   "part_id": "part_000978",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.35,
+   "scale_free_iou": 0.3637
+  },
+  {
+   "part_id": "part_000875",
+   "template": "boss_plate",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.1126,
+   "scale_free_iou": 0.1282
+  },
+  {
+   "part_id": "part_000081",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000296",
+   "template": "l_bracket",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.1218,
+   "scale_free_iou": 0.2075
+  },
+  {
+   "part_id": "part_000791",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.2015,
+   "scale_free_iou": 0.1865
+  },
+  {
+   "part_id": "part_000233",
+   "template": "boss_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.121,
+   "scale_free_iou": 0.0858
+  },
+  {
+   "part_id": "part_000677",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000046",
+   "template": "slotted_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000071",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000721",
+   "template": "boss_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000196",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.134,
+   "scale_free_iou": 0.3004
+  },
+  {
+   "part_id": "part_000591",
+   "template": "u_channel",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0607,
+   "scale_free_iou": 0.0934
+  },
+  {
+   "part_id": "part_000370",
+   "template": "l_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1317,
+   "scale_free_iou": 0.2859
+  },
+  {
+   "part_id": "part_000882",
+   "template": "block_holes",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.2789,
+   "scale_free_iou": 0.2659
+  },
+  {
+   "part_id": "part_000906",
+   "template": "stepped_shaft",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0403,
+   "scale_free_iou": 0.0495
+  },
+  {
+   "part_id": "part_000633",
+   "template": "u_channel",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0572,
+   "scale_free_iou": 0.1257
+  },
+  {
+   "part_id": "part_000643",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1542,
+   "scale_free_iou": 0.2037
+  },
+  {
+   "part_id": "part_000849",
+   "template": "stepped_shaft",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.0412,
+   "scale_free_iou": 0.0891
+  },
+  {
+   "part_id": "part_000300",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000565",
+   "template": "block_holes",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0968,
+   "scale_free_iou": 0.4005
+  },
+  {
+   "part_id": "part_000080",
+   "template": "boss_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000387",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000127",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.1524,
+   "scale_free_iou": 0.4166
+  },
+  {
+   "part_id": "part_000549",
+   "template": "u_channel",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0507,
+   "scale_free_iou": 0.1265
+  },
+  {
+   "part_id": "part_000470",
+   "template": "l_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1735,
+   "scale_free_iou": 0.4469
+  },
+  {
+   "part_id": "part_000747",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000044",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.1071,
+   "scale_free_iou": 0.3942
+  },
+  {
+   "part_id": "part_000826",
+   "template": "block_holes",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000270",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1743,
+   "scale_free_iou": 0.1686
+  },
+  {
+   "part_id": "part_000618",
+   "template": "stepped_shaft",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0248,
+   "scale_free_iou": 0.0822
+  },
+  {
+   "part_id": "part_000352",
+   "template": "boss_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000867",
+   "template": "stepped_shaft",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0079,
+   "scale_free_iou": 0.0973
+  },
+  {
+   "part_id": "part_000367",
+   "template": "block_holes",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.1819,
+   "scale_free_iou": 0.2311
+  },
+  {
+   "part_id": "part_000099",
+   "template": "l_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.125,
+   "scale_free_iou": 0.215
+  },
+  {
+   "part_id": "part_000389",
+   "template": "stepped_shaft",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.039,
+   "scale_free_iou": 0.09
+  },
+  {
+   "part_id": "part_000094",
+   "template": "l_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1253,
+   "scale_free_iou": 0.222
+  },
+  {
+   "part_id": "part_000990",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000344",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1841,
+   "scale_free_iou": 0.28
+  },
+  {
+   "part_id": "part_000781",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000220",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.2599,
+   "scale_free_iou": 0.2883
+  },
+  {
+   "part_id": "part_000159",
+   "template": "boss_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000964",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000348",
+   "template": "block_holes",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000983",
+   "template": "slotted_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000714",
+   "template": "stepped_shaft",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0064,
+   "scale_free_iou": 0.0663
+  },
+  {
+   "part_id": "part_000163",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.1918,
+   "scale_free_iou": 0.257
+  },
+  {
+   "part_id": "part_000825",
+   "template": "slotted_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.235,
+   "scale_free_iou": 0.3887
+  },
+  {
+   "part_id": "part_000777",
+   "template": "u_channel",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0761,
+   "scale_free_iou": 0.207
+  },
+  {
+   "part_id": "part_000006",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.0579,
+   "scale_free_iou": 0.2771
+  },
+  {
+   "part_id": "part_000890",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.2466,
+   "scale_free_iou": 0.212
+  },
+  {
+   "part_id": "part_000828",
+   "template": "block_holes",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.2059,
+   "scale_free_iou": 0.2605
+  },
+  {
+   "part_id": "part_000284",
+   "template": "u_channel",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0572,
+   "scale_free_iou": 0.0651
+  },
+  {
+   "part_id": "part_000603",
+   "template": "boss_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000459",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.2267,
+   "scale_free_iou": 0.3259
+  },
+  {
+   "part_id": "part_000225",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.2987,
+   "scale_free_iou": 0.2866
+  },
+  {
+   "part_id": "part_000429",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.2115,
+   "scale_free_iou": 0.4611
+  },
+  {
+   "part_id": "part_000986",
+   "template": "l_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.0904,
+   "scale_free_iou": 0.1928
+  },
+  {
+   "part_id": "part_000718",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1373,
+   "scale_free_iou": 0.1505
+  },
+  {
+   "part_id": "part_000665",
+   "template": "l_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1237,
+   "scale_free_iou": 0.2499
+  },
+  {
+   "part_id": "part_000733",
+   "template": "l_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.0957,
+   "scale_free_iou": 0.1107
+  },
+  {
+   "part_id": "part_000203",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1905,
+   "scale_free_iou": 0.1854
+  },
+  {
+   "part_id": "part_000574",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.298,
+   "scale_free_iou": 0.2961
+  },
+  {
+   "part_id": "part_000027",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.322,
+   "scale_free_iou": 0.3725
+  },
+  {
+   "part_id": "part_000616",
+   "template": "boss_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000517",
+   "template": "block_holes",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.142,
+   "scale_free_iou": 0.126
+  },
+  {
+   "part_id": "part_000238",
+   "template": "u_channel",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.039,
+   "scale_free_iou": 0.0774
+  },
+  {
+   "part_id": "part_000223",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.191,
+   "scale_free_iou": 0.2425
+  },
+  {
+   "part_id": "part_000095",
+   "template": "stepped_shaft",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.0289,
+   "scale_free_iou": 0.057
+  },
+  {
+   "part_id": "part_000030",
+   "template": "boss_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000032",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000432",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.3302,
+   "scale_free_iou": 0.3715
+  },
+  {
+   "part_id": "part_000604",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.203,
+   "scale_free_iou": 0.1917
+  },
+  {
+   "part_id": "part_000089",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.2984,
+   "scale_free_iou": 0.2936
+  },
+  {
+   "part_id": "part_000558",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.2265,
+   "scale_free_iou": 0.2137
+  },
+  {
+   "part_id": "part_000913",
+   "template": "stepped_shaft",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.0175,
+   "scale_free_iou": 0.0457
+  },
+  {
+   "part_id": "part_000758",
+   "template": "slotted_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000692",
+   "template": "filleted_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000104",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.2288,
+   "scale_free_iou": 0.222
+  },
+  {
+   "part_id": "part_000754",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.244,
+   "scale_free_iou": 0.7349
+  },
+  {
+   "part_id": "part_000142",
+   "template": "u_channel",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0721,
+   "scale_free_iou": 0.0627
+  },
+  {
+   "part_id": "part_000228",
+   "template": "boss_plate",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.1312,
+   "scale_free_iou": 0.0905
+  },
+  {
+   "part_id": "part_000250",
+   "template": "chamfered_block",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.3249,
+   "scale_free_iou": 0.5026
+  },
+  {
+   "part_id": "part_000281",
+   "template": "pocket_block",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.2524,
+   "scale_free_iou": 0.4685
+  },
+  {
+   "part_id": "part_000759",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": false,
+   "iou": 0.0,
+   "scale_free_iou": 0.0
+  },
+  {
+   "part_id": "part_000025",
+   "template": "flange_plate",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.0492,
+   "scale_free_iou": 0.2946
+  },
+  {
+   "part_id": "part_000114",
+   "template": "stepped_shaft",
+   "exact_match": false,
+   "op_types_match": true,
+   "built": true,
+   "iou": 0.0183,
+   "scale_free_iou": 0.0337
+  },
+  {
+   "part_id": "part_000654",
+   "template": "l_bracket",
+   "exact_match": false,
+   "op_types_match": false,
+   "built": true,
+   "iou": 0.1651,
+   "scale_free_iou": 0.4817
+  }
+ ]
+}

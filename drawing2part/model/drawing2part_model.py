@@ -2,16 +2,16 @@ import torch
 import torch.nn as nn
 from drawing2part.model.encoder import MultiViewEncoder
 from drawing2part.model.decoder import SequenceDecoder
-from drawing2part.data_gen.op_vocabulary import SPECIAL_TOKENS
+from drawing2part.data_gen.op_vocabulary import SPECIAL_TOKENS, allowed_tokens
 
 class Drawing2PartModel(nn.Module):
     """
     Full seq2seq model: ViewEncoder -> fused_emb -> TransformerDecoder -> ops
     """
-    def __init__(self, d_model=512, nhead=8, num_layers=4, max_seq_len=256):
+    def __init__(self, d_model=512, nhead=8, num_layers=4, max_seq_len=256, pretrained=True):
         super().__init__()
         
-        self.encoder = MultiViewEncoder(view_dim=512, fused_dim=d_model)
+        self.encoder = MultiViewEncoder(view_dim=512, fused_dim=d_model, pretrained=pretrained)
         self.decoder = SequenceDecoder(
             d_model=d_model, 
             nhead=nhead, 
@@ -52,36 +52,28 @@ class Drawing2PartModel(nn.Module):
         return logits
 
     @torch.no_grad()
-    def generate(self, views, max_len=64, temperature=1.0):
+    def generate(self, views, max_len=250):
         """
-        Autoregressive generation for inference.
+        Greedy decoding for one set of views, restricted to valid sequences.
         Args:
-            views: [1, 3, H, W] (Batched size 1 for simplicity)
+            views: [1, 3, H, W]
         Returns:
-            list of predicted tokens
+            list of predicted tokens, starting with SOS
         """
         self.eval()
-        device = views.device
-        
-        # Encode views
-        fused_emb = self.encoder(views)
-        memory = fused_emb.unsqueeze(1)
-        
-        # Start token
-        tgt = torch.tensor([[SPECIAL_TOKENS["SOS"]]], dtype=torch.long, device=device)
-        
-        for _ in range(max_len):
-            logits = self.decoder(tgt, memory)
-            # Get logits for the last token
-            next_token_logits = logits[0, -1, :] / temperature
-            
-            # Greedy decoding
-            next_token = torch.argmax(next_token_logits, dim=-1).unsqueeze(0).unsqueeze(0)
-            
-            # Append next token
-            tgt = torch.cat([tgt, next_token], dim=1)
-            
-            if next_token.item() == SPECIAL_TOKENS["EOS"]:
-                break
-                
-        return tgt[0].tolist()
+        pad, eos = SPECIAL_TOKENS["PAD"], SPECIAL_TOKENS["EOS"]
+        memory = self.encoder(views).unsqueeze(1)
+        tokens = [SPECIAL_TOKENS["SOS"]]
+
+        while len(tokens) <= max_len and tokens[-1] != eos:
+            allowed = allowed_tokens(tokens)
+            if len(allowed) == 1:
+                tokens.append(allowed[0])
+                continue
+            tgt = torch.tensor([tokens], dtype=torch.long, device=views.device)
+            # PAD positions are masked here because they are masked in training.
+            logits = self.decoder(tgt, memory, tgt_key_padding_mask=(tgt == pad))
+            scores = logits[0, -1, allowed.start:allowed.stop]
+            tokens.append(allowed.start + int(scores.argmax()))
+
+        return tokens
