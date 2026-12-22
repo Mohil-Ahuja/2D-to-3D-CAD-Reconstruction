@@ -1,12 +1,13 @@
 """Finds which cells are solid so that the part gives exactly the drawing."""
 
+import itertools
 import math
 
 from ortools.sat.python import cp_model
 
-from drawing2part.exact.cells import Cells
+from drawing2part.exact.cells import WHOLE, Cells
 from drawing2part.exact.check import distance
-from drawing2part.exact.drawing import VIEWS, VISIBLE
+from drawing2part.exact.drawing import VIEWS, VISIBLE, Freeform
 
 SAME_ANGLE = 0.02  # radians
 
@@ -88,20 +89,36 @@ class Solver:
             root = self.cells.find(key)
             if root not in self.occupied:
                 self.occupied[root] = self.logic.new()
+        self.columns = {}  # lines of sight that meet no slanted surface
         self.seen = {}  # rule -> [literal that is true if it holds, view, ends, status]
         self.conflicts = []  # drawn or missing lines that the best answer can't explain
         for grid in self.cells.views:
             for points, normal, status, ends, _ in grid.fragments():
-                for point in points:
+                # Where nothing slanted is behind it, all of a fragment looks the same.
+                for point in points[1:2] if self._is_plain(grid, points, normal) else points:
                     self._constrain(grid, point, normal, status, ends)
         for crease in self.cells.creases:
             self._forbid_crease(drawing, *crease)
 
-    def _forbid_crease(self, drawing, point, reach, cells):
+    def _sides(self, grid, point, normal):
+        reach = 1e-9 * self.cells.size
+        return [tuple(p + s * reach * n for p, n in zip(point, normal)) for s in (-1, 1)]
+
+    def _is_plain(self, grid, points, normal):
+        return all(
+            self.cells.plain(grid.view, grid.interval(0, u), grid.interval(1, v))
+            for u, v in self._sides(grid, points[len(points) // 2], normal)
+        )
+
+    def _forbid_crease(self, drawing, point, cells):
         """Two surfaces may only meet in an edge where every view shows a line."""
         for view in VIEWS:
             at = point[view.u], point[view.v]
-            if all(distance(at, c) > reach for c in drawing.everything(view)):
+            # Other curves than lines and arcs are only known approximately.
+            if all(
+                distance(at, c) > (1e-3 if isinstance(c, Freeform) else 1e-5) * self.cells.size
+                for c in drawing.everything(view)
+            ):
                 break
         else:
             return
@@ -133,6 +150,16 @@ class Solver:
         """Follow a line of sight: surfaces as (depth, angle), and states between them."""
         view, cells = grid.view, self.cells
         lines = cells.grid[view.depth]
+        spot = view.name, grid.interval(0, point[0]), grid.interval(1, point[1])
+        if cells.plain(view, *spot[1:]):
+            if spot not in self.columns:
+                place = [0] * 3
+                place[view.u], place[view.v] = spot[1:]
+                states = [False]
+                for place[view.depth] in range(len(lines) - 1):
+                    states.append(self._occupied((tuple(place), WHOLE)))
+                self.columns[spot] = [(d, 0.0) for d in lines], [*states, False]
+            return self.columns[spot]
         stops = [(d, 0.0) for d in lines]
         for other in cells.views:
             if other is grid:
@@ -147,9 +174,8 @@ class Solver:
                     if piece.extruded and piece.spans(side, value):
                         angle = math.atan(piece.slope(side, value) * direction[which])
                         stops.append((piece.at(side, value), angle))
-        for rings in cells.rings.values():
-            for ring in rings:
-                stops += ring.meets(view, point, direction)
+        for surface in itertools.chain(*cells.rings.values(), cells.slopes):
+            stops += surface.meets(view, point, direction)
         stops.sort()
         place = [0.0] * 3
         place[view.u], place[view.v] = point
@@ -168,8 +194,7 @@ class Solver:
         """
         logic, size = self.logic, self.cells.size
         sides = []
-        for sign in (-1, 1):
-            at = tuple(p + sign * 1e-9 * size * n for p, n in zip(point, normal))
+        for at in self._sides(grid, point, normal):
             if grid.region(*at) is None:
                 sides.append(([], [False]))
             else:
@@ -234,6 +259,26 @@ class Solver:
             for item in shown:
                 logic.clause(-holds, logic.neg(item))
 
+    def _unequal(self):
+        """Literals that are true where two circles of one size differ in depth."""
+        found = []
+        for view in VIEWS:
+            depths = self.cells.grid[view.depth]
+            sizes = {}  # radius -> what is behind each circle
+            for x, y, radius in self.cells.full_circles[view.name]:
+                states = []
+                for f in (0.013, 0.96):
+                    place = [0.0] * 3
+                    place[view.u], place[view.v] = x + f * radius * 0.8, y + f * radius * 0.6
+                    for a, b in zip(depths, depths[1:]):
+                        place[view.depth] = (a + b) / 2
+                        states.append(self._state(place))
+                sizes.setdefault(round(radius / (1e-5 * self.cells.size)), []).append(states)
+            for columns in sizes.values():
+                for one, two in zip(columns, columns[1:]):
+                    found += [self.logic.xor(a, b) for a, b in zip(one, two)]
+        return [x for x in found if not isinstance(x, bool)]
+
     def solve(self):
         """Every way to fill the cells that fits the drawing, up to the limit.
 
@@ -260,7 +305,15 @@ class Solver:
         roots = [r for r, v in self.occupied.items() if v is not False]
         # Two answers count as different only if the difference is not a sliver.
         real = [r for r in roots if volume[r] > 1e-6 * total]
+        # If there are several answers, start with those where equal circles are equal
+        # holes, and of those with the ones that have the most material.
+        unequal = [logic.literal(x) for x in self._unequal()]
+        logic.model.maximize(
+            sum(round(1e6 * volume[r] / total) * logic.literal(self.occupied[r]) for r in real)
+            - 200_000 * sum(unequal)
+        )
         while len(found) < self.max_solutions:
+            solver.parameters.max_time_in_seconds = 10
             result = solver.solve(logic.model)
             if result not in (cp_model.OPTIMAL, cp_model.FEASIBLE):
                 self.complete = result == cp_model.INFEASIBLE

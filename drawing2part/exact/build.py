@@ -32,6 +32,17 @@ class Turned:
     loops: list
 
 
+@dataclass
+class Wedge:
+    """The part of a box on one side of a tilted plane."""
+
+    mode: str
+    low: tuple
+    high: tuple
+    normal: tuple  # points into the wedge
+    offset: float
+
+
 class PrismTable:
     """Sorts cells by the region they cover in one view and by their depth."""
 
@@ -209,6 +220,39 @@ class TurnedTable:
         return Turned(mode, self.axis, self.center, chain(segments, size))
 
 
+class WedgeTable:
+    """The two sides of a tilted face, within the box around the face."""
+
+    def __init__(self, planner, slope):
+        self.planner, self.slope = planner, slope
+        cells, near = planner.cells, []
+        for key in planner.keys:
+            point = [
+                (cells.grid[a][n] + cells.grid[a][n + 1]) / 2 for a, n in enumerate(key[0])
+            ]
+            near.append(all(a < p < b for a, p, b in zip(slope.low, point, slope.high)))
+        inside = np.array([slope.inside(cells.sample[k]) for k in planner.keys])
+        self.sides = np.array(near) & inside, np.array(near) & ~inside
+
+    def best(self, allowed, missing):
+        volume = self.planner.volume
+        best = (0.0, None)
+        for n, side in enumerate(self.sides):
+            if volume[side & ~allowed].sum() < 1e-9 * self.planner.total:
+                value = volume[side & missing].sum()
+                if value > best[0]:
+                    best = value, n
+        return best
+
+    def mask(self, choice):
+        return self.sides[choice]
+
+    def step(self, mode, choice):
+        s, sign = self.slope, 1 if choice else -1
+        normal = tuple(sign * n for n in s.normal)
+        return Wedge(mode, s.low, s.high, normal, sign * s.offset)
+
+
 class Planner:
     """Finds a short list of steps that fills exactly the solid cells."""
 
@@ -223,7 +267,7 @@ class Planner:
             TurnedTable(self, axis, center, circles)
             for (axis, center), circles in cells.circles.items()
         ]
-        self.tables = self.prisms + self.turned
+        self.tables = self.prisms + self.turned + [WedgeTable(self, s) for s in cells.slopes]
 
     def _best(self, allowed, missing):
         """The step inside `allowed` that covers the most `missing` volume."""
@@ -248,7 +292,7 @@ class Planner:
         table, choice = choice
         return table.mask(choice)
 
-    def _run(self, first):
+    def _run(self, first, most=60):
         """Start from the `first` prisms, then add and cut until the cells match."""
         steps, have = [], np.zeros(len(self.target), bool)
         for mode, choice in first:
@@ -256,7 +300,7 @@ class Planner:
             have = have & mask if mode == KEEP else have | mask
             steps.append((mode, choice))
         small = 1e-7 * self.total
-        while len(steps) < 60:
+        while len(steps) < most:
             wrong = have & ~self.target
             missing = self.target & ~have
             over, under = self.volume[wrong].sum(), self.volume[missing].sum()
@@ -291,12 +335,21 @@ class Planner:
         around = [(t, t.hull(self.target)) for t in self.turned]
         starts += [[(ADD, a)] for a in around if a[1].any()]
         starts += [[(ADD, h), (KEEP, a)] for a in around[:4] if a[1].any() for h in hulls]
-        runs = [self._run(first) for first in starts]
-        exact = [r for r in runs if r[0] < 1e-6]
-        runs = sorted(exact, key=lambda r: r[1]) or [min(runs, key=lambda r: r[:2])]
-        for _, _, steps in runs:
-            if steps:
-                yield [table.step(mode, choice) for mode, (table, choice) in steps]
+        runs, most = [], 60
+        for first in starts:
+            runs.append(self._run(first, most))
+            if runs[-1][0] < 1e-6:
+                most = min(most, runs[-1][1])
+        exact = sorted((r for r in runs if r[0] < 1e-6), key=lambda r: r[1])
+        if not exact:
+            exact = [min(runs, key=lambda r: r[:2])]
+        done = []
+        for n, first in enumerate([None] * len(exact) + starts):
+            left, _, steps = exact[n] if first is None else self._run(first)
+            if not steps or left >= 1e-6 and n or repr(steps) in done:
+                continue
+            done.append(repr(steps))
+            yield [table.step(mode, choice) for mode, (table, choice) in steps]
 
 
 def outline(grid, inside):
@@ -531,6 +584,23 @@ def to_script(steps):
 
     out = ["from build123d import *", ""]
     for n, step in enumerate(steps):
+        if isinstance(step, Wedge):
+            middle = [(a + b) / 2 for a, b in zip(step.low, step.high)]
+            above = sum(a * b for a, b in zip(step.normal, middle)) - step.offset
+            origin = [m - above * a for m, a in zip(middle, step.normal)]
+            place, spot, tilt, size = (
+                ", ".join(map(_number, values)) for values in
+                (origin, middle, step.normal, [b - a for a, b in zip(step.low, step.high)])
+            )
+            sign = {ADD: "+", CUT: "-", KEEP: "&"}[step.mode]
+            out += [
+                f"# Step {n + 1}: {step.mode}, a corner behind a tilted plane",
+                f"plane = Plane(({place}), z_dir=({tilt}))",
+                f"corner = split(Pos({spot}) * Box({size}), plane, keep=Keep.TOP)",
+                "part = corner" if n == 0 else f"part = part {sign} corner",
+                "",
+            ]
+            continue
         x, z, origin = [0, 0, 0], [0, 0, 0], [0, 0, 0]
         if isinstance(step, Turned):
             first, second = (a for a in range(3) if a != step.axis)

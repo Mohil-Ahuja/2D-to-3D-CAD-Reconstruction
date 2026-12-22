@@ -8,6 +8,8 @@ axis gives the centre.
 import math
 from dataclasses import dataclass
 
+import numpy as np
+
 from drawing2part.exact.drawing import VIEWS, Arc, Line
 
 
@@ -67,6 +69,29 @@ class Ring:
 
     def inside(self, point):
         return self.offset(point) < self.profile.radius(point[self.axis])
+
+    def gap(self, point):
+        return self.offset(point) - self.profile.radius(point[self.axis])
+
+    def mask(self, ticks):
+        """`inside` for every point of a grid."""
+        first, second = (n for n in range(3) if n != self.axis)
+        place = [[len(t) if n == m else 1 for m in range(3)] for n, t in enumerate(ticks)]
+        x = (ticks[first] - self.center[0]).reshape(place[first])
+        y = (ticks[second] - self.center[1]).reshape(place[second])
+        reach = np.array([self.profile.radius(t) for t in ticks[self.axis]])
+        return np.hypot(x, y) < reach.reshape(place[self.axis])
+
+    def reaches(self, low, width):
+        """True if the surface passes through a grid box between its two planes."""
+        near = far = 0.0
+        for c, n in zip(self.center, (n for n in range(3) if n != self.axis)):
+            a, b = low[n] - c, low[n] + width[n] - c
+            near += max(a, -b, 0.0) ** 2
+            far += max(-a, b) ** 2
+        p = self.profile
+        radii = sorted((p.radius(p.low), p.radius(p.high)))
+        return near < radii[1] ** 2 and far > radii[0] ** 2
 
     def meets(self, view, point, direction):
         """Where a line of sight crosses the surface, as (depth, angle) pairs."""

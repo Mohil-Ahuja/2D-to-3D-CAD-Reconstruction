@@ -51,6 +51,12 @@ PARTS = {
     # The chamfers meet in an inner corner, so no single cut makes them both.
     "chamfered elbow": chamfer(ELBOW.faces().sort_by(Axis.Z)[-1].edges(), 2),
     # The slot opens the ring, and the pins must not be taken for holes.
+    "cut corner": split(BLOCK, Plane(origin=(12, 7, 2), z_dir=(1, 1, 1)), keep=Keep.BOTTOM),
+    "two cut corners": split(
+        split(BLOCK, Plane(origin=(18, 13, 8), z_dir=(1, 2, 1.5)), keep=Keep.BOTTOM),
+        Plane(origin=(-18, -10, 8), z_dir=(-1, -1, 1.5)),
+        keep=Keep.BOTTOM,
+    ),
     "open ring": RING - Pos(18, 0, 0) * Box(10, 4, 6) + Pos(0, 18, 3) * Cylinder(1, 4),
 }
 
@@ -65,11 +71,18 @@ def test_part_is_rebuilt_exactly(name):
 
 
 def test_unsupported_shape_is_not_verified():
-    # The cut corner is not edge-on in any view, so no answer may pass the check.
-    corner = Plane(origin=(12, 7, 2), z_dir=(1, 1, 1))
-    part = split(BLOCK, corner, keep=Keep.BOTTOM)
-    assert part.volume < BLOCK.volume
+    # A hole that is askew to all views is not found, so no answer may pass the check.
+    part = BLOCK - Rot(20, 35, 0) * Cylinder(3, 60)
     assert not any(a.verified for a in reconstruct(draw(part)).answers)
+
+
+def test_fullest_answer_comes_first():
+    # A small notch in a corner has the same drawing as the cut corners here.
+    part = chamfer(BLOCK.edges(), 3)
+    result = reconstruct(draw(part))
+    assert all(a.verified for a in result.answers)
+    assert len(result.answers) > 1
+    assert volumetric_iou(result.answers[0].part, part) == pytest.approx(1, abs=1e-6)
 
 
 def test_missing_line_is_reported():

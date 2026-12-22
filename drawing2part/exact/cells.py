@@ -3,9 +3,10 @@
 Every face that is seen edge-on is drawn as a line, so a part whose faces are
 all edge-on in some view can only change from solid to empty along the drawn
 lines. Extruding those lines through space gives the cells. Cones, spheres and
-other surfaces of revolution cut the cells further.
+other surfaces of revolution cut the cells further, and so do tilted flat faces.
 """
 
+import functools
 import itertools
 import math
 from bisect import bisect_right
@@ -16,6 +17,10 @@ import numpy as np
 from drawing2part.exact.drawing import VIEWS, Arc, Drawing, Line
 from drawing2part.exact.revolve import find_candidates, silhouettes
 from drawing2part.exact.tidy import tidy
+from drawing2part.exact.tilt import find_slopes
+
+
+WHOLE = ((), (), (), ())  # the signature of a box that nothing crosses
 
 
 class Piece:
@@ -54,6 +59,14 @@ class Piece:
     def spans(self, axis, value):
         low, high = sorted((self.lo[axis], self.hi[axis]))
         return low < value < high
+
+    def gap(self, u, v):
+        """Distance of a point from the whole line or circle, with a sign."""
+        c = self.curve
+        if isinstance(c, Arc):
+            return math.dist((u, v), c.center) - c.radius
+        x, y = c.q[0] - c.p[0], c.q[1] - c.p[1]
+        return ((u - c.p[0]) * y - (v - c.p[1]) * x) / math.hypot(x, y)
 
     def above(self, u, v):
         if u <= self.lo[0]:
@@ -115,6 +128,29 @@ def _crossings(a, b, tol):
     return found
 
 
+def _meeting_point(one, two, point, size):
+    """The point on both of two surfaces that is close to a given point, or None."""
+
+    def gaps(p):
+        return np.array([
+            s.gap(p[grid.view.u], p[grid.view.v]) if grid else s.gap(p)
+            for grid, s in (one, two)
+        ])
+
+    p, step = np.array(point), 1e-6 * size
+    for _ in range(12):
+        off = gaps(p)
+        if np.abs(off).max() < 1e-9 * size:
+            break
+        slopes = np.array([
+            (gaps(p + move) - gaps(p - move)) / (2 * step) for move in np.eye(3) * step
+        ]).T
+        p = p - np.linalg.lstsq(slopes, off, rcond=1e-6)[0]
+    else:
+        return None
+    return p.tolist() if math.dist(p, point) < size / 4 else None
+
+
 def _is_straight(curve, tol):
     return isinstance(curve, Line) and (
         abs(curve.p[0] - curve.q[0]) < tol or abs(curve.p[1] - curve.q[1]) < tol
@@ -124,8 +160,8 @@ def _is_straight(curve, tol):
 class ViewGrid:
     """One view cut up by the grid lines of its two axes."""
 
-    def __init__(self, view, curves, grid, tol, round_edges=()):
-        self.view, self.tol = view, tol
+    def __init__(self, view, curves, grid, tol, round_edges=(), freeform=()):
+        self.view, self.tol, self.freeform = view, tol, freeform
         self.lines = (grid[view.u], grid[view.v])
         self.pieces = defaultdict(list)  # box -> pieces
         # walls[a][i, k]: what is drawn on grid line i of axis a, interval k.
@@ -222,6 +258,37 @@ class ViewGrid:
                 piece.extruded = extruded is None
                 self.pieces[box].append(piece)
 
+    def outside(self):
+        """The boxes that no line separates from the space around the view."""
+        shape = [len(lines) - 1 for lines in self.lines]
+        found = np.zeros(shape, bool)
+        blocked = {box for box, pieces in self.pieces.items() if pieces}
+        for curve in self.freeform:
+            for a, b in zip(curve.points, curve.points[1:]):
+                for t in np.linspace(0, 1, 12):
+                    u, v = (x + (y - x) * t for x, y in zip(a, b))
+                    for i, j in itertools.product((-20, 20), repeat=2):
+                        at = u + i * self.tol, v + j * self.tol
+                        blocked.add((self.interval(0, at[0]), self.interval(1, at[1])))
+        queue = []
+        for axis in (0, 1):
+            for k in range(shape[1 - axis]):
+                for n, wall in ((0, 0), (shape[axis] - 1, shape[axis])):
+                    if not self.walls[axis].get((wall, k)):
+                        queue.append((n, k) if axis == 0 else (k, n))
+        while queue:
+            box = queue.pop()
+            if found[box] or box in blocked:
+                continue
+            found[box] = True
+            for axis in (0, 1):
+                for step in (-1, 1):
+                    n = box[axis] + step
+                    wall = max(box[axis], n), box[1 - axis]
+                    if 0 <= n < shape[axis] and not self.walls[axis].get(wall):
+                        queue.append((n, box[1]) if axis == 0 else (box[0], n))
+        return found
+
     def crosses(self, box):
         """True if an extruded line or arc runs through a box."""
         return any(p.extruded for p in self.pieces.get(box, ()))
@@ -278,6 +345,7 @@ class Cells:
         curves = [c for v in VIEWS for c in drawing.curves(v)]
         ends = [p for c in curves for p in ((c.p, c.q) if isinstance(c, Line) else c.ends)]
         size = max(max(p) - min(p) for p in zip(*ends))
+        freeform = drawing.freeform
         drawing = Drawing(*(tidy(drawing.curves(v), 1e-7 * size) for v in VIEWS))
         points = defaultdict(list)
         for view in VIEWS:
@@ -287,8 +355,10 @@ class Cells:
                     points[view.v].append(p[1])
         self.size = max(max(v) - min(v) for v in points.values())
         self.tol = tol = 1e-7 * self.size
+        corners = {}
         for view in VIEWS:
             curves = drawing.curves(view)
+            spots = [p for c in curves for p in ((c.p, c.q) if isinstance(c, Line) else c.ends)]
             for i, c in enumerate(curves):
                 if isinstance(c, Arc):
                     for n in range(4):
@@ -299,11 +369,23 @@ class Cells:
                             else:
                                 points[view.v].append(y)
                 for d in curves[:i]:
+                    found = _crossings(c, d, tol)
+                    spots += found
                     if _is_straight(c, tol) and _is_straight(d, tol):
                         continue
-                    for x, y in _crossings(c, d, tol):
+                    for x, y in found:
                         points[view.u].append(x)
                         points[view.v].append(y)
+            names = {tuple(round(a / (10 * tol)) for a in p): p for p in spots}
+            corners[view.name] = list(names.values())
+        self.full_circles = {
+            v.name: [
+                (*c.center, c.radius) for c in drawing.curves(v)
+                if isinstance(c, Arc) and c.sweep > 2 * math.pi - 1e-6
+            ]
+            for v in VIEWS
+        }
+        self.slopes = find_slopes(drawing, corners, tol)
         candidates = find_candidates(drawing, tol)
         for c in candidates:
             points[c.axis] += c.cuts(tol)
@@ -340,16 +422,56 @@ class Cells:
                 if ring.axis != v.depth
                 for curve in silhouettes(ring, v)
             ]
-            self.views.append(ViewGrid(v, drawing.curves(v), self.grid, tol, edges))
+            free = freeform.get(v.name, ())
+            self.views.append(ViewGrid(v, drawing.curves(v), self.grid, tol, edges, free))
         self.circles = {
             (c.axis, c.center): c.circles for c in candidates
         }  # full circles around the axis of a surface of revolution
         self.parent = {None: None}  # None stands for the empty space outside
         self.volume = defaultdict(float)
         self.sample = {}  # a point in each cell
-        self.creases = []  # (point, reach, the four cells around it)
+        self.creases = []  # (point, the four cells around it)
+        self._sort_boxes()
         self._fill()
         self._merge()
+
+    def _sort_boxes(self):
+        """Note for every box what crosses it, and which boxes are surely empty."""
+        self.shape = tuple(len(self.grid[a]) - 1 for a in range(3))
+        self.crossed = {}  # box -> round and tilted faces in it, for boxes not in one piece
+        busy = np.zeros(self.shape, bool)
+        self.void = np.zeros(self.shape, bool)
+        for g in self.views:
+            shape = [1, 1, 1]
+            shape[g.view.u], shape[g.view.v] = self.shape[g.view.u], self.shape[g.view.v]
+            self.void |= g.outside().reshape(shape)
+            table = np.zeros((shape[g.view.u], shape[g.view.v]), bool)
+            for box in g.pieces:
+                table[box] = g.crosses(box)
+            busy |= table.reshape(shape)
+        for box in np.argwhere(busy):
+            self.crossed[tuple(map(int, box))] = []
+        surfaces = [
+            ([(n,) if a == axis else range(self.shape[a]) for a in range(3)], rings)
+            for (axis, n), rings in self.rings.items()
+        ]
+        if self.slopes:
+            surfaces.append(([range(n) for n in self.shape], self.slopes))
+        for ranges, group in surfaces:
+            for box in itertools.product(*ranges):
+                low = [self.grid[a][box[a]] for a in range(3)]
+                width = [self.grid[a][box[a] + 1] - low[a] for a in range(3)]
+                near = [s for s in group if s.reaches(low, width)]
+                if near:
+                    self.crossed.setdefault(box, []).extend(near)
+
+    def plain(self, view, u, v):
+        """True if a line of sight through a box of a view meets no slanted surface."""
+        return (view.name, u, v) not in self._busy_columns
+
+    @functools.cached_property
+    def _busy_columns(self):
+        return {(v.name, box[v.u], box[v.v]) for box in self.crossed for v in VIEWS}
 
     def key(self, point):
         """The cell that holds a point, or None outside the drawing."""
@@ -360,12 +482,14 @@ class Cells:
             if not 0 <= i < len(lines) - 1:
                 return None
             box.append(i)
-        return tuple(box), tuple(
+        box = tuple(box)
+        rings = self.crossed.get(box)
+        if rings is None:
+            return box, WHOLE
+        return box, (*(
             g.signature((box[g.view.u], box[g.view.v]), point[g.view.u], point[g.view.v])
             for g in self.views
-        ) + (tuple(
-            r.inside(point) for n in range(3) for r in self.rings.get((n, box[n]), ())
-        ),)
+        ), tuple(r.inside(point) for r in rings))
 
     def find(self, key):
         parent = self.parent
@@ -389,24 +513,23 @@ class Cells:
 
     def _fill(self):
         """Find the cells in every box and estimate their volumes."""
-        shape = [len(self.grid[a]) - 1 for a in range(3)]
         # Uneven steps, so that no sample lies exactly on a line at 45 degrees.
         steps = [(np.arange(12) + shift) / 12 for shift in (0.437, 0.561, 0.519)]
-        for box in itertools.product(*map(range, shape)):
+        for box in itertools.product(*map(range, self.shape)):
             low = [self.grid[a][box[a]] for a in range(3)]
             width = [self.grid[a][box[a] + 1] - low[a] for a in range(3)]
             volume = width[0] * width[1] * width[2]
-            crowded = [
-                g for g in self.views if g.crosses((box[g.view.u], box[g.view.v]))
-            ]
-            rings = [r for n in range(3) for r in self.rings.get((n, box[n]), ())]
-            curved = any(self._reaches(r, low, width) for r in rings)
-            if not crowded and not curved:
+            rings = self.crossed.get(box)
+            if rings is None:
                 center = [w / 2 + v for v, w in zip(low, width)]
                 key = self.key(center)
                 self.volume[key] += volume
                 self.sample.setdefault(key, center)
                 continue
+            curved = bool(rings)
+            crowded = [
+                g for g in self.views if g.crosses((box[g.view.u], box[g.view.v]))
+            ]
             ticks = [
                 low[a] + width[a] * steps[a]
                 if curved or any(a in (g.view.u, g.view.v) for g in crowded)
@@ -423,18 +546,11 @@ class Cells:
                     if piece.extruded:
                         table = np.array([[piece.above(x, y) for y in ticks[v]] for x in ticks[u]])
                         # The first axis of a view always comes first in space as well.
-                        masks.append((g, np.broadcast_to(table.reshape(place), full)))
-            for r in rings if curved else ():
-                first, second = (n for n in range(3) if n != r.axis)
-                place = [[1, 1, 1] for _ in range(3)]
-                for n in range(3):
-                    place[n][n] = full[n]
-                x = (ticks[first] - r.center[0]).reshape(place[first])
-                y = (ticks[second] - r.center[1]).reshape(place[second])
-                reach = np.array([r.profile.radius(t) for t in ticks[r.axis]])
-                masks.append((None, np.hypot(x, y) < reach.reshape(place[r.axis])))
+                        masks.append((g, np.broadcast_to(table.reshape(place), full), piece))
+            for r in rings:
+                masks.append((None, r.mask(ticks), r))
             code = np.zeros(full, int)
-            for _, mask in masks:
+            for _, mask, _ in masks:
                 code = code * 2 + mask
                 if code.max() > 2**40:
                     code = np.unique(code, return_inverse=True)[1].reshape(full)
@@ -450,10 +566,13 @@ class Cells:
             if crowded:
                 self._add_thin_cells(box, low, width, crowded, steps)
         for key in self.volume:
+            if self.void[key[0]]:
+                self.union(None, key)
             self.find(key)
 
     def _find_creases(self, masks, ticks, width):
         """Note where two surfaces cross away from every grid line and drawn curve."""
+        masks = [m for m in masks if m[1].any() and not m[1].all()]
         shape = [len(t) - 1 for t in ticks]
 
         def corners(array):
@@ -462,16 +581,19 @@ class Cells:
                 for i, j, k in itertools.product((0, 1), repeat=3)
             ]
 
-        for n, (view, one) in enumerate(masks):
+        for n, (view, one, first) in enumerate(masks):
             for m in range(n):
-                other, two = masks[m]
+                other, two, second = masks[m]
                 if view is not None and view is other:
                     continue
-                pair = corners(one * 2 + two.astype(int))
+                pair = one * 2 + two.astype(int)
+                if not np.bincount(pair.ravel(), minlength=4).all():
+                    continue
+                pair = corners(pair)
                 meet = np.ones(shape, bool)
                 for value in range(4):
                     meet &= np.any([c == value for c in pair], axis=0)
-                for k, (_, third) in enumerate(masks):
+                for k, (_, third, _) in enumerate(masks):
                     if k not in (n, m) and meet.any():
                         around = corners(third)
                         meet &= np.all(around, axis=0) | ~np.any(around, axis=0)
@@ -487,19 +609,9 @@ class Cells:
                     middle = [
                         float(ticks[a][spot[a]] + ticks[a][spot[a] + 1]) / 2 for a in range(3)
                     ]
-                    self.creases.append((middle, max(width) / 6, cells))
-
-    @staticmethod
-    def _reaches(ring, low, width):
-        """True if a surface of revolution passes through a box."""
-        near = far = 0.0
-        for c, n in zip(ring.center, (n for n in range(3) if n != ring.axis)):
-            a, b = low[n] - c, low[n] + width[n] - c
-            near += max(a, -b, 0.0) ** 2
-            far += max(-a, b) ** 2
-        p = ring.profile
-        radii = sorted((p.radius(p.low), p.radius(p.high)))
-        return near < radii[1] ** 2 and far > radii[0] ** 2
+                    place = _meeting_point((view, first), (other, second), middle, max(width))
+                    if place is not None:
+                        self.creases.append((place, cells))
 
     def _add_thin_cells(self, box, low, width, crowded, steps):
         """Record cells that are too thin for the regular samples to find."""
@@ -547,9 +659,20 @@ class Cells:
                             drawn &= g.walls[side].get((i, index[other]), 0) > 0
                         if drawn:
                             continue
-                        point = [0.0] * 3
-                        for fj in (0.03, 0.27, 0.51, 0.76, 0.97):
-                            for fk in (0.04, 0.23, 0.49, 0.77, 0.96):
+                        point, sides = [0.0] * 3, []
+                        for n in (i - 1, i):
+                            box = tuple({**index, axis: n}[a] for a in range(3))
+                            if not 0 <= n < self.shape[axis]:
+                                sides.append(None)
+                            elif box in self.crossed:
+                                break
+                            else:
+                                sides.append((box, WHOLE))
+                        if len(sides) == 2:
+                            self.union(*sides)
+                            continue
+                        for fj in (0.0317, 0.2681, 0.5119, 0.7643, 0.9703):
+                            for fk in (0.0409, 0.2333, 0.4871, 0.7727, 0.9587):
                                 for a, n, f in ((first, j, fj), (second, k, fk)):
                                     low, high = self.grid[a][n], self.grid[a][n + 1]
                                     point[a] = low + (high - low) * f

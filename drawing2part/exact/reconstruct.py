@@ -27,20 +27,21 @@ class Answer:
 
 @dataclass
 class Result:
-    answers: list  # verified answers first
+    answers: list  # verified answers first, and of those the fullest first
     complete: bool  # True if there are no further answers
     conflicts: list  # lines in the drawing that contradict the rest
 
 
 def _measure(part):
-    """Volume, area and centre: the same for two answers that are the same solid."""
+    """Volume, area and centre as lengths: the same for two equal solids."""
     solids = part.solids()
     volume = sum(s.volume for s in solids)
     center = [
         sum(s.volume * tuple(s.center(CenterOf.MASS))[n] for s in solids) / volume
         for n in range(3)
     ]
-    return volume, sum(s.area for s in solids), *center
+    size = volume ** (1 / 3)
+    return size, math.sqrt(sum(s.area for s in solids)), *center
 
 
 def _build(drawing, plans, attempts=4):
@@ -70,7 +71,7 @@ def reconstruct(drawing, max_answers=8):
         if answer is None:
             continue
         shape = _measure(answer.part)
-        if any(math.dist(shape, other) < 1e-6 * (1 + abs(shape[0])) for other in shapes):
+        if any(math.dist(shape, other) < 1e-7 * shape[0] for other in shapes):
             continue
         shapes.append(shape)
         answers.append(answer)
