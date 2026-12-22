@@ -5,7 +5,8 @@ import math
 from ortools.sat.python import cp_model
 
 from drawing2part.exact.cells import Cells
-from drawing2part.exact.drawing import VISIBLE
+from drawing2part.exact.check import distance
+from drawing2part.exact.drawing import VIEWS, VISIBLE
 
 SAME_ANGLE = 0.02  # radians
 
@@ -93,9 +94,37 @@ class Solver:
             for points, normal, status, ends, _ in grid.fragments():
                 for point in points:
                     self._constrain(grid, point, normal, status, ends)
+        for crease in self.cells.creases:
+            self._forbid_crease(drawing, *crease)
+
+    def _forbid_crease(self, drawing, point, reach, cells):
+        """Two surfaces may only meet in an edge where every view shows a line."""
+        for view in VIEWS:
+            at = point[view.u], point[view.v]
+            if all(distance(at, c) > reach for c in drawing.everything(view)):
+                break
+        else:
+            return
+        logic = self.logic
+        a, b, c, d = (
+            self._occupied(cells[k])
+            for k in ((False, False), (False, True), (True, False), (True, True))
+        )
+        smooth = logic.any([
+            logic.neg(logic.any([logic.xor(a, b), logic.xor(c, d)])),
+            logic.neg(logic.any([logic.xor(a, c), logic.xor(b, d)])),
+        ])
+        if smooth is True or ("smooth", smooth) in self.seen:
+            return
+        holds = logic.new()
+        self.seen["smooth", smooth] = [holds, view.name, (at, at), 0]
+        logic.clause(-holds, smooth)
 
     def _state(self, point):
-        root = self.cells.find(self.cells.key(point))
+        return self._occupied(self.cells.key(point))
+
+    def _occupied(self, key):
+        root = self.cells.find(key)
         if root not in self.occupied:
             self.occupied[root] = self.logic.new()
         return self.occupied[root]
@@ -115,9 +144,12 @@ class Solver:
             for m in range(len(lines) - 1):
                 box = (n, m) if side == 0 else (m, n)
                 for piece in other.pieces.get(box, ()):
-                    if piece.spans(side, value):
+                    if piece.extruded and piece.spans(side, value):
                         angle = math.atan(piece.slope(side, value) * direction[which])
                         stops.append((piece.at(side, value), angle))
+        for rings in cells.rings.values():
+            for ring in rings:
+                stops += ring.meets(view, point, direction)
         stops.sort()
         place = [0.0] * 3
         place[view.u], place[view.v] = point

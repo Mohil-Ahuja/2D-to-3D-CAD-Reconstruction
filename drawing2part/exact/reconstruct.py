@@ -1,6 +1,10 @@
 """From a drawing to checked CAD models."""
 
+import itertools
+import math
 from dataclasses import dataclass
+
+from build123d import CenterOf
 
 from drawing2part.exact.build import Planner, to_script, to_solid
 from drawing2part.exact.check import differences
@@ -28,17 +32,47 @@ class Result:
     conflicts: list  # lines in the drawing that contradict the rest
 
 
+def _measure(part):
+    """Volume, area and centre: the same for two answers that are the same solid."""
+    solids = part.solids()
+    volume = sum(s.volume for s in solids)
+    center = [
+        sum(s.volume * tuple(s.center(CenterOf.MASS))[n] for s in solids) / volume
+        for n in range(3)
+    ]
+    return volume, sum(s.area for s in solids), *center
+
+
+def _build(drawing, plans, attempts=4):
+    """The first list of steps that the CAD kernel turns into the drawn part."""
+    best = None
+    for steps in itertools.islice(plans, attempts):
+        try:
+            part = to_solid(steps)
+            if part.volume <= 0:
+                continue
+            wrong = differences(drawing, draw(part))
+        except Exception:  # the kernel can't build or draw this
+            continue
+        if best is None or len(wrong) < len(best.differences):
+            best = Answer(part, to_script(steps), len(steps), wrong)
+        if not wrong:
+            break
+    return best
+
+
 def reconstruct(drawing, max_answers=8):
     """Find the parts that a three-view drawing describes."""
     solver = Solver(drawing, max_answers)
-    answers = []
+    answers, shapes = [], []
     for solution in solver.solve():
-        prisms = Planner(solver.cells, solution).plan()
-        if not prisms:
+        answer = _build(drawing, Planner(solver.cells, solution).plans())
+        if answer is None:
             continue
-        part = to_solid(prisms)
-        answers.append(
-            Answer(part, to_script(prisms), len(prisms), differences(drawing, draw(part)))
-        )
+        shape = _measure(answer.part)
+        if any(math.dist(shape, other) < 1e-6 * (1 + abs(shape[0])) for other in shapes):
+            continue
+        shapes.append(shape)
+        answers.append(answer)
     answers.sort(key=lambda a: len(a.differences))
     return Result(answers, solver.complete, solver.conflicts)

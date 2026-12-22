@@ -1,7 +1,20 @@
 import math
 
 import pytest
-from build123d import Axis, Box, Cone, Cylinder, Pos, Rot, fillet
+from build123d import (
+    Axis,
+    Box,
+    Cone,
+    Cylinder,
+    Keep,
+    Plane,
+    Pos,
+    Rot,
+    Sphere,
+    chamfer,
+    fillet,
+    split,
+)
 
 from drawing2part.cad_kernel.metrics import volumetric_iou
 from drawing2part.exact.drawing import VIEWS, draw
@@ -9,6 +22,9 @@ from drawing2part.exact.dxf import read_dxf, write_dxf
 from drawing2part.exact.reconstruct import reconstruct
 
 BLOCK = Box(40, 30, 20)
+SHAFT = Cylinder(10, 30)
+ELBOW = Box(30, 30, 10) - Pos(8, 8, 0) * Box(14, 14, 10)
+RING = Cylinder(20, 6) - Cylinder(16, 6)
 PARTS = {
     "block": BLOCK,
     "through hole": BLOCK - Pos(3, 2, 0) * Cylinder(3, 20),
@@ -24,6 +40,18 @@ PARTS = {
     - Pos(8, 8, 10) * Box(14, 14, 10)
     - Pos(-8, -12, 0) * Box(8, 6, 30)
     - Pos(0, 12, -12) * Box(30, 6, 6),
+    "cone": Cone(10, 5, 12),
+    "sideways cone": Rot(0, 90, 0) * Cone(10, 5, 12),
+    "countersunk hole": BLOCK - Cylinder(3, 20) - Pos(0, 0, 8) * Cone(3, 7, 4),
+    "drill tip": BLOCK - Pos(0, 0, 5) * Cylinder(4, 10) - Pos(0, 0, -1) * Cone(0, 4, 2),
+    "ball end": Pos(0, 0, -10) * Cylinder(8, 20) + Sphere(8),
+    "chamfered shaft": chamfer(SHAFT.edges(), 2),
+    "filleted shaft": fillet(SHAFT.edges(), 2),
+    "rounded everywhere": fillet(BLOCK.edges(), 3),
+    # The chamfers meet in an inner corner, so no single cut makes them both.
+    "chamfered elbow": chamfer(ELBOW.faces().sort_by(Axis.Z)[-1].edges(), 2),
+    # The slot opens the ring, and the pins must not be taken for holes.
+    "open ring": RING - Pos(18, 0, 0) * Box(10, 4, 6) + Pos(0, 18, 3) * Cylinder(1, 4),
 }
 
 
@@ -37,8 +65,11 @@ def test_part_is_rebuilt_exactly(name):
 
 
 def test_unsupported_shape_is_not_verified():
-    # Cones are not edge-on in any view, so the answer must not pass the check.
-    assert not any(a.verified for a in reconstruct(draw(Cone(10, 5, 12))).answers)
+    # The cut corner is not edge-on in any view, so no answer may pass the check.
+    corner = Plane(origin=(12, 7, 2), z_dir=(1, 1, 1))
+    part = split(BLOCK, corner, keep=Keep.BOTTOM)
+    assert part.volume < BLOCK.volume
+    assert not any(a.verified for a in reconstruct(draw(part)).answers)
 
 
 def test_missing_line_is_reported():

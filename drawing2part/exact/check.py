@@ -1,5 +1,6 @@
 """Compares two drawings line by line."""
 
+import itertools
 import math
 
 from drawing2part.exact.drawing import VIEWS, VISIBLE, Arc, Freeform, Line
@@ -23,7 +24,7 @@ def _to_segment(p, a, b):
     return math.hypot(p[0] - a[0] - t * dx, p[1] - a[1] - t * dy)
 
 
-def _distance(p, curve):
+def distance(p, curve):
     if isinstance(curve, Line):
         return _to_segment(p, curve.p, curve.q)
     if isinstance(curve, Arc):
@@ -37,7 +38,8 @@ def _distance(p, curve):
 def differences(wanted, got):
     """Lines that are in only one of two drawings, or visible in only one.
 
-    Returns (view name, "missing" or "extra", curve) for each.
+    Returns (view name, "missing" or "extra", curve) for each. Extra lines that `got`
+    marks as optional do not count.
     """
     found = []
     for view in VIEWS:
@@ -45,16 +47,19 @@ def differences(wanted, got):
         points = [p for c in a + b for p in _sample(c, 3)]
         if not points:
             continue
-        tol = 2e-4 * max(max(q) - min(q) for q in zip(*points))
-        for label, these, those in (("missing", a, b), ("extra", b, a)):
+        size = max(max(q) - min(q) for q in zip(*points))
+        spare = got.optional.get(view.name, [])
+        for label, these, those, free in (("missing", a, b, []), ("extra", b, a, spare)):
             seen = [c for c in those if c.kind == VISIBLE]
             for curve in these:
                 # Freeform curves can lie exactly on an edge at another depth, so only
                 # their position is compared.
-                strict = curve.kind == VISIBLE and not isinstance(curve, Freeform)
+                loose = isinstance(curve, Freeform)  # these are approximations
+                strict = curve.kind == VISIBLE and not loose
                 others = seen if strict else those
+                tol = (1e-3 if loose else 2e-4) * size
                 for p in _sample(curve):
-                    if not any(_distance(p, o) < tol for o in others):
+                    if not any(distance(p, o) < tol for o in itertools.chain(others, free)):
                         found.append((view.name, label, curve))
                         break
     return found

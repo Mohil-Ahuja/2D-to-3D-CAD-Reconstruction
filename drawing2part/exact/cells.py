@@ -2,7 +2,8 @@
 
 Every face that is seen edge-on is drawn as a line, so a part whose faces are
 all edge-on in some view can only change from solid to empty along the drawn
-lines. Extruding those lines through space gives the cells.
+lines. Extruding those lines through space gives the cells. Cones, spheres and
+other surfaces of revolution cut the cells further.
 """
 
 import itertools
@@ -10,19 +11,24 @@ import math
 from bisect import bisect_right
 from collections import defaultdict
 
-from drawing2part.exact.drawing import VIEWS, Arc, Line
+import numpy as np
+
+from drawing2part.exact.drawing import VIEWS, Arc, Drawing, Line
+from drawing2part.exact.revolve import find_candidates, silhouettes
+from drawing2part.exact.tidy import tidy
 
 
 class Piece:
     """Part of a slanted line or arc that crosses one grid box from side to side."""
 
-    __slots__ = ("curve", "lo", "hi", "rising", "upper", "right", "status", "mid")
+    __slots__ = ("curve", "lo", "hi", "rising", "upper", "right", "status", "mid", "extruded")
 
     def __init__(self, curve, p, q, mid, status):
         if p[0] > q[0]:
             p, q = q, p
         self.curve, self.lo, self.hi, self.mid, self.status = curve, p, q, mid, status
         self.rising = q[1] > p[1]
+        self.extruded = True  # False if only a surface of revolution explains it
         if isinstance(curve, Arc):
             self.upper = mid[1] > curve.center[1]
             self.right = mid[0] > curve.center[0]
@@ -118,7 +124,7 @@ def _is_straight(curve, tol):
 class ViewGrid:
     """One view cut up by the grid lines of its two axes."""
 
-    def __init__(self, view, curves, grid, tol):
+    def __init__(self, view, curves, grid, tol, round_edges=()):
         self.view, self.tol = view, tol
         self.lines = (grid[view.u], grid[view.v])
         self.pieces = defaultdict(list)  # box -> pieces
@@ -130,6 +136,8 @@ class ViewGrid:
                 self._add_wall(curve)
             else:
                 self._add_pieces(curve)
+        for curve, certain in round_edges:
+            self._add_pieces(curve, not certain)
         for (i, k), pieces in self.pieces.items():
             for piece in pieces:
                 for u, v in (piece.lo, piece.hi):
@@ -155,7 +163,15 @@ class ViewGrid:
         for k in range(a, b):
             self.walls[axis][i, k] = max(self.walls[axis][i, k], line.kind)
 
-    def _add_pieces(self, curve):
+    def _snap(self, point):
+        """Move a point onto grid lines that it is meant to be on."""
+        out = []
+        for axis, value in enumerate(point):
+            line = self.lines[axis][self.nearest(axis, value)]
+            out.append(line if abs(line - value) < 5 * self.tol else value)
+        return tuple(out)
+
+    def _add_pieces(self, curve, extruded=None):
         if isinstance(curve, Line):
             cuts = [0.0, 1.0]
             for axis in (0, 1):
@@ -189,22 +205,31 @@ class ViewGrid:
 
         cuts.sort()
         for a, b in zip(cuts, cuts[1:]):
-            p, q = point(a), point(b)
+            p, q = self._snap(point(a)), self._snap(point(b))
             if math.dist(p, q) < 3 * self.tol:
                 continue
             mid = point((a + b) / 2)
             box = self.interval(0, mid[0]), self.interval(1, mid[1])
+            if not all(0 <= b < len(g) - 1 for b, g in zip(box, self.lines)):
+                continue
             for known in self.pieces[box]:
                 if math.dist(known.mid, mid) < 5 * self.tol:
                     known.status = max(known.status, curve.kind)
+                    known.extruded &= extruded is not False
                     break
             else:
-                self.pieces[box].append(Piece(curve, p, q, mid, curve.kind))
+                piece = Piece(curve, p, q, mid, curve.kind)
+                piece.extruded = extruded is None
+                self.pieces[box].append(piece)
+
+    def crosses(self, box):
+        """True if an extruded line or arc runs through a box."""
+        return any(p.extruded for p in self.pieces.get(box, ()))
 
     def signature(self, box, u, v):
         """Which side of each piece in the box a point is on."""
         pieces = self.pieces.get(box)
-        return tuple(p.above(u, v) for p in pieces) if pieces else ()
+        return tuple(p.above(u, v) for p in pieces if p.extruded) if pieces else ()
 
     def region(self, u, v):
         """The box and signature at a point, or None outside the grid."""
@@ -250,6 +275,10 @@ class Cells:
     """The cells of a drawing, with cells that must match already merged."""
 
     def __init__(self, drawing):
+        curves = [c for v in VIEWS for c in drawing.curves(v)]
+        ends = [p for c in curves for p in ((c.p, c.q) if isinstance(c, Line) else c.ends)]
+        size = max(max(p) - min(p) for p in zip(*ends))
+        drawing = Drawing(*(tidy(drawing.curves(v), 1e-7 * size) for v in VIEWS))
         points = defaultdict(list)
         for view in VIEWS:
             for c in drawing.curves(view):
@@ -275,6 +304,9 @@ class Cells:
                     for x, y in _crossings(c, d, tol):
                         points[view.u].append(x)
                         points[view.v].append(y)
+        candidates = find_candidates(drawing, tol)
+        for c in candidates:
+            points[c.axis] += c.cuts(tol)
         self.grid = {}
         for axis, values in points.items():
             values.sort()
@@ -285,9 +317,37 @@ class Cells:
                 else:
                     groups.append([value])
             self.grid[axis] = [sum(g) / len(g) for g in groups]
-        self.views = [ViewGrid(v, drawing.curves(v), self.grid, tol) for v in VIEWS]
+        self.rings = {}  # (axis, interval) -> surfaces of revolution
+        for axis, lines in self.grid.items():
+            for n, (low, high) in enumerate(zip(lines, lines[1:])):
+                rings = []
+                for c in candidates:
+                    ring = c.ring(low, high, tol) if c.axis == axis else None
+                    if ring and not any(
+                        math.dist(ring.center, r.center) < 5 * tol
+                        and ring.profile.matches(r.profile, low, high, 20 * tol)
+                        for r in rings
+                    ):
+                        rings.append(ring)
+                if rings:
+                    self.rings[axis, n] = rings
+        self.views = []
+        for v in VIEWS:
+            edges = [
+                (curve, ring.certain)
+                for rings in self.rings.values()
+                for ring in rings
+                if ring.axis != v.depth
+                for curve in silhouettes(ring, v)
+            ]
+            self.views.append(ViewGrid(v, drawing.curves(v), self.grid, tol, edges))
+        self.circles = {
+            (c.axis, c.center): c.circles for c in candidates
+        }  # full circles around the axis of a surface of revolution
         self.parent = {None: None}  # None stands for the empty space outside
         self.volume = defaultdict(float)
+        self.sample = {}  # a point in each cell
+        self.creases = []  # (point, reach, the four cells around it)
         self._fill()
         self._merge()
 
@@ -303,7 +363,9 @@ class Cells:
         return tuple(box), tuple(
             g.signature((box[g.view.u], box[g.view.v]), point[g.view.u], point[g.view.v])
             for g in self.views
-        )
+        ) + (tuple(
+            r.inside(point) for n in range(3) for r in self.rings.get((n, box[n]), ())
+        ),)
 
     def find(self, key):
         parent = self.parent
@@ -328,49 +390,120 @@ class Cells:
     def _fill(self):
         """Find the cells in every box and estimate their volumes."""
         shape = [len(self.grid[a]) - 1 for a in range(3)]
-        steps = [(i + 0.5) / 12 for i in range(12)]
+        # Uneven steps, so that no sample lies exactly on a line at 45 degrees.
+        steps = [(np.arange(12) + shift) / 12 for shift in (0.437, 0.561, 0.519)]
         for box in itertools.product(*map(range, shape)):
             low = [self.grid[a][box[a]] for a in range(3)]
             width = [self.grid[a][box[a] + 1] - low[a] for a in range(3)]
             volume = width[0] * width[1] * width[2]
             crowded = [
-                g for g in self.views if g.pieces.get((box[g.view.u], box[g.view.v]))
+                g for g in self.views if g.crosses((box[g.view.u], box[g.view.v]))
             ]
-            if not crowded:
-                self.volume[box, ((), (), ())] += volume
+            rings = [r for n in range(3) for r in self.rings.get((n, box[n]), ())]
+            curved = any(self._reaches(r, low, width) for r in rings)
+            if not crowded and not curved:
+                center = [w / 2 + v for v, w in zip(low, width)]
+                key = self.key(center)
+                self.volume[key] += volume
+                self.sample.setdefault(key, center)
                 continue
             ticks = [
-                [low[a] + width[a] * s for s in steps]
-                if any(a in (g.view.u, g.view.v) for g in crowded)
-                else [low[a] + width[a] / 2]
+                low[a] + width[a] * steps[a]
+                if curved or any(a in (g.view.u, g.view.v) for g in crowded)
+                else np.array([low[a] + width[a] / 2])
                 for a in range(3)
             ]
-            signatures = []
-            for g in self.views:
+            full = tuple(len(t) for t in ticks)
+            masks = []  # (view or None, which samples are on the far side)
+            for g in crowded:
                 u, v = g.view.u, g.view.v
-                if g in crowded:
-                    b = box[u], box[v]
-                    signatures.append({
-                        (i, j): g.signature(b, x, y)
-                        for i, x in enumerate(ticks[u])
-                        for j, y in enumerate(ticks[v])
-                    })
-                else:
-                    signatures.append(defaultdict(tuple))
-            count = len(ticks[0]) * len(ticks[1]) * len(ticks[2])
-            for index in itertools.product(*(range(len(t)) for t in ticks)):
-                key = box, tuple(
-                    s[index[g.view.u], index[g.view.v]]
-                    for g, s in zip(self.views, signatures)
-                )
-                self.volume[key] += volume / count
-            self._add_thin_cells(box, low, width, crowded, steps)
+                place = [1, 1, 1]
+                place[u], place[v] = full[u], full[v]
+                for piece in g.pieces[box[u], box[v]]:
+                    if piece.extruded:
+                        table = np.array([[piece.above(x, y) for y in ticks[v]] for x in ticks[u]])
+                        # The first axis of a view always comes first in space as well.
+                        masks.append((g, np.broadcast_to(table.reshape(place), full)))
+            for r in rings if curved else ():
+                first, second = (n for n in range(3) if n != r.axis)
+                place = [[1, 1, 1] for _ in range(3)]
+                for n in range(3):
+                    place[n][n] = full[n]
+                x = (ticks[first] - r.center[0]).reshape(place[first])
+                y = (ticks[second] - r.center[1]).reshape(place[second])
+                reach = np.array([r.profile.radius(t) for t in ticks[r.axis]])
+                masks.append((None, np.hypot(x, y) < reach.reshape(place[r.axis])))
+            code = np.zeros(full, int)
+            for _, mask in masks:
+                code = code * 2 + mask
+                if code.max() > 2**40:
+                    code = np.unique(code, return_inverse=True)[1].reshape(full)
+            _, where, counts = np.unique(code, return_index=True, return_counts=True)
+            for spot, count in zip(where, counts):
+                index = np.unravel_index(spot, full)
+                point = [float(ticks[a][index[a]]) for a in range(3)]
+                key = self.key(point)
+                self.volume[key] += volume * float(count) / code.size
+                self.sample.setdefault(key, point)
+            if min(full) > 1:
+                self._find_creases(masks, ticks, width)
+            if crowded:
+                self._add_thin_cells(box, low, width, crowded, steps)
         for key in self.volume:
             self.find(key)
 
+    def _find_creases(self, masks, ticks, width):
+        """Note where two surfaces cross away from every grid line and drawn curve."""
+        shape = [len(t) - 1 for t in ticks]
+
+        def corners(array):
+            return [
+                array[i:i + shape[0], j:j + shape[1], k:k + shape[2]]
+                for i, j, k in itertools.product((0, 1), repeat=3)
+            ]
+
+        for n, (view, one) in enumerate(masks):
+            for m in range(n):
+                other, two = masks[m]
+                if view is not None and view is other:
+                    continue
+                pair = corners(one * 2 + two.astype(int))
+                meet = np.ones(shape, bool)
+                for value in range(4):
+                    meet &= np.any([c == value for c in pair], axis=0)
+                for k, (_, third) in enumerate(masks):
+                    if k not in (n, m) and meet.any():
+                        around = corners(third)
+                        meet &= np.all(around, axis=0) | ~np.any(around, axis=0)
+                spots = np.argwhere(meet)
+                if not len(spots):
+                    continue
+                for spot in spots[[0, len(spots) // 2, -1]]:
+                    cells = {}
+                    for step in itertools.product((0, 1), repeat=3):
+                        at = tuple(spot + step)
+                        point = [float(ticks[a][at[a]]) for a in range(3)]
+                        cells[bool(one[at]), bool(two[at])] = self.key(point)
+                    middle = [
+                        float(ticks[a][spot[a]] + ticks[a][spot[a] + 1]) / 2 for a in range(3)
+                    ]
+                    self.creases.append((middle, max(width) / 6, cells))
+
+    @staticmethod
+    def _reaches(ring, low, width):
+        """True if a surface of revolution passes through a box."""
+        near = far = 0.0
+        for c, n in zip(ring.center, (n for n in range(3) if n != ring.axis)):
+            a, b = low[n] - c, low[n] + width[n] - c
+            near += max(a, -b, 0.0) ** 2
+            far += max(-a, b) ** 2
+        p = ring.profile
+        radii = sorted((p.radius(p.low), p.radius(p.high)))
+        return near < radii[1] ** 2 and far > radii[0] ** 2
+
     def _add_thin_cells(self, box, low, width, crowded, steps):
         """Record cells that are too thin for the regular samples to find."""
-        spots, marks = [], [[low[a] + width[a] * s for s in steps] for a in range(3)]
+        spots, marks = [], [[low[a] + width[a] * s for s in steps[a]] for a in range(3)]
         for g in crowded:
             u, v = g.view.u, g.view.v
             reach = 1e-6 * min(width[u], width[v])
@@ -380,6 +513,8 @@ class Cells:
                 for i in (0, 1) for j in (0, 1)
             ]
             for piece in g.pieces[box[u], box[v]]:
+                if not piece.extruded:
+                    continue
                 x, y = piece.mid
                 points += [(x, y - reach), (x, y + reach), (x - reach, y), (x + reach, y)]
             for x, y in points:
@@ -393,6 +528,7 @@ class Cells:
                 key = self.key(point)
                 if key is not None:
                     self.volume[key] += 0.0
+                    self.sample.setdefault(key, point)
 
     def _merge(self):
         """Join cells across every grid plane where no face can be."""
