@@ -16,18 +16,20 @@ Verified: drawing the part again gives the same lines.
 
 Each part was drawn, rebuilt from the drawing alone, and compared with the original.
 
-| | Autodesk parts | Generated parts |
-|:--|--:|--:|
-| Parts | 430 | 1,005 |
-| Rebuilt exactly (IoU above 0.9999) | 312 (73%) | 1,003 (99.8%) |
-| Passed the redraw check | 307 | 1,003 |
-| Passed as the only possible part, but wrong | 0 | 0 |
-| Ran out of time (60 s) | 71 | 0 |
-| Median time per part | 1.2 s | 0.2 s |
+| | Blind test | Development set | Generated parts |
+|:--|--:|--:|--:|
+| Parts | 441 | 430 | 1,005 |
+| Rebuilt exactly (IoU above 0.9999) | **319 (72%)** | 312 (73%) | 1,003 (99.8%) |
+| Passed the redraw check | 314 | 307 | 1,003 |
+| Passed as the only possible part, but wrong | 0 | 0 | 0 |
+| Ran out of time (60 s) | 75 | 71 | 0 |
+| Median time per part | 1.3 s | 1.2 s | 0.2 s |
 
-- **Autodesk parts** are every part in one test file of [Zero-To-CAD](https://huggingface.co/datasets/ADSKAILab/Zero-To-CAD-100k). They include cones, spheres, fillets and freeform surfaces. This is not a blind test, because some of these parts were used to find and fix bugs. Of the 237 parts with only flat and cylindrical faces, 221 were rebuilt exactly. For 7 parts the CAD kernel could not compare the two models, so they are not counted as exact, and the "wrong" row leaves them out.
-- **Generated parts** are simple shapes from ten families, such as plates with holes, brackets and flanges. They are the easy case.
-- **Several answers:** three views don't always describe just one part. For 29 of the 307 Autodesk parts that passed, other parts fit the drawing too, or the search stopped before ruling them out.
+- **Blind test:** 441 Autodesk parts the solver had never seen, run once with the code already published. They are every part in the second test file of [Zero-To-CAD](https://huggingface.co/datasets/ADSKAILab/Zero-To-CAD-100k), and include cones, spheres, fillets and freeform surfaces. Of the 250 with only flat and cylindrical faces, 227 were rebuilt exactly.
+- **Development set:** every part in the first test file. Some of these were used to find and fix bugs.
+- **Generated parts:** simple shapes from ten families, such as plates with holes, brackets and flanges. They are the easy case.
+- **Parts that could not be compared:** the CAD kernel failed to compare 9 blind and 7 development parts with their originals, so they don't count as exact. Three of the blind ones had passed as the only possible part. Checked separately by volume or by sampling points, all three match.
+- **Several answers:** three views don't always describe just one part. For 34 of the 314 blind parts that passed, other parts fit the drawing too, or the search stopped before ruling them out.
 
 The result for each part is in [`results/`](results).
 
