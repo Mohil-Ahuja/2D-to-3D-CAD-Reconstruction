@@ -24,6 +24,8 @@ from drawing2part.exact.reconstruct import reconstruct
 BLOCK = Box(40, 30, 20)
 SHAFT = Cylinder(10, 30)
 ELBOW = Box(30, 30, 10) - Pos(8, 8, 0) * Box(14, 14, 10)
+PLATE = fillet(Box(40, 30, 10).edges().filter_by(Axis.Z), 4)
+POCKET = BLOCK - Pos(0, 0, 5) * fillet(Box(24, 16, 10).edges().filter_by(Axis.Z), 3)
 RING = Cylinder(20, 6) - Cylinder(16, 6)
 PARTS = {
     "block": BLOCK,
@@ -50,13 +52,16 @@ PARTS = {
     "rounded everywhere": fillet(BLOCK.edges(), 3),
     # The chamfers meet in an inner corner, so no single cut makes them both.
     "chamfered elbow": chamfer(ELBOW.faces().sort_by(Axis.Z)[-1].edges(), 2),
-    # The slot opens the ring, and the pins must not be taken for holes.
+    # Around each round corner the chamfer is a quarter of a cone.
+    "chamfered plate": chamfer(PLATE.faces().sort_by(Axis.Z)[-1].edges(), 1),
+    "chamfered pocket": chamfer(POCKET.faces().sort_by(Axis.Z)[-1].inner_wires()[0].edges(), 1),
     "cut corner": split(BLOCK, Plane(origin=(12, 7, 2), z_dir=(1, 1, 1)), keep=Keep.BOTTOM),
     "two cut corners": split(
         split(BLOCK, Plane(origin=(18, 13, 8), z_dir=(1, 2, 1.5)), keep=Keep.BOTTOM),
         Plane(origin=(-18, -10, 8), z_dir=(-1, -1, 1.5)),
         keep=Keep.BOTTOM,
     ),
+    # The slot opens the ring, and the pins must not be taken for holes.
     "open ring": RING - Pos(18, 0, 0) * Box(10, 4, 6) + Pos(0, 18, 3) * Cylinder(1, 4),
 }
 

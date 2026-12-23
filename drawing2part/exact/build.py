@@ -9,6 +9,7 @@ import numpy as np
 from drawing2part.exact.drawing import VIEWS, Arc
 
 ADD, CUT, KEEP = "add", "cut", "keep"  # KEEP intersects with what is there
+EVEN = 1e-8  # share of the volume that a list of steps may get wrong
 
 
 @dataclass
@@ -43,6 +44,14 @@ class Wedge:
     offset: float
 
 
+@dataclass
+class Block:
+    """What several outlines have in common, such as a chamfer that turns a corner."""
+
+    mode: str
+    parts: list  # steps; the first adds, the others keep or cut
+
+
 class PrismTable:
     """Sorts cells by the region they cover in one view and by their depth."""
 
@@ -63,6 +72,11 @@ class PrismTable:
         shadow = np.zeros(len(self.atoms), bool)
         shadow[self.atom[target]] = True
         return shadow, 0, self.count
+
+    def limits(self, group):
+        """Steps that keep a group of cells but remove others, as (mode, choice)."""
+        layers = self.layer[group]
+        return [(KEEP, (self.hull(group)[0], int(layers.min()), int(layers.max()) + 1))]
 
     def best(self, allowed, missing, strict=True):
         """The most `missing` volume that one prism inside `allowed` can cover.
@@ -173,6 +187,21 @@ class TurnedTable:
         region[self.outside] = False
         return region
 
+    def limits(self, group):
+        group = group & (self.planner.volume > 0)
+        used = np.zeros(len(self.walls) * self.width, bool)
+        used[self.atom[group]] = True
+        layers = np.unique(np.flatnonzero(used) // self.width)
+        if not len(layers):
+            return []
+        if not used[self.outside].any():
+            return [(KEEP, used)]
+        around = np.zeros(len(used), bool)
+        for n in layers:
+            around[n * self.width:n * self.width + len(self.walls[n])] = True
+        around &= ~used
+        return [(CUT, around)] if around.any() else []
+
     def best(self, allowed, missing):
         volume = self.planner.volume
         region = np.ones(len(self.walls) * self.width, bool)
@@ -232,7 +261,14 @@ class WedgeTable:
             ]
             near.append(all(a < p < b for a, p, b in zip(slope.low, point, slope.high)))
         inside = np.array([slope.inside(cells.sample[k]) for k in planner.keys])
-        self.sides = np.array(near) & inside, np.array(near) & ~inside
+        self.near = np.array(near)
+        self.sides = self.near & inside, self.near & ~inside
+
+    def limits(self, group):
+        for n, side in enumerate(self.sides):
+            if not (group & ~side).any():
+                return [(KEEP, n)]
+        return []
 
     def best(self, allowed, missing):
         volume = self.planner.volume
@@ -288,18 +324,84 @@ class Planner:
                 best = value, (table, choice)
         return best[1]
 
+    def _groups(self, wanted):
+        """Cells that hang together, the largest groups first, then box by box."""
+        boxes = defaultdict(list)
+        for i in np.flatnonzero(wanted & (self.volume > 0)):
+            boxes[self.keys[i][0]].append(i)
+        groups, left = [], set(boxes)
+        while left:
+            todo, group = [left.pop()], []
+            while todo:
+                box = todo.pop()
+                group.append(box)
+                for axis in range(3):
+                    for step in (-1, 1):
+                        near = (*box[:axis], box[axis] + step, *box[axis + 1:])
+                        if near in left:
+                            left.remove(near)
+                            todo.append(near)
+            groups.append(group)
+        groups += [[box] for group in groups if len(group) > 1 for box in group]
+        masks = []
+        for group in groups:
+            mask = np.zeros(len(self.keys), bool)
+            mask[[i for box in group for i in boxes[box]]] = True
+            masks.append((self.volume[mask].sum(), mask))
+        masks.sort(key=lambda m: -m[0])
+        return masks
+
+    def _block(self, allowed, wanted, small, most=4, tries=12):
+        """Outlines whose common part covers a group of cells and nothing else."""
+        for value, group in self._groups(wanted)[:tries]:
+            if value <= small:
+                break
+            limits = [
+                (table, mode, choice, table.mask(choice) == (mode == KEEP))
+                for table in self.tables for mode, choice in table.limits(group)
+            ]
+            best = None
+            for table, mode, choice, mask in limits:
+                if mode != KEEP or isinstance(table, WedgeTable):
+                    continue
+                parts, have = [(ADD, (table, choice))], mask
+                while (over := self.volume[have & ~allowed].sum()) > 0 and len(parts) < most:
+                    table, mode, choice, mask = min(
+                        limits, key=lambda x: self.volume[have & x[3] & ~allowed].sum()
+                    )
+                    if self.volume[have & mask & ~allowed].sum() >= over:
+                        break
+                    parts.append((mode, (table, choice)))
+                    have = have & mask
+                if over < 1e-9 * self.total and (best is None or len(parts) < len(best)):
+                    best = parts
+            if best:
+                return best
+        return None
+
     def _mask(self, choice):
+        if isinstance(choice, list):  # a block
+            mask = self._mask(choice[0][1])
+            for mode, part in choice[1:]:
+                mask = mask & (self._mask(part) == (mode == KEEP))
+            return mask
         table, choice = choice
         return table.mask(choice)
 
-    def _run(self, first, most=60):
+    def _step(self, mode, choice):
+        if isinstance(choice, list):
+            return Block(mode, [self._step(*part) for part in choice])
+        table, choice = choice
+        return table.step(mode, choice)
+
+    def _run(self, first, most=60, blocks=False):
         """Start from the `first` prisms, then add and cut until the cells match."""
         steps, have = [], np.zeros(len(self.target), bool)
         for mode, choice in first:
             mask = self._mask(choice)
             have = have & mask if mode == KEEP else have | mask
             steps.append((mode, choice))
-        small = 1e-7 * self.total
+        small = 2e-9 * self.total
         while len(steps) < most:
             wrong = have & ~self.target
             missing = self.target & ~have
@@ -313,7 +415,12 @@ class Planner:
             if choice is None:
                 if mode == CUT and under > small:
                     choice, mode = self._best(self.target, missing), ADD
+                if choice is None and blocks:
+                    choice, mode = self._block(self.target, missing, small), ADD
+                    if choice is None:
+                        choice, mode = self._block(~self.target, wrong, small), CUT
                 if choice is None:
+                    mode = CUT if over > small else ADD
                     # No single step fits, as where two chamfers meet in an inner
                     # corner: cut or add a little too much and repair it later.
                     choice = self._overshoot(have, wrong, missing, mode, small)
@@ -324,6 +431,16 @@ class Planner:
             steps.append((mode, choice))
         left = self.volume[have != self.target].sum() / self.total
         return left, len(steps), steps
+
+    def _oddness(self, steps):
+        """Low if the steps start with a large outline, as a person would."""
+        (_, first), *rest = steps or [(ADD, None)]
+        if first is None or isinstance(first, list) or not isinstance(first[0], PrismTable):
+            return 2.0
+        mask = self._mask(first)
+        if rest and rest[0][0] == KEEP:
+            mask = mask & self._mask(rest[0][1])
+        return 1 - self.volume[mask & self.target].sum() / self.total
 
     def plans(self):
         """Different lists of steps for the same cells, the shortest first."""
@@ -336,20 +453,23 @@ class Planner:
         starts += [[(ADD, a)] for a in around if a[1].any()]
         starts += [[(ADD, h), (KEEP, a)] for a in around[:4] if a[1].any() for h in hulls]
         runs, most = [], 60
-        for first in starts:
-            runs.append(self._run(first, most))
-            if runs[-1][0] < 1e-6:
-                most = min(most, runs[-1][1])
-        exact = sorted((r for r in runs if r[0] < 1e-6), key=lambda r: r[1])
+        for blocks in (False, True):
+            if blocks and most <= 12:
+                break
+            for first in starts:
+                runs.append(self._run(first, most, blocks))
+                if runs[-1][0] < EVEN:
+                    most = min(most, runs[-1][1])
+        exact = sorted((r for r in runs if r[0] < EVEN), key=lambda r: (r[1], self._oddness(r[2])))
         if not exact:
             exact = [min(runs, key=lambda r: r[:2])]
         done = []
         for n, first in enumerate([None] * len(exact) + starts):
             left, _, steps = exact[n] if first is None else self._run(first)
-            if not steps or left >= 1e-6 and n or repr(steps) in done:
+            if not steps or left >= EVEN and n or repr(steps) in done:
                 continue
             done.append(repr(steps))
-            yield [table.step(mode, choice) for mode, (table, choice) in steps]
+            yield [self._step(mode, choice) for mode, choice in steps]
 
 
 def outline(grid, inside):
@@ -582,8 +702,24 @@ def to_script(steps):
             return f"Pos{pair(data[0])} * Circle({_number(data[1])})"
         return f"make_face([{', '.join(curve(*s) for s in loop)}])"
 
-    out = ["from build123d import *", ""]
-    for n, step in enumerate(steps):
+    def title(step):
+        if isinstance(step, Block):
+            return "where outlines overlap"
+        if isinstance(step, Wedge):
+            return "a corner behind a tilted plane"
+        if isinstance(step, Turned):
+            return f"turned around the {'XYZ'[step.axis]} axis"
+        return f"outline from the {step.view.name} view"
+
+    def write(step, name, first):
+        """Lines that add a step to the solid called `name`, or start it."""
+        sign = {ADD: "+", CUT: "-", KEEP: "&"}[step.mode]
+        start = f"{name} = " if first else f"{name} = {name} {sign} "
+        if isinstance(step, Block):
+            lines = []
+            for n, part in enumerate(step.parts):
+                lines += write(part, "block", n == 0)
+            return [*lines, f"{start}block"]
         if isinstance(step, Wedge):
             middle = [(a + b) / 2 for a, b in zip(step.low, step.high)]
             above = sum(a * b for a, b in zip(step.normal, middle)) - step.offset
@@ -592,22 +728,17 @@ def to_script(steps):
                 ", ".join(map(_number, values)) for values in
                 (origin, middle, step.normal, [b - a for a, b in zip(step.low, step.high)])
             )
-            sign = {ADD: "+", CUT: "-", KEEP: "&"}[step.mode]
-            out += [
-                f"# Step {n + 1}: {step.mode}, a corner behind a tilted plane",
+            return [
                 f"plane = Plane(({place}), z_dir=({tilt}))",
                 f"corner = split(Pos({spot}) * Box({size}), plane, keep=Keep.TOP)",
-                "part = corner" if n == 0 else f"part = part {sign} corner",
-                "",
+                f"{start}corner",
             ]
-            continue
         x, z, origin = [0, 0, 0], [0, 0, 0], [0, 0, 0]
         if isinstance(step, Turned):
-            first, second = (a for a in range(3) if a != step.axis)
-            origin[first], origin[second] = step.center
+            one, two = (a for a in range(3) if a != step.axis)
+            origin[one], origin[two] = step.center
             # The height of the outline runs along the axis.
-            x[first], z[second] = 1, -1 if step.axis == 2 or first == 1 else 1
-            title = f"{step.mode}, turned around the {'XYZ'[step.axis]} axis"
+            x[one], z[two] = 1, -1 if step.axis == 2 or one == 1 else 1
             make = "revolve(plane * sketch, Axis(plane.origin, plane.y_dir))"
         else:
             view = step.view
@@ -616,18 +747,19 @@ def to_script(steps):
             flip = view.name == "front"
             z[view.depth] = -1 if flip else 1
             origin[view.depth] = step.end if flip else step.start
-            title = f"{step.mode}, outline from the {view.name} view"
             make = f"extrude(plane * sketch, {_number(step.end - step.start)})"
         place = ", ".join(_number(o) for o in origin)
-        out.append(f"# Step {n + 1}: {title}")
-        out.append(f"plane = Plane(({place}), x_dir={tuple(x)}, z_dir={tuple(z)})")
-        faces = []
-        for outer, holes in _nest(step.loops):
-            faces.append(" - ".join([shape(outer), *map(shape, holes)]))
-        out.append(f"sketch = {faces[0]}")
-        out += [f"sketch += {f}" for f in faces[1:]]
-        sign = {ADD: "+", CUT: "-", KEEP: "&"}[step.mode]
-        out += [f"part = {make}" if n == 0 else f"part = part {sign} {make}", ""]
+        faces = [" - ".join(map(shape, [outer, *holes])) for outer, holes in _nest(step.loops)]
+        return [
+            f"plane = Plane(({place}), x_dir={tuple(x)}, z_dir={tuple(z)})",
+            f"sketch = {faces[0]}",
+            *(f"sketch += {f}" for f in faces[1:]),
+            f"{start}{make}",
+        ]
+
+    out = ["from build123d import *", ""]
+    for n, step in enumerate(steps):
+        out += [f"# Step {n + 1}: {step.mode}, {title(step)}", *write(step, "part", n == 0), ""]
     return "\n".join(out)
 
 

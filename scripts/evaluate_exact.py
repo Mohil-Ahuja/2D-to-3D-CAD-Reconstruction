@@ -3,7 +3,8 @@ Benchmark exact reconstruction: draw each STEP file, rebuild it, compare.
 
 Only the drawing is given to the solver. A part with no answer counts as an
 IoU of 0, and so does one that runs out of time. If a drawing has several
-answers, the first one is scored.
+answers, the first one is scored. If the CAD kernel can't compare an answer with
+the original, its IoU is an estimate and it does not count as exact.
 """
 
 import argparse
@@ -24,7 +25,7 @@ EXACT = 0.9999  # IoU
 def evaluate(path, send):
     from build123d import import_step
 
-    from drawing2part.cad_kernel.metrics import volumetric_iou
+    from drawing2part.cad_kernel.metrics import compare, volumetric_iou
     from drawing2part.exact.drawing import draw
     from drawing2part.exact.reconstruct import reconstruct
 
@@ -41,7 +42,8 @@ def evaluate(path, send):
         if result.answers:
             first = result.answers[0]
             row.update(verified=first.verified, steps=first.steps)
-            row["iou"] = round(volumetric_iou(first.part, part), 6)
+            iou, measured = compare(first.part, part)
+            row.update(iou=round(iou, 6), measured=measured)
             fits = [a for a in result.answers if a.verified]
             row["only_answer"] = result.complete and len(fits) == 1
             if not row["only_answer"] and row["iou"] <= EXACT:
@@ -100,8 +102,10 @@ def main():
         "verified": sum(r["verified"] for r in rows),
         "verified_as_only_answer": sum(r["verified"] and r["only_answer"] for r in rows),
         "only_answer_but_wrong": sum(
-            r["verified"] and r["only_answer"] and r["iou"] <= EXACT for r in rows
+            r["verified"] and r["only_answer"] and r["measured"] and r["iou"] <= EXACT
+            for r in rows
         ),
+        "not_comparable": sum(not r.get("measured", True) for r in rows),
         "several_answers": sum(r["verified"] and not r["only_answer"] for r in rows),
         "errors": sum("error" in r for r in rows),
         "mean_iou": round(sum(r["iou"] for r in rows) / n, 4),

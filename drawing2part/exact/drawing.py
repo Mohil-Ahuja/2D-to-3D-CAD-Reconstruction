@@ -190,12 +190,15 @@ def draw(part) -> Drawing:
     """
     from build123d import Edge, Vector
     from nanocct.BRepLib import BRepLib
+    from nanocct.BRepTools import BRepTools
     from nanocct.gp import gp_Ax2
     from nanocct.HLRAlgo import HLRAlgo_Projector
     from nanocct.HLRBRep import HLRBRep_Algo, HLRBRep_HLRToShape
     from nanocct.TopAbs import TopAbs_ShapeEnum
     from nanocct.TopExp import TopExp_Explorer
 
+    # Boolean operations can leave loose edges inside a face. They bound nothing.
+    BRepTools.RemoveInternals_s(part.wrapped)
     # Mark smooth joins, such as the seam of a cylinder, so they are not drawn.
     BRepLib.EncodeRegularity_s(part.wrapped, 1e-4)
     drawing, touching = Drawing(), _touching(part)

@@ -156,6 +156,10 @@ def _is_straight(curve, tol):
         abs(curve.p[0] - curve.q[0]) < tol or abs(curve.p[1] - curve.q[1]) < tol
     )
 
+# Where to look for neighbours across a grid plane, as fractions of a box.
+FEW = (0.0317, 0.2681, 0.5119, 0.7643, 0.9703), (0.0409, 0.2333, 0.4871, 0.7727, 0.9587)
+MANY = [[(n + shift) / 16 for n in range(16)] for shift in (0.507, 0.451)]
+
 
 class ViewGrid:
     """One view cut up by the grid lines of its two axes."""
@@ -514,7 +518,11 @@ class Cells:
     def _fill(self):
         """Find the cells in every box and estimate their volumes."""
         # Uneven steps, so that no sample lies exactly on a line at 45 degrees.
-        steps = [(np.arange(12) + shift) / 12 for shift in (0.437, 0.561, 0.519)]
+        def spread(count):
+            return [(np.arange(count) + shift) / count for shift in (0.437, 0.561, 0.519)]
+
+        coarse, fine = spread(12), spread(36)
+        self.busy = set()  # boxes where three or more surfaces may leave thin cells
         for box in itertools.product(*map(range, self.shape)):
             low = [self.grid[a][box[a]] for a in range(3)]
             width = [self.grid[a][box[a] + 1] - low[a] for a in range(3)]
@@ -530,6 +538,13 @@ class Cells:
             crowded = [
                 g for g in self.views if g.crosses((box[g.view.u], box[g.view.v]))
             ]
+            surfaces = len(rings) + sum(
+                len(g.pieces[box[g.view.u], box[g.view.v]]) for g in crowded
+            )
+            steps = coarse
+            if surfaces > 2 and len(rings) + len(crowded) > 1:
+                self.busy.add(box)
+                steps = fine
             ticks = [
                 low[a] + width[a] * steps[a]
                 if curved or any(a in (g.view.u, g.view.v) for g in crowded)
@@ -564,7 +579,7 @@ class Cells:
             if min(full) > 1:
                 self._find_creases(masks, ticks, width)
             if crowded:
-                self._add_thin_cells(box, low, width, crowded, steps)
+                self._add_thin_cells(box, low, width, crowded, coarse)
         for key in self.volume:
             if self.void[key[0]]:
                 self.union(None, key)
@@ -671,8 +686,12 @@ class Cells:
                         if len(sides) == 2:
                             self.union(*sides)
                             continue
-                        for fj in (0.0317, 0.2681, 0.5119, 0.7643, 0.9703):
-                            for fk in (0.0409, 0.2333, 0.4871, 0.7727, 0.9587):
+                        many = any(
+                            tuple({**index, axis: n}[a] for a in range(3)) in self.busy
+                            for n in (i - 1, i)
+                        )
+                        for fj in MANY[0] if many else FEW[0]:
+                            for fk in MANY[1] if many else FEW[1]:
                                 for a, n, f in ((first, j, fj), (second, k, fk)):
                                     low, high = self.grid[a][n], self.grid[a][n + 1]
                                     point[a] = low + (high - low) * f
