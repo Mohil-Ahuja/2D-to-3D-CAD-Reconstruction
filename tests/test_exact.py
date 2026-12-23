@@ -5,6 +5,7 @@ import pytest
 from build123d import (
     Axis,
     Box,
+    Compound,
     Cone,
     Cylinder,
     Keep,
@@ -146,6 +147,15 @@ def test_dxf_with_views_out_of_line_is_refused(tmp_path):
     doc.saveas(path)
     with pytest.raises(ValueError, match="line up"):
         read_dxf(path)
+
+
+def test_files_that_are_not_drawings_are_refused(tmp_path):
+    path = tmp_path / "part.dxf"
+    path.write_text("not a drawing")
+    with pytest.raises(ValueError, match="not a DXF file"):
+        read_dxf(path)
+    with pytest.raises(ValueError, match="no solid"):
+        draw(Compound(children=[]))
 
 
 def test_script_builds_the_same_part():

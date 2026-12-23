@@ -197,6 +197,8 @@ def draw(part) -> Drawing:
     from nanocct.TopAbs import TopAbs_ShapeEnum
     from nanocct.TopExp import TopExp_Explorer
 
+    if not part.solids():
+        raise ValueError("There is no solid part in this file.")
     # Boolean operations can leave loose edges inside a face. They bound nothing.
     BRepTools.RemoveInternals_s(part.wrapped)
     # Mark smooth joins, such as the seam of a cylinder, so they are not drawn.

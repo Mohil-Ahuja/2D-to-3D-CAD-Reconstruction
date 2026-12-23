@@ -23,7 +23,11 @@ def main():
 
     if args.draw:
         output = args.output or args.drawing.with_suffix(".dxf")
-        write_dxf(draw(import_step(args.drawing)), output)
+        try:
+            write_dxf(draw(import_step(args.drawing)), output)
+        except ValueError as error:
+            print(f"Could not draw the part: {error}")
+            return 2
         print(f"Saved the drawing to {output}")
         return 0
 

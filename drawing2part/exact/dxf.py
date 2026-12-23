@@ -187,7 +187,12 @@ def _pick_views(groups):
 def read_dxf(path):
     import ezdxf
 
-    doc = ezdxf.readfile(path)
+    try:
+        doc = ezdxf.readfile(path)
+    except FileNotFoundError:
+        raise
+    except (OSError, UnicodeDecodeError, ezdxf.DXFError) as error:
+        raise ValueError("This is not a DXF file, or it is damaged.") from error
     curves = []
     for entity, block in _entities(doc.modelspace()):
         kind = _style(entity, doc, block)

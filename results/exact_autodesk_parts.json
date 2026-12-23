@@ -1,0 +1,6485 @@
+{
+ "summary": {
+  "parts": 430,
+  "exact": 312,
+  "verified": 307,
+  "verified_as_only_answer": 278,
+  "only_answer_but_wrong": 0,
+  "not_comparable": 7,
+  "several_answers": 29,
+  "errors": 71,
+  "mean_iou": 0.7908,
+  "median_seconds": 1.23
+ },
+ "rows": [
+  {
+   "part": "00c580dd-5778-a894-a194-76f5be8f1ee7.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 2
+   },
+   "drawn": 0.07,
+   "seconds": 0.15,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "00dd34d1-7119-7f1c-d0bb-7bbcf1737eeb.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14
+   },
+   "drawn": 0.06,
+   "seconds": 0.16,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "014d1700-0d38-8c4c-f74a-1d938104ba0a.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 33,
+    "CYLINDER": 2
+   },
+   "drawn": 0.11,
+   "seconds": 9.25,
+   "steps": 12,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "015a1311-14ee-4532-b07a-cb724ff8e2ef.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 20,
+    "CYLINDER": 8
+   },
+   "drawn": 0.18,
+   "seconds": 3.03,
+   "steps": 5,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "01f9dc5d-e77c-e897-9b61-0f313fc17d19.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 24,
+    "BSPLINE": 1,
+    "CYLINDER": 2
+   },
+   "drawn": 0.12,
+   "seconds": 0.55,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "0204f3db-a9c6-aacb-aa7c-ff1b0d414e86.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10
+   },
+   "drawn": 0.05,
+   "seconds": 0.11,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "0244aa05-4bc8-167b-956d-6f2605c4b820.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 1,
+    "PLANE": 11
+   },
+   "drawn": 0.05,
+   "seconds": 0.18,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "02488742-50c0-8c0d-5291-477dad7216e6.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 3,
+    "CONE": 6,
+    "CYLINDER": 3
+   },
+   "drawn": 0.11,
+   "seconds": 5.95,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "02b99ac9-c034-bf82-1fd3-694e67525896.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 6,
+    "CYLINDER": 6
+   },
+   "drawn": 0.06,
+   "seconds": 0.18,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "02d846f3-6cc8-c075-4519-925c16d1acab.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 54,
+    "CYLINDER": 4
+   },
+   "drawn": 0.27,
+   "seconds": 2.27,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "02e4b851-7351-ed57-9099-42b2d09cef69.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 17,
+    "CYLINDER": 6,
+    "TORUS": 1
+   },
+   "drawn": 0.17,
+   "seconds": 2.39,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "02ef0b67-a249-0d38-4bec-ed874668aa0b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 2
+   },
+   "drawn": 0.11,
+   "seconds": 0.45,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "03139462-53d8-2f92-cbe1-5731b257f9a5.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 1,
+    "PLANE": 8
+   },
+   "drawn": 0.05,
+   "seconds": 1.44,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "031ebe6f-13e8-f5bb-2084-ea4c44b741aa.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22
+   },
+   "drawn": 0.06,
+   "seconds": 0.36,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "03268468-a89c-ae45-89f1-65d64c461bc0.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 11,
+    "CYLINDER": 7
+   },
+   "drawn": 0.19,
+   "seconds": 1.73,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "052c5444-2871-042a-3121-a482d63836e3.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 6,
+   "faces": {
+    "CYLINDER": 8,
+    "CONE": 8,
+    "PLANE": 2
+   },
+   "drawn": 0.15,
+   "seconds": 15.15,
+   "steps": 8,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "061615f7-57f9-3b6c-87cb-196eb70ef36e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14
+   },
+   "drawn": 0.05,
+   "seconds": 0.13,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "061c1c53-b63d-d103-4202-7711ea355797.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 19,
+    "CYLINDER": 4
+   },
+   "drawn": 0.09,
+   "seconds": 0.54,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "07ac5044-1a79-1de1-696c-95df81f6c862.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22,
+    "CYLINDER": 14
+   },
+   "drawn": 0.17,
+   "seconds": 0.62,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "07e6fbdc-4a3f-c89e-df42-61d131ecda15.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 17
+   },
+   "drawn": 0.08,
+   "seconds": 0.32,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "08107b28-6f7d-b723-ff1e-0c81cc24d902.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 13,
+    "CYLINDER": 6,
+    "CONE": 2
+   },
+   "drawn": 0.12,
+   "seconds": 2.89,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "089f7d6f-6c29-9909-566a-af450b54fe23.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14
+   },
+   "drawn": 0.09,
+   "seconds": 0.3,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "08a7f12b-6524-c663-1fd0-6bd1413657c6.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 4
+   },
+   "drawn": 0.13,
+   "seconds": 0.45,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "0b450a82-8b53-f0b7-abaf-d7bd96201eea.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 43,
+    "BSPLINE": 6,
+    "CYLINDER": 6,
+    "CONE": 1
+   },
+   "drawn": 1.3,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "0be728b2-b0b7-bfb2-e890-c7827772b07f.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 28,
+    "CONE": 8,
+    "CYLINDER": 6
+   },
+   "drawn": 0.26,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "0c419df9-c7f0-21ed-02d1-a1a03b4fa90f.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 18,
+    "CONE": 8,
+    "CYLINDER": 8
+   },
+   "drawn": 0.32,
+   "seconds": 13.07,
+   "steps": 10,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "0c533a8a-5cbe-ced3-a5c0-2210a987f9f0.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 5,
+    "CYLINDER": 2,
+    "CONE": 1
+   },
+   "drawn": 0.08,
+   "seconds": 0.24
+  },
+  {
+   "part": "0c84e04b-2536-3755-5558-042e74fc9d54.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 52,
+    "BSPLINE": 24,
+    "CYLINDER": 9,
+    "CONE": 8
+   },
+   "drawn": 1.08,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "0d2e73e2-6468-d4f6-13c3-ade3321ee1ea.step",
+   "iou": 1.0,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CONE": 6,
+    "TORUS": 4,
+    "PLANE": 10
+   },
+   "drawn": 0.32,
+   "seconds": 25.06,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "0d44adbf-5434-3cee-65a6-a0d009071088.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "CONE": 4,
+    "PLANE": 2
+   },
+   "drawn": 0.08,
+   "seconds": 0.82,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "0d8838c0-d367-5e74-0280-91d733ba0f8c.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 14,
+    "PLANE": 7,
+    "TORUS": 3
+   },
+   "drawn": 0.3,
+   "seconds": 5.37,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "0dc108e8-9001-ecad-e9f3-f73d9a08ef04.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 13,
+    "CYLINDER": 4
+   },
+   "drawn": 0.13,
+   "seconds": 0.69,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "0e045c73-2a4f-ec36-76c0-838b40814945.step",
+   "iou": 0.999686,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 35,
+    "CYLINDER": 3,
+    "CONE": 2
+   },
+   "drawn": 0.25,
+   "seconds": 5.78,
+   "steps": 5,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "0e92c162-9aed-e293-0c22-d9a07286eacd.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 7
+   },
+   "drawn": 0.07,
+   "seconds": 0.25,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "0eb9c25f-314b-2623-f955-0c2f61d240b4.step",
+   "iou": 0.999995,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 26,
+    "CYLINDER": 50,
+    "SPHERE": 24,
+    "TORUS": 8
+   },
+   "drawn": 0.49,
+   "seconds": 52.01,
+   "steps": 25,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "0f0fa372-4c20-617a-b56c-0c5bc1ebad83.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 7,
+    "CYLINDER": 10
+   },
+   "drawn": 0.16,
+   "seconds": 1.34,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "0f90ed30-4b4f-e3a2-afee-cecce44473c4.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 4,
+    "PLANE": 8
+   },
+   "drawn": 0.11,
+   "seconds": 0.53,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "0fe94002-b9f2-0baa-c200-02d826ccce72.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 4,
+    "CONE": 3,
+    "PLANE": 13
+   },
+   "drawn": 0.15,
+   "seconds": 7.07,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "101eab44-5b62-bd9c-2b6a-5d4872119184.step",
+   "iou": 0.212235,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 9,
+    "REVOLUTION": 1,
+    "CONE": 2,
+    "TORUS": 1,
+    "CYLINDER": 11
+   },
+   "drawn": 11.66,
+   "seconds": 42.59,
+   "steps": 14,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "105d598e-58f2-0943-4ebd-37251d5f4ea2.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 19
+   },
+   "drawn": 0.09,
+   "seconds": 0.82,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "107bada0-7a97-76a4-477d-ac5f7099ed41.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "CONE": 4,
+    "PLANE": 2
+   },
+   "drawn": 0.08,
+   "seconds": 1.21,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "1141476b-35dd-ca8d-bc7b-1e646b2fa955.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18
+   },
+   "drawn": 0.07,
+   "seconds": 0.72,
+   "steps": 6,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "11eb8be2-a274-c1e5-ae7d-4ea56eeaebaa.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 42,
+    "BSPLINE": 5,
+    "CONE": 2,
+    "CYLINDER": 1
+   },
+   "drawn": 0.17,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "127bab82-1f69-4ae2-52bc-8daff56c2390.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 11,
+    "TORUS": 20,
+    "CYLINDER": 34,
+    "SPHERE": 12
+   },
+   "drawn": 0.69,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "13219357-2b92-3710-dee1-1baaee516c2d.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 6,
+    "PLANE": 5
+   },
+   "drawn": 0.13,
+   "seconds": 9.18,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "13243576-d1f0-a177-015e-54c4d9bebb87.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 9,
+    "CYLINDER": 4
+   },
+   "drawn": 0.2,
+   "seconds": 0.91,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "13d78484-9f4a-4fb7-c2c5-06c51f9c2766.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 20,
+    "CYLINDER": 2
+   },
+   "drawn": 0.16,
+   "seconds": 1.29,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "14972093-1fbd-3d1e-f54e-1b488b2b6290.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 33,
+    "CYLINDER": 4
+   },
+   "drawn": 0.17,
+   "seconds": 1.7,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "1559de7f-8df8-19b9-d1d6-b2f5babd697b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 1,
+    "CONE": 4,
+    "PLANE": 3
+   },
+   "drawn": 0.11,
+   "seconds": 3.35,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "155ed06b-3c51-0ec0-3c8b-ae9b5519b26a.step",
+   "iou": 0.999998,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 50
+   },
+   "drawn": 0.25,
+   "seconds": 16.41,
+   "steps": 19,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "15b536af-8cc2-0989-e552-a9eca01823dc.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 30,
+    "CYLINDER": 7
+   },
+   "drawn": 0.22,
+   "seconds": 1.0,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "1630ed7f-facd-5c34-b86e-7a89851de6b4.step",
+   "iou": 0.994105,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 26,
+    "CYLINDER": 16,
+    "SPHERE": 4
+   },
+   "drawn": 0.61,
+   "seconds": 6.44,
+   "steps": 11,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "167772b8-c0bd-be1d-f7ce-c13253a68f50.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 23,
+    "CYLINDER": 8
+   },
+   "drawn": 0.2,
+   "seconds": 2.15,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "17b54cf2-448b-4509-0325-138f28fe5ad0.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 27,
+    "CYLINDER": 4
+   },
+   "drawn": 0.22,
+   "seconds": 1.17,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "17d7dcae-0596-47dd-192a-9898b5a1a26b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 12
+   },
+   "drawn": 0.15,
+   "seconds": 0.49,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "190cd104-836e-fbcf-14e2-90fb9e8c74ca.step",
+   "iou": 0.309536,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 21,
+    "CYLINDER": 13,
+    "TORUS": 8,
+    "CONE": 4
+   },
+   "drawn": 0.67,
+   "seconds": 10.33,
+   "steps": 14,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "19b42902-6147-31a2-59cd-ad431cc92fc5.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 29,
+    "CYLINDER": 6
+   },
+   "drawn": 0.21,
+   "seconds": 4.11,
+   "steps": 6,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "19c27f6f-2721-405f-0e5b-7ff788ab1abf.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 68,
+    "CYLINDER": 4
+   },
+   "drawn": 0.29,
+   "seconds": 2.24,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "19e9faed-e879-f1ea-5d1d-a49117c94a9f.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 6,
+    "CYLINDER": 1
+   },
+   "drawn": 0.06,
+   "seconds": 0.16,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "1aff475b-4e30-3a0a-5d69-296b215fbef3.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 7
+   },
+   "drawn": 0.05,
+   "seconds": 0.12,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "1bee457a-8f86-2c13-dd71-a50b0d767bf8.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 4,
+    "PLANE": 30
+   },
+   "drawn": 0.32,
+   "seconds": 5.53,
+   "steps": 5,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "1c0ff9d8-4ec0-08e7-2337-51f02fc91a72.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 28,
+    "CYLINDER": 11
+   },
+   "drawn": 0.27,
+   "seconds": 2.38,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "1ca75a20-a76c-9c0f-31d4-2522c0a28618.step",
+   "iou": 0.776328,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 6,
+    "BSPLINE": 2,
+    "CYLINDER": 4,
+    "REVOLUTION": 2,
+    "CONE": 1
+   },
+   "drawn": 0.48,
+   "seconds": 18.22,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "1ce48f3a-d549-db7b-0a24-db8bc9c7d75d.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18
+   },
+   "drawn": 0.07,
+   "seconds": 0.24,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "1d570121-39dc-142b-5b4a-5e4b8a7568a3.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 12,
+    "CYLINDER": 14
+   },
+   "drawn": 0.26,
+   "seconds": 1.55,
+   "steps": 5,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "1d5ead51-2feb-c518-851c-d0796dead33b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 11
+   },
+   "drawn": 0.21,
+   "seconds": 1.53,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "1e214184-2151-9fd9-a0b9-fd6d09ed12a9.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 59,
+    "CYLINDER": 2
+   },
+   "drawn": 0.32,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "1e4bb5b0-25a5-f95f-e619-c8e38eed6fed.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 151,
+    "CYLINDER": 137,
+    "SPHERE": 56,
+    "TORUS": 2,
+    "BSPLINE": 4
+   },
+   "drawn": 3.63,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "1ee865f8-3739-c3ea-5cf7-9fa947c90505.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 16,
+    "BSPLINE": 1,
+    "CYLINDER": 1
+   },
+   "drawn": 0.1,
+   "seconds": 0.38,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "1f59e32b-3cc6-e50d-790b-a7295269e612.step",
+   "iou": 0.990556,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18,
+    "CYLINDER": 7
+   },
+   "drawn": 0.15,
+   "seconds": 1.35,
+   "steps": 1,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "201276c5-9027-a50b-05c0-b4cd6ac51ac7.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 87,
+    "CONE": 4,
+    "CYLINDER": 2,
+    "BSPLINE": 6
+   },
+   "drawn": 0.46,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "20fd78a7-0162-5a71-b138-cdd627d91508.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 2,
+    "CONE": 8,
+    "BSPLINE": 8,
+    "PLANE": 22
+   },
+   "drawn": 0.32,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "23241a1e-65ac-9ee4-1fab-722e038a5699.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 9,
+    "CYLINDER": 8
+   },
+   "drawn": 0.73,
+   "seconds": 1.89,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "24e1f191-ffb1-cf13-ec2b-df1b24898ddd.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 12,
+    "CYLINDER": 1
+   },
+   "drawn": 0.08,
+   "seconds": 0.22,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "24ea508d-7cec-016b-f6de-b897dfb75e83.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 1,
+    "TORUS": 1,
+    "PLANE": 16
+   },
+   "drawn": 0.19,
+   "seconds": 16.33,
+   "steps": 9,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "252be657-1ed2-d36a-af51-55c66c0044f0.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 1
+   },
+   "drawn": 0.07,
+   "seconds": 0.21,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "259bbbeb-2d61-92bb-e7ba-6eb04fb49708.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 6,
+    "CYLINDER": 2
+   },
+   "drawn": 0.08,
+   "seconds": 0.24,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "27b73ac8-cf1d-1bdd-1b7f-7991ffdbe250.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 19,
+    "CYLINDER": 4
+   },
+   "drawn": 0.17,
+   "seconds": 0.75,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "2818f9cc-088c-bdd5-d6f6-8c937605f039.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 4,
+   "faces": {
+    "CYLINDER": 20,
+    "PLANE": 21,
+    "CONE": 6
+   },
+   "drawn": 0.57,
+   "seconds": 43.9,
+   "steps": 11,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "28a88a7e-8c4f-4a1a-c062-42028d263022.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 13
+   },
+   "drawn": 0.11,
+   "seconds": 0.23,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "28b013e1-1737-fcdb-b6a9-5889cad9f993.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 20
+   },
+   "drawn": 0.15,
+   "seconds": 1.15,
+   "steps": 6,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "29a16b1e-6b0a-7a5d-6901-f3bba324c5de.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 29,
+    "CYLINDER": 18,
+    "TORUS": 4
+   },
+   "drawn": 0.27,
+   "seconds": 4.53,
+   "steps": 12,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "2b222b23-5529-bf30-c18a-e1116a2b85a4.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 4,
+    "TORUS": 4,
+    "PLANE": 2
+   },
+   "drawn": 0.16,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "2b984d55-9164-e070-c586-ad6621218c92.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 11,
+    "CYLINDER": 1
+   },
+   "drawn": 0.06,
+   "seconds": 0.26,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "2ba65354-d205-5a8f-e6cb-068cc2a11129.step",
+   "iou": 0.999998,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 5,
+    "PLANE": 10
+   },
+   "drawn": 0.38,
+   "seconds": 4.34,
+   "steps": 5,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "2c2e111c-1c5d-8f73-75e8-9ebf69930314.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22,
+    "TORUS": 4,
+    "CYLINDER": 2
+   },
+   "drawn": 0.3,
+   "seconds": 2.21,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "2c3c0b66-3d5c-9920-8c1b-427da6b9f4c6.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 918,
+    "CYLINDER": 2
+   },
+   "drawn": 3.76,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "2d31af30-cb2b-ca96-a60c-209f36d542e4.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 8,
+    "CONE": 10,
+    "CYLINDER": 9,
+    "TORUS": 2
+   },
+   "drawn": 16.29,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "2d69e393-642a-fd9d-0926-14f9dcd8e115.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 70,
+    "CYLINDER": 14
+   },
+   "drawn": 0.41,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "2ef25a3d-0b3c-9ac8-9864-741a9e608238.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 40,
+    "CYLINDER": 1
+   },
+   "drawn": 0.35,
+   "seconds": 21.7,
+   "steps": 18,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "2f2a572d-e763-f687-016d-982c1572d757.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 24,
+    "CONE": 48,
+    "PLANE": 6
+   },
+   "drawn": 0.86,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "2f77ff26-ca34-2234-09af-f59a7b46c6c4.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 15,
+    "CYLINDER": 10
+   },
+   "drawn": 0.24,
+   "seconds": 1.42,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "2fa13e60-9214-a706-f132-ee730639f3c2.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10
+   },
+   "drawn": 0.05,
+   "seconds": 0.14,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "300b43ae-f801-e9a7-0f24-8002052cdc4a.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "TORUS": 2,
+    "PLANE": 4
+   },
+   "drawn": 0.21,
+   "seconds": 1.89,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "3068309f-5f37-2d65-1715-5ea8bab6c218.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "CONE": 4,
+    "PLANE": 2
+   },
+   "drawn": 0.09,
+   "seconds": 1.17,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "30f83361-d577-840b-2d3a-43693c5b71f5.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 10,
+    "PLANE": 10,
+    "BSPLINE": 8,
+    "TORUS": 3,
+    "CONE": 1
+   },
+   "drawn": 1.54,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "316316ab-d634-d4fb-54fd-289474436785.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14
+   },
+   "drawn": 0.07,
+   "seconds": 0.26,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "332fd2a9-60f7-5a10-447d-e366e6992ebf.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "REVOLUTION": 1,
+    "BSPLINE": 4,
+    "PLANE": 4,
+    "OFFSET": 1
+   },
+   "drawn": 2.33,
+   "seconds": 6.59
+  },
+  {
+   "part": "344061ac-79c7-8532-b195-55bc92f5cb4a.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 8
+   },
+   "drawn": 0.12,
+   "seconds": 0.53,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "3525035c-9249-df16-8945-94037917e262.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 16,
+    "CYLINDER": 10
+   },
+   "drawn": 0.21,
+   "seconds": 1.57,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "37376992-0296-95c3-be9b-7b65273d24a3.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 2,
+    "TORUS": 1,
+    "PLANE": 8
+   },
+   "drawn": 0.28,
+   "seconds": 19.7
+  },
+  {
+   "part": "38221273-7cb8-8a93-bf69-fc6f70c1fee6.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 20
+   },
+   "drawn": 0.1,
+   "seconds": 0.45,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "38e9df89-4d79-38cd-967f-c1f0955f720f.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 20,
+    "CYLINDER": 1
+   },
+   "drawn": 0.09,
+   "seconds": 1.07,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "3981d83d-903e-310b-d919-52f3244fc550.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18
+   },
+   "drawn": 0.08,
+   "seconds": 0.29,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "3b191c6f-000e-d4c0-7cff-43f5193b093c.step",
+   "iou": 0.915054,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8,
+    "CYLINDER": 7
+   },
+   "drawn": 0.2,
+   "seconds": 1.29,
+   "steps": 1,
+   "measured": false,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "3b8292e7-0595-8521-6fdd-1283eac9bd53.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 12,
+    "TORUS": 2,
+    "BSPLINE": 2,
+    "PLANE": 16,
+    "CONE": 2
+   },
+   "drawn": 1.66,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "3c1278fa-004b-72c2-8ec1-e762f47da9d5.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 3,
+    "CONE": 3,
+    "CYLINDER": 2,
+    "BSPLINE": 4,
+    "TORUS": 2
+   },
+   "drawn": 0.48,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "3c4f33eb-0ddb-a76b-21ab-df2aeaa12e51.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18,
+    "CYLINDER": 6
+   },
+   "drawn": 0.17,
+   "seconds": 0.94,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "3c5b800c-aa07-226d-47a6-55f8fc6075a5.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 36,
+    "CYLINDER": 5
+   },
+   "drawn": 0.19,
+   "seconds": 24.29,
+   "steps": 13,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "3e2c280c-620b-31bb-a4cd-74c071aeb270.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8,
+    "CYLINDER": 2
+   },
+   "drawn": 0.06,
+   "seconds": 0.21,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "4142c1ee-add0-ec35-6270-0429ca7340e6.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 4
+   },
+   "drawn": 0.18,
+   "seconds": 0.49,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "419a22a1-ac36-ad7f-25fb-7ed870761555.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 43
+   },
+   "drawn": 0.25,
+   "seconds": 1.23,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "41d18d2d-73a5-9a32-d3be-7680dd00f58f.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 1
+   },
+   "drawn": 0.09,
+   "seconds": 0.29,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "4262fb89-141d-31b8-77eb-b794e01da4ae.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 2,
+   "faces": {
+    "PLANE": 17,
+    "CYLINDER": 13,
+    "CONE": 8
+   },
+   "drawn": 0.32,
+   "seconds": 18.35,
+   "steps": 15,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "42ef7e45-233a-e8bc-65cc-0a35b4892bc4.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 16,
+    "CYLINDER": 10,
+    "CONE": 5
+   },
+   "drawn": 0.16,
+   "seconds": 3.44,
+   "steps": 11,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "42fd3147-4ab6-01d1-21b0-3301959cf148.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22
+   },
+   "drawn": 0.11,
+   "seconds": 0.3,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "433d7d8d-9928-9ee4-dd7f-73e6e5221267.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 6,
+    "CONE": 2,
+    "PLANE": 3
+   },
+   "drawn": 0.15,
+   "seconds": 2.03,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "43c5e3d4-8f91-595e-34a7-257156eb5de9.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 171,
+    "CYLINDER": 56,
+    "BSPLINE": 4,
+    "SPHERE": 8
+   },
+   "drawn": 5.57,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "43e9a892-3f70-c5a8-9d38-222b812fa565.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18
+   },
+   "drawn": 0.1,
+   "seconds": 0.3,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "43f528fb-1cf9-0403-f87c-89ad92fcb66a.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 1,
+    "PLANE": 9
+   },
+   "drawn": 0.14,
+   "seconds": 1.54,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "4403229e-c913-eb9e-221f-9f4910f3f46c.step",
+   "iou": 0.999976,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 8
+   },
+   "drawn": 0.34,
+   "seconds": 2.26,
+   "steps": 4,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "4428db43-8a9b-ae85-22c8-64862702a0e0.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 24,
+    "CYLINDER": 2
+   },
+   "drawn": 0.15,
+   "seconds": 0.78,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "44be2774-fdf4-1699-7d69-76b424444457.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 2,
+    "CONE": 4,
+    "CYLINDER": 2
+   },
+   "drawn": 0.07,
+   "seconds": 1.17,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "45374889-9717-aa77-dcb8-63d199713965.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 13
+   },
+   "drawn": 0.06,
+   "seconds": 0.22,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "4601bd34-a18a-6bf4-3bc7-d6901ae50b20.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22,
+    "CYLINDER": 2,
+    "CONE": 1
+   },
+   "drawn": 0.14,
+   "seconds": 1.22,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "465398fb-4df6-1650-5c35-8cf7343bd875.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "PLANE": 8
+   },
+   "drawn": 0.07,
+   "seconds": 0.41,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "478a5c50-1835-a56e-eca0-df8522b7ca5b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8,
+    "CYLINDER": 4
+   },
+   "drawn": 0.08,
+   "seconds": 0.22,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "483390ae-e220-3ad5-bef2-e7b4dceab6ca.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 15,
+    "CYLINDER": 10,
+    "CONE": 6
+   },
+   "drawn": 0.21,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "48d75f69-7d6b-1db8-4288-f873647da7b3.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10
+   },
+   "drawn": 0.05,
+   "seconds": 0.15,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "499ca115-37e3-815a-e062-0d1d9826dc07.step",
+   "iou": 0.999984,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 49,
+    "CYLINDER": 4
+   },
+   "drawn": 0.34,
+   "seconds": 22.01,
+   "steps": 12,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "4a260cb9-d7a6-a865-4811-0ac38f82e10e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 17,
+    "CYLINDER": 6
+   },
+   "drawn": 0.15,
+   "seconds": 1.65,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "4ac7bdab-0f9c-eeca-eae8-5d2480429e0f.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22,
+    "CYLINDER": 2
+   },
+   "drawn": 0.25,
+   "seconds": 0.81,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "4c1284f4-537a-fcf8-f5f5-75db283cbcc7.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 30,
+    "CYLINDER": 4
+   },
+   "drawn": 0.34,
+   "seconds": 1.82,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "4c890235-43a6-7b83-6815-e47d44dd9679.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 62,
+    "CYLINDER": 2
+   },
+   "drawn": 0.43,
+   "seconds": 4.83,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "4cffc9b5-761a-5b7e-5d57-a3b81366ee0b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 41,
+    "CYLINDER": 10
+   },
+   "drawn": 0.26,
+   "seconds": 2.89,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "4e130246-8b52-f95b-0fae-b677c0517edc.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18
+   },
+   "drawn": 0.09,
+   "seconds": 0.25,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "4ead2fd8-e494-6687-6007-4fb7ef454710.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 6,
+    "TORUS": 4,
+    "CYLINDER": 3,
+    "BSPLINE": 6
+   },
+   "drawn": 2.4,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "4fc4049c-c0c6-96f1-bfdd-628fa8dce6a7.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 62,
+    "CYLINDER": 10
+   },
+   "drawn": 0.4,
+   "seconds": 4.78,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "505a4aca-7a18-a9ac-20a3-4f970c4b0fc9.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 2
+   },
+   "drawn": 0.13,
+   "seconds": 0.66,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "509e183c-6595-6ed2-d314-cf46491a3d37.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 9,
+    "CONE": 2,
+    "PLANE": 12
+   },
+   "drawn": 0.22,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "51f6975b-d4fe-f2c9-c5d6-43be252a02af.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 7,
+    "CYLINDER": 7
+   },
+   "drawn": 0.17,
+   "seconds": 0.37,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "5219942a-1b9a-1d61-6943-d1a25f6cb55a.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 6,
+    "CONE": 1
+   },
+   "drawn": 0.05,
+   "seconds": 0.23,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "542441c8-9a18-01c9-3cad-0d39ce8cce3c.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 2
+   },
+   "drawn": 0.09,
+   "seconds": 0.35,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "54f07345-008a-71f1-67c0-4eadae25c434.step",
+   "iou": 0.999013,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 3,
+    "PLANE": 16
+   },
+   "drawn": 0.18,
+   "seconds": 14.44,
+   "steps": 11,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "5558c62d-fe9e-ee03-f053-5e8ee2303722.step",
+   "iou": 0.530665,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "REVOLUTION": 1,
+    "CONE": 1,
+    "PLANE": 8,
+    "CYLINDER": 1
+   },
+   "drawn": 0.3,
+   "seconds": 3.56,
+   "steps": 2,
+   "measured": false,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "5670fc2b-1474-5be8-231d-03bacd8f7b51.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 19,
+    "CYLINDER": 1
+   },
+   "drawn": 0.2,
+   "seconds": 0.92,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "570790a4-28b3-53c3-3248-da0d5db9b959.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18,
+    "CYLINDER": 2
+   },
+   "drawn": 0.18,
+   "seconds": 1.21,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "5859de19-df81-6412-5719-1e99af897611.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 5,
+    "CYLINDER": 3
+   },
+   "drawn": 0.07,
+   "seconds": 0.79,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "5aa72ac9-1cc5-2946-06ff-4c542c44dce5.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 47,
+    "CYLINDER": 5
+   },
+   "drawn": 0.3,
+   "seconds": 22.33,
+   "steps": 13,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "5ac135c6-ae00-8bd4-6499-68b2388c1ce9.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 35,
+    "CYLINDER": 13,
+    "CONE": 8
+   },
+   "drawn": 0.47,
+   "seconds": 19.5,
+   "steps": 13,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "5bde4229-91d6-bcfd-95f4-279343431584.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 16
+   },
+   "drawn": 0.08,
+   "seconds": 0.34,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "5bf990a9-30cb-8749-91fb-0f176de10729.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 26
+   },
+   "drawn": 0.11,
+   "seconds": 5.01,
+   "steps": 11,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "5cdcb324-508f-7986-8d1c-f54ba516481c.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 2
+   },
+   "drawn": 0.1,
+   "seconds": 0.42,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "5d05f22a-610b-8006-8d05-fbb4e0d40d79.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 15,
+    "CYLINDER": 2
+   },
+   "drawn": 0.1,
+   "seconds": 0.36,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "5d5474fa-3940-c364-f51f-de31f2b6801e.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 4,
+    "PLANE": 10,
+    "TORUS": 2
+   },
+   "drawn": 0.83,
+   "seconds": 8.04
+  },
+  {
+   "part": "5d5f740e-cc7d-f571-2579-1dd75fdecef4.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 2,
+    "PLANE": 3
+   },
+   "drawn": 0.15,
+   "seconds": 1.6,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "5f6dd1e9-a0d5-2db6-3619-7aa7a62c81ac.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 10,
+    "CONE": 16
+   },
+   "drawn": 0.34,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "601397b8-2e80-5597-4b45-a4ab699090f3.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 50,
+    "CYLINDER": 3,
+    "CONE": 3
+   },
+   "drawn": 0.27,
+   "seconds": 56.29,
+   "steps": 25,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "6093ace1-2b08-99c3-4b64-8803ae2f884c.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 2,
+    "PLANE": 3
+   },
+   "drawn": 0.11,
+   "seconds": 1.8,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "6132a2d6-9876-c317-3ee6-1feec183a8ef.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 52,
+    "CYLINDER": 12,
+    "CONE": 24
+   },
+   "drawn": 0.6,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "61ee3954-b229-1e98-0885-a6826d783b8e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 39,
+    "CYLINDER": 1
+   },
+   "drawn": 0.29,
+   "seconds": 2.96,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "62839852-f4c6-1543-cb61-90f2b0d57b62.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22,
+    "CYLINDER": 1,
+    "CONE": 1
+   },
+   "drawn": 0.14,
+   "seconds": 1.29,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "6288e63d-b5ee-47c8-30d3-aec4b371be5f.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 15,
+    "CYLINDER": 1
+   },
+   "drawn": 0.12,
+   "seconds": 0.53,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "62c27a9b-809d-9024-5515-d9dd4410860d.step",
+   "iou": 0.917883,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 10,
+    "CONE": 2,
+    "PLANE": 11
+   },
+   "drawn": 0.69,
+   "seconds": 31.22,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "639c8655-e91e-adc5-1606-04db372751bb.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 1,
+    "PLANE": 8
+   },
+   "drawn": 0.1,
+   "seconds": 0.34,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "6677c942-345a-60f0-320c-fea1909b7b1b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 6,
+   "faces": {
+    "PLANE": 54,
+    "CYLINDER": 12
+   },
+   "drawn": 0.72,
+   "seconds": 16.59,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "679aa052-33b8-b5ec-957f-7ffb5d7f83c4.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 3
+   },
+   "drawn": 0.1,
+   "seconds": 0.36,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "683187ae-ee9a-b5be-1438-d3a62ee1d5fc.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 51,
+    "CYLINDER": 1
+   },
+   "drawn": 0.23,
+   "seconds": 2.23,
+   "steps": 5,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "68857930-6751-04d6-8c3d-0e1fbd27479f.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CONE": 14,
+    "PLANE": 3,
+    "BSPLINE": 3,
+    "CYLINDER": 2
+   },
+   "drawn": 0.33,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "69149c3a-2c73-f272-5cb7-7429ed855c7d.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 44,
+    "CYLINDER": 1
+   },
+   "drawn": 0.23,
+   "seconds": 19.2,
+   "steps": 18,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "696680df-5c3c-b190-faad-c683801995a7.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 24,
+    "SPHERE": 12,
+    "TORUS": 4
+   },
+   "drawn": 0.26,
+   "seconds": 5.12,
+   "steps": 19,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "69912d43-d204-4cdb-3d14-a5c4bcdd302f.step",
+   "iou": 0.999168,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 26,
+    "CYLINDER": 72,
+    "SPHERE": 48
+   },
+   "drawn": 0.53,
+   "seconds": 9.28,
+   "steps": 3,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "69e19bc1-867e-2e73-d65e-39127ccc3ffd.step",
+   "iou": 0.998062,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "CONE": 2,
+    "TORUS": 2,
+    "PLANE": 7
+   },
+   "drawn": 0.17,
+   "seconds": 10.43,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "69e34719-f832-afc2-3c66-16c581a3b348.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 15
+   },
+   "drawn": 0.07,
+   "seconds": 0.28,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "6a643b52-d58c-962d-d03a-90521b3d4d00.step",
+   "iou": 0.99715,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 21,
+    "CYLINDER": 4,
+    "CONE": 1
+   },
+   "drawn": 0.23,
+   "seconds": 4.64,
+   "steps": 7,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "6aab64cb-b435-3056-1d17-c3aa5f2b0bd5.step",
+   "iou": 0.999995,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 4,
+    "CONE": 6,
+    "CYLINDER": 4
+   },
+   "drawn": 0.28,
+   "seconds": 13.26,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "6b5d764b-16d5-e9e7-ee98-2230de260d9c.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 12,
+    "CYLINDER": 10,
+    "CONE": 12
+   },
+   "drawn": 0.28,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "6b612832-de9a-a16c-615d-000bd17c65ff.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 28,
+    "CONE": 1,
+    "CYLINDER": 3
+   },
+   "drawn": 0.24,
+   "seconds": 6.0,
+   "steps": 5,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "6b632386-ca87-7626-c718-7ca00dedf668.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 6,
+    "PLANE": 9
+   },
+   "drawn": 0.13,
+   "seconds": 10.73,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "6bcc5794-72ec-6ff1-7a59-05e87cec8661.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 89,
+    "CONE": 10,
+    "CYLINDER": 5
+   },
+   "drawn": 1.11,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "6bd521f5-47ac-38b4-34b6-4f715f938a08.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 34,
+    "CYLINDER": 8
+   },
+   "drawn": 0.23,
+   "seconds": 1.19,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "6c35d120-4b77-3886-80c6-316d95de8d38.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 4,
+    "CONE": 8
+   },
+   "drawn": 0.15,
+   "seconds": 3.41,
+   "steps": 7,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "6c42259c-cd0d-4de7-d8cb-678ddd20c86e.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 32,
+    "CONE": 12,
+    "CYLINDER": 12
+   },
+   "drawn": 1.83,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "6e5da210-8ac9-eef1-2e99-1c7b432eedca.step",
+   "iou": 0.999997,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 41,
+    "CYLINDER": 5
+   },
+   "drawn": 0.3,
+   "seconds": 12.96,
+   "steps": 9,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "6e5de92d-b8d0-56df-ad49-2113acb10aff.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18,
+    "CYLINDER": 3
+   },
+   "drawn": 0.46,
+   "seconds": 3.36,
+   "steps": 5,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "6ee4637f-d0bc-8799-f6ba-6f3527b4a620.step",
+   "iou": 0.98974,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 17,
+    "CONE": 1
+   },
+   "drawn": 0.2,
+   "seconds": 1.9,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "6f207ba6-62c9-0b5d-d632-d723bc7dbb4b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8,
+    "CYLINDER": 6
+   },
+   "drawn": 0.14,
+   "seconds": 0.39,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "706d3997-5299-ac17-d316-3263d83440d6.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 23,
+    "CYLINDER": 7,
+    "CONE": 10
+   },
+   "drawn": 0.32,
+   "seconds": 11.33,
+   "steps": 20,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "7108c221-c661-66aa-27e7-797c9b33984d.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 25,
+    "CYLINDER": 4
+   },
+   "drawn": 0.18,
+   "seconds": 1.12,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "71ade4c6-2447-78eb-7e4f-222f213c8fa4.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 46,
+    "CYLINDER": 3
+   },
+   "drawn": 0.32,
+   "seconds": 2.15,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "720567b7-dc38-62c5-a60b-8878fdab1eca.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18,
+    "BSPLINE": 1,
+    "CYLINDER": 1
+   },
+   "drawn": 0.23,
+   "seconds": 1.43,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "7238ac42-5775-7d9f-cc68-2b91c8183141.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18,
+    "CYLINDER": 2
+   },
+   "drawn": 0.69,
+   "seconds": 3.27,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "7282b228-9c77-6106-fdf3-19cb085f2536.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 32,
+    "CYLINDER": 24,
+    "SPHERE": 8
+   },
+   "drawn": 1.12,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "73860887-987a-827c-6ced-d956a726532f.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 6,
+    "CYLINDER": 5
+   },
+   "drawn": 0.16,
+   "seconds": 0.49,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "738c7202-58e6-cca3-049c-dc541ec9c3b8.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 8,
+    "CONE": 1,
+    "PLANE": 8,
+    "TORUS": 3
+   },
+   "drawn": 0.71,
+   "seconds": 11.25,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "746a0fa4-6141-4ad2-1925-98c9124f2375.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 40,
+    "CYLINDER": 5
+   },
+   "drawn": 0.67,
+   "seconds": 2.26,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "74d49090-46eb-9d70-a917-39cc39fd2f52.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 16,
+    "CYLINDER": 9
+   },
+   "drawn": 0.39,
+   "seconds": 2.18,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "75a81232-455e-05b3-1645-799d965a97bb.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 9,
+    "CYLINDER": 1
+   },
+   "drawn": 0.09,
+   "seconds": 0.38,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "760921a7-6a24-05a8-167d-cd968d33182a.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 6,
+    "CONE": 5,
+    "PLANE": 8,
+    "BSPLINE": 1
+   },
+   "drawn": 0.66,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "760a15ce-cc29-5992-ad0d-22355f5a3d30.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 42
+   },
+   "drawn": 0.29,
+   "seconds": 17.31,
+   "steps": 18,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "78225e8d-6ec7-a32b-ef35-637ab835833e.step",
+   "iou": 0.095221,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "EXTRUSION": 1,
+    "BSPLINE": 1
+   },
+   "drawn": 0.45,
+   "seconds": 1.35,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "78569b68-03a3-1663-04a3-cc09ef872566.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8
+   },
+   "drawn": 0.04,
+   "seconds": 0.13,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "7889ef33-2a84-f5ae-3a26-72c642332184.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 2,
+    "PLANE": 38
+   },
+   "drawn": 0.33,
+   "seconds": 5.07,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "79384a6c-9dff-6bc0-1bb1-e88cde1fbf7a.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 29,
+    "CYLINDER": 1
+   },
+   "drawn": 0.14,
+   "seconds": 0.69,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "796328e4-fde1-e967-f38a-1ce1bdc219c7.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14
+   },
+   "drawn": 0.06,
+   "seconds": 0.26,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "79780c50-bfe5-f307-db9c-c13407521e89.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 19,
+    "BSPLINE": 4,
+    "CYLINDER": 3,
+    "CONE": 2
+   },
+   "drawn": 0.18,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "7997ef75-c341-b24f-7409-8b7b27ffeb1c.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 6,
+    "CYLINDER": 5
+   },
+   "drawn": 0.07,
+   "seconds": 0.23,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "79c838bc-7fc4-1226-43a6-7abfee4c1457.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 42,
+    "CYLINDER": 23,
+    "SPHERE": 8
+   },
+   "drawn": 0.4,
+   "seconds": 6.46,
+   "steps": 10,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "7a4bb2b7-14c9-e6d4-8bee-9c30cb462ca1.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 2
+   },
+   "drawn": 0.09,
+   "seconds": 0.27,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "7a589a18-734e-4a58-00d2-dcca4e1e43af.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8
+   },
+   "drawn": 0.07,
+   "seconds": 0.23,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "7b218a07-2672-4781-a00d-788d528c7387.step",
+   "iou": 0.860286,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 4,
+    "CYLINDER": 2,
+    "REVOLUTION": 1,
+    "BSPLINE": 3
+   },
+   "drawn": 7.9,
+   "seconds": 9.12,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "7c059c0b-1fe2-23ca-0e65-9faa599bf800.step",
+   "iou": 0.999997,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "TORUS": 4,
+    "PLANE": 9
+   },
+   "drawn": 0.19,
+   "seconds": 4.88,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "7ca88deb-5007-3890-0268-f602a44af92e.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 96,
+    "CYLINDER": 8
+   },
+   "drawn": 0.72,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "7ce0079f-a46c-ddb3-6a8f-8e03264d3f70.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14
+   },
+   "drawn": 0.14,
+   "seconds": 0.83,
+   "steps": 6,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "7dba4627-bcaa-919b-e4d9-9d1c6545bfac.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 38,
+    "CYLINDER": 1
+   },
+   "drawn": 0.17,
+   "seconds": 23.68,
+   "steps": 17,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "7e4942d3-6f8e-d5c8-d5bd-64f49b081a20.step",
+   "iou": 1.0,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CONE": 1,
+    "PLANE": 13,
+    "TORUS": 1,
+    "CYLINDER": 2
+   },
+   "drawn": 0.3,
+   "seconds": 22.63,
+   "steps": 4,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "7ee8c7a7-1025-bd57-c699-e7945692e5ba.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 24,
+    "CYLINDER": 18
+   },
+   "drawn": 1.41,
+   "seconds": 13.82,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "7fb9c8f2-71b2-1a79-36bf-cad8b0f8be1a.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 1,
+    "PLANE": 6
+   },
+   "drawn": 0.1,
+   "seconds": 0.44,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "7fecb604-a6f4-cfae-9d74-af291d1fe844.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 15,
+    "CYLINDER": 3
+   },
+   "drawn": 0.36,
+   "seconds": 1.02,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "8071d302-bad9-66e2-ecd5-defc5abefff6.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 11,
+    "CONE": 1,
+    "PLANE": 18,
+    "TORUS": 5
+   },
+   "drawn": 1.77,
+   "seconds": 61.5,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "81a88151-2fe8-7dc9-bdd4-f807e74337ea.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 26,
+    "CYLINDER": 10,
+    "CONE": 4
+   },
+   "drawn": 0.95,
+   "seconds": 21.02,
+   "steps": 11,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "82597ba6-c460-951a-ef34-ace0f05e6199.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18,
+    "CYLINDER": 8,
+    "CONE": 8
+   },
+   "drawn": 0.57,
+   "seconds": 22.01,
+   "steps": 12,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "82683ba1-0d40-9d06-040e-4938957ed700.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 24,
+    "CYLINDER": 2,
+    "CONE": 4
+   },
+   "drawn": 0.66,
+   "seconds": 10.73,
+   "steps": 10,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "837948a8-2c27-3a38-3632-b495ed5a28f3.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 6
+   },
+   "drawn": 0.4,
+   "seconds": 1.33,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "83e2cb06-b6a9-ba92-0494-3dedb0dbaf4f.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 58,
+    "CYLINDER": 1
+   },
+   "drawn": 0.72,
+   "seconds": 2.59,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "84124e68-7614-7d0d-4d35-4fda12d26699.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 8
+   },
+   "drawn": 0.16,
+   "seconds": 0.49,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "85c8c153-3d4b-cb6c-e51d-d3954ec5a438.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 33,
+    "CYLINDER": 5,
+    "CONE": 2
+   },
+   "drawn": 0.39,
+   "seconds": 6.73,
+   "steps": 12,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "85cb4374-24e7-a16a-f2a7-de428c34f916.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 26
+   },
+   "drawn": 0.21,
+   "seconds": 0.81,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "860961fd-bb09-27cb-ac38-c06c2831e371.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 24,
+    "CYLINDER": 11
+   },
+   "drawn": 0.37,
+   "seconds": 3.29,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "86a86a86-f13c-74fa-cf1a-6bf68b5b41b6.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 6,
+   "faces": {
+    "CYLINDER": 11,
+    "CONE": 8,
+    "PLANE": 5
+   },
+   "drawn": 0.43,
+   "seconds": 36.18,
+   "steps": 8,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "87515f3c-bfa7-842c-57d6-2542d5b31983.step",
+   "iou": 0.068009,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 11,
+    "CYLINDER": 6
+   },
+   "drawn": 0.25,
+   "seconds": 2.11,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "878cafa7-f941-a81b-e000-d30b46c8490e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14
+   },
+   "drawn": 0.07,
+   "seconds": 0.19,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "87c89268-ed57-590d-7dc5-db2c7e65eb1c.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "PLANE": 25
+   },
+   "drawn": 0.29,
+   "seconds": 1.92,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "886112a2-4490-7285-c708-87f2e4a562e9.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "CONE": 2,
+    "PLANE": 7
+   },
+   "drawn": 0.17,
+   "seconds": 2.12,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "8880eab8-ea3a-d1ff-a248-3dce195ea924.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22,
+    "CYLINDER": 5,
+    "BSPLINE": 8,
+    "CONE": 8
+   },
+   "drawn": 0.58,
+   "seconds": 5.5,
+   "steps": 8,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "896ba019-41d2-b05b-0987-f788da86b03d.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 34,
+    "PLANE": 45,
+    "BSPLINE": 4,
+    "SPHERE": 12
+   },
+   "drawn": 1.34,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "898dd33e-6484-6bcb-2854-826ea9137f24.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 9,
+    "TORUS": 10,
+    "CYLINDER": 13,
+    "BSPLINE": 6,
+    "SPHERE": 4
+   },
+   "drawn": 1.97,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "8afb1a25-9cf6-5313-daa2-2b17015632c4.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 34,
+    "CYLINDER": 2,
+    "CONE": 4
+   },
+   "drawn": 0.27,
+   "seconds": 7.15,
+   "steps": 13,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "8c47be1e-22d2-5be1-a0b3-543c188578a6.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 17,
+    "CYLINDER": 3
+   },
+   "drawn": 0.36,
+   "seconds": 1.54,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "8ca1f6ec-4c4b-6ec0-56cd-ac0dbbbd5e6e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14
+   },
+   "drawn": 0.12,
+   "seconds": 0.45,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "8d86e44a-e75c-e217-db97-236518ae6653.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 6,
+    "CYLINDER": 4
+   },
+   "drawn": 0.23,
+   "seconds": 2.26,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "8e0c0f4d-c0d2-1278-1a9a-df715e522df7.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 6,
+    "CONE": 4,
+    "BSPLINE": 5,
+    "CYLINDER": 2
+   },
+   "drawn": 2.51,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "8e3af62b-918b-d159-1674-71d5fcdc3ee3.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 6,
+   "faces": {
+    "PLANE": 36,
+    "CYLINDER": 9
+   },
+   "drawn": 0.47,
+   "seconds": 8.44,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "8fc5d50a-8098-3282-4e90-55f59de58ca8.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 5,
+    "PLANE": 15
+   },
+   "drawn": 0.3,
+   "seconds": 2.68,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "8fe3f12a-8a8f-5751-642f-b47d59b11ccc.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 44
+   },
+   "drawn": 0.35,
+   "seconds": 25.85,
+   "steps": 17,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "9001338b-baf7-b0a8-afb3-2c9b49b9a8a4.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 25,
+    "CYLINDER": 4
+   },
+   "drawn": 0.32,
+   "seconds": 2.2,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "90a81500-b95c-c360-a1d4-75b462a8b084.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 12
+   },
+   "drawn": 0.23,
+   "seconds": 0.57,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "90b93543-62f2-10af-c0ea-8a6bbe00c278.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 50,
+    "CONE": 10,
+    "CYLINDER": 5
+   },
+   "drawn": 0.59,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "9246f3c2-098a-a40f-7b86-82a430585620.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 10,
+    "TORUS": 4,
+    "PLANE": 5,
+    "BSPLINE": 4,
+    "SPHERE": 4
+   },
+   "drawn": 1.17,
+   "seconds": 41.59,
+   "steps": 45,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "927652e8-72e4-7e1d-2a81-843ab7b45bff.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 51,
+    "CYLINDER": 15
+   },
+   "drawn": 0.45,
+   "seconds": 10.09,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "927ce336-a0e4-8b93-adef-9b9c887bcc52.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22
+   },
+   "drawn": 0.19,
+   "seconds": 0.73,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "956bb66c-88fd-4929-019c-7b482a534990.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 15,
+    "CYLINDER": 3
+   },
+   "drawn": 0.2,
+   "seconds": 1.49,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "9658a633-879b-05f0-425e-e7c9e003f78d.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 10,
+    "PLANE": 23
+   },
+   "drawn": 0.3,
+   "seconds": 5.24,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "96de08af-3cbc-ff6b-9c4f-3fa7de780f4b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18
+   },
+   "drawn": 0.1,
+   "seconds": 0.4,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "995329ea-5f21-5873-ff3b-1c1d770e5f90.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 11,
+    "CYLINDER": 9
+   },
+   "drawn": 0.21,
+   "seconds": 0.73,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "996f5f91-e3c9-9bbe-8643-7eaa348a7761.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18,
+    "CYLINDER": 2,
+    "TORUS": 2
+   },
+   "drawn": 0.4,
+   "seconds": 3.65,
+   "steps": 4,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "9a40f49f-fff7-853d-3c78-d3dd2550b133.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14
+   },
+   "drawn": 0.1,
+   "seconds": 0.29,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "9a86773a-5e88-3608-85be-54072d8fc2a5.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 26
+   },
+   "drawn": 0.15,
+   "seconds": 6.55,
+   "steps": 11,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "9b9ab642-1027-b022-37b6-322c5d62d728.step",
+   "iou": 0.999,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 27,
+    "CYLINDER": 1
+   },
+   "drawn": 0.17,
+   "seconds": 1.93,
+   "steps": 2,
+   "measured": false,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "9c5deba4-aee5-f58f-953e-3e01ae8b56b8.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 25,
+    "CYLINDER": 6,
+    "CONE": 5
+   },
+   "drawn": 0.44,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "9dccdf92-fd5f-7d93-8836-545d238ca64e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 15,
+    "CYLINDER": 1
+   },
+   "drawn": 0.16,
+   "seconds": 0.65,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "9e0ec5c1-30cb-3cc2-1dac-703fdd06d41a.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 9,
+    "PLANE": 9,
+    "BSPLINE": 2,
+    "CONE": 2
+   },
+   "drawn": 2.38,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "9e6c5fee-01fd-b60e-499c-37e6aebe4b80.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18
+   },
+   "drawn": 0.11,
+   "seconds": 0.82,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "9eae84eb-e3fd-7de0-cf60-491cfbfd327b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18,
+    "CYLINDER": 2
+   },
+   "drawn": 0.16,
+   "seconds": 0.64,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "9eea37aa-1867-51ec-6eb6-48b3ca6d634b.step",
+   "iou": 0.06971,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 8,
+    "CONE": 6,
+    "TORUS": 2,
+    "BSPLINE": 4,
+    "PLANE": 6
+   },
+   "drawn": 0.97,
+   "seconds": 12.7,
+   "steps": 4,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "9f2fab60-f9fc-8005-58b8-c15594408714.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 19,
+    "CYLINDER": 4
+   },
+   "drawn": 0.16,
+   "seconds": 0.86,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "a0e14712-6d36-2c3b-83fa-aa0982771111.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 21,
+    "CYLINDER": 7,
+    "CONE": 4,
+    "TORUS": 2
+   },
+   "drawn": 0.29,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "a33c68e0-feb1-0ff9-80a1-d27f2c8c8e69.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10
+   },
+   "drawn": 0.06,
+   "seconds": 0.13,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "a361a164-560e-1cfa-0db4-f8670f1e2bdc.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 4,
+    "CONE": 2,
+    "PLANE": 11,
+    "TORUS": 2
+   },
+   "drawn": 0.25,
+   "seconds": 5.8,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "a407cfe7-c829-e1ad-0ed5-d8204c34d9d7.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 4
+   },
+   "drawn": 0.1,
+   "seconds": 0.42,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "a5137ead-e9ff-a31d-2c90-d2463987c6e5.step",
+   "iou": 0.49732,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 4,
+    "PLANE": 2,
+    "REVOLUTION": 1
+   },
+   "drawn": 1.57,
+   "seconds": 14.6,
+   "steps": 4,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "a51db5e3-9f2e-a040-3f82-94304788a67c.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 6,
+    "CYLINDER": 6
+   },
+   "drawn": 0.15,
+   "seconds": 2.16,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "a603dbb0-2a84-efc8-3b72-645402ed2dba.step",
+   "iou": 0.547284,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 3,
+    "TORUS": 6,
+    "CYLINDER": 3,
+    "CONE": 1,
+    "BSPLINE": 1
+   },
+   "drawn": 0.39,
+   "seconds": 7.87,
+   "steps": 1,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "a62f8c59-0fe0-2ee5-a04b-f8a1824be2ed.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 11,
+    "CYLINDER": 1
+   },
+   "drawn": 0.08,
+   "seconds": 0.3,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "a7fdbd68-3f6e-5168-5ffc-2abce32d21e9.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 2,
+    "PLANE": 3
+   },
+   "drawn": 0.1,
+   "seconds": 1.69,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "a85b35aa-539b-85ea-393c-44a4a4054ee7.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "PLANE": 8
+   },
+   "drawn": 0.12,
+   "seconds": 0.51,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "a8ac4eaa-b676-43a2-b821-041551d8f48f.step",
+   "iou": 0.999547,
+   "verified": true,
+   "answers": 2,
+   "faces": {
+    "PLANE": 23
+   },
+   "drawn": 0.11,
+   "seconds": 1.26,
+   "steps": 5,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": true
+  },
+  {
+   "part": "a8e4f618-ec1b-21e0-b421-5f4f9a6867ed.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 119,
+    "CYLINDER": 8,
+    "CONE": 2
+   },
+   "drawn": 3.28,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "a9ed877a-58f2-5b32-7277-bd4374efe0d9.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 34,
+    "CYLINDER": 3
+   },
+   "drawn": 0.87,
+   "seconds": 3.89,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "aa7bf7e9-d5d1-6d30-b779-079387ef66b4.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 129,
+    "CYLINDER": 1
+   },
+   "drawn": 1.27,
+   "seconds": 5.97,
+   "steps": 5,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "abb1ee16-c0fa-b0ac-303b-8f4f05779fca.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "TORUS": 2,
+    "CONE": 2,
+    "PLANE": 4,
+    "CYLINDER": 2
+   },
+   "drawn": 0.16,
+   "seconds": 4.94,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "acbce1f9-c381-7764-9416-7e74f1bf2611.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8,
+    "CYLINDER": 6,
+    "CONE": 1
+   },
+   "drawn": 0.12,
+   "seconds": 0.94,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "acec8791-b575-d3da-28d9-d5fa5accbabd.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8,
+    "CYLINDER": 5
+   },
+   "drawn": 0.12,
+   "seconds": 0.34,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "ad57c653-9423-7ece-a91c-090c5bf3650e.step",
+   "iou": 0.795384,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 12,
+    "CONE": 2,
+    "TORUS": 3,
+    "BSPLINE": 2,
+    "CYLINDER": 2
+   },
+   "drawn": 1.08,
+   "seconds": 37.64,
+   "steps": 8,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "add2c752-ba04-244f-482e-f6dfaa37f299.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 12,
+    "CYLINDER": 2,
+    "CONE": 1
+   },
+   "drawn": 0.12,
+   "seconds": 1.28,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "add8478d-3b2a-941a-0ea8-56053ab61de7.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 8,
+    "TORUS": 8,
+    "BSPLINE": 12,
+    "PLANE": 12
+   },
+   "drawn": 1.68,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "ae8d5647-81d5-1c57-52f2-2c5ded82e966.step",
+   "iou": 0.438038,
+   "verified": false,
+   "answers": 7,
+   "faces": {
+    "CYLINDER": 12,
+    "PLANE": 32,
+    "SPHERE": 8
+   },
+   "drawn": 0.3,
+   "seconds": 54.01,
+   "steps": 21,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "afb07d17-05d7-1937-71f2-63302ebd6538.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 39,
+    "CYLINDER": 10
+   },
+   "drawn": 0.43,
+   "seconds": 4.29,
+   "steps": 7,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "b0024563-1fb4-bca9-5ee1-5bf734837097.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 47,
+    "CYLINDER": 2
+   },
+   "drawn": 0.21,
+   "seconds": 21.07,
+   "steps": 18,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "b0c45059-5b3d-ef9b-f1d7-098affcad8f9.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 7,
+    "CYLINDER": 5,
+    "TORUS": 1,
+    "BSPLINE": 1
+   },
+   "drawn": 0.55,
+   "seconds": 4.65,
+   "steps": 4,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "b17340ce-b81a-2d99-3d70-f3096e10835c.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 83,
+    "PLANE": 71
+   },
+   "drawn": 1.36,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "b1c16e72-2c34-2077-f9bd-705838f33601.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18
+   },
+   "drawn": 0.08,
+   "seconds": 0.38,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "b221ac55-4cd3-28f8-7c40-cd21f9173ba1.step",
+   "iou": 0.999983,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 38
+   },
+   "drawn": 0.13,
+   "seconds": 12.16,
+   "steps": 14,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "b36e17aa-f096-9c2a-c99b-9aecb10583a3.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 35,
+    "CYLINDER": 1,
+    "CONE": 2
+   },
+   "drawn": 0.19,
+   "seconds": 19.23,
+   "steps": 17,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "b43969e2-c670-a641-663f-44c64013f099.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10
+   },
+   "drawn": 0.07,
+   "seconds": 0.19,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "b57fef2a-f40e-4052-bc58-0e8912ebce4f.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 32,
+    "CYLINDER": 8,
+    "BSPLINE": 10
+   },
+   "drawn": 0.53,
+   "seconds": 2.64,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "b5f68623-fbae-847c-ef19-c7a45b473a88.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 46,
+    "CYLINDER": 10,
+    "CONE": 4
+   },
+   "drawn": 0.29,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "b61bad99-43a5-2960-eeba-fdd115ef7263.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 7,
+    "CONE": 2,
+    "CYLINDER": 2,
+    "BSPLINE": 1,
+    "REVOLUTION": 1
+   },
+   "drawn": 0.24,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "b620b87c-1152-8de8-6d75-a344e1699828.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 6
+   },
+   "drawn": 0.12,
+   "seconds": 0.69,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "b675d3f0-6586-9f97-f3a2-c24c668cc1f5.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 26
+   },
+   "drawn": 0.14,
+   "seconds": 0.54,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "b6e87d8b-2871-13ca-538a-f59fab866120.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 26,
+    "CYLINDER": 5
+   },
+   "drawn": 0.27,
+   "seconds": 2.47,
+   "steps": 5,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "b7113edf-b5ff-2c83-c020-2d712602d231.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 8
+   },
+   "drawn": 0.18,
+   "seconds": 0.77,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "b71e3a88-12f6-599e-45e5-3141fbd74618.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "TORUS": 2,
+    "PLANE": 19,
+    "CYLINDER": 17
+   },
+   "drawn": 5.53,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "b87c8c73-9d6e-8296-a31e-4de3f9a22e73.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 6,
+    "CONE": 10,
+    "PLANE": 13
+   },
+   "drawn": 0.63,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "b902a9d5-b4fb-f75c-d9f6-f2be3928da61.step",
+   "iou": 0.969652,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CONE": 2,
+    "CYLINDER": 4,
+    "TORUS": 1,
+    "PLANE": 4,
+    "BSPLINE": 1
+   },
+   "drawn": 0.37,
+   "seconds": 19.61,
+   "steps": 1,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "b93f6b3a-6403-4c6c-c9f0-1a4874b07910.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 89,
+    "BSPLINE": 4,
+    "CYLINDER": 3,
+    "CONE": 8
+   },
+   "drawn": 0.82,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "b9a4e090-88b4-0554-66f0-44afe06880e2.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 23
+   },
+   "drawn": 0.15,
+   "seconds": 0.56,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "ba692728-e1f6-bdef-7236-6e3a9b9d8d72.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 18,
+    "CYLINDER": 7,
+    "BSPLINE": 15
+   },
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "ba8af3b5-a7d0-d843-d1c1-4f5336e1312c.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 19,
+    "PLANE": 16,
+    "SPHERE": 10
+   },
+   "drawn": 0.33,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "bb0534f9-da9c-8257-9933-8414eba07fcb.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 26
+   },
+   "drawn": 0.29,
+   "seconds": 1.14,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "bb6bc0d3-70ef-eeae-6a4d-5f88a78d6dd4.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 24,
+    "CYLINDER": 1
+   },
+   "drawn": 0.16,
+   "seconds": 3.48,
+   "steps": 9,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "bba673c7-72d7-5f48-f18d-826144eb2cca.step",
+   "iou": 0.999998,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 5,
+    "PLANE": 4,
+    "CONE": 2
+   },
+   "drawn": 2.88,
+   "seconds": 12.79,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "bc471fd0-f287-08d1-1235-e5be43b63cc6.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 6,
+    "CYLINDER": 1,
+    "CONE": 2
+   },
+   "drawn": 0.1,
+   "seconds": 0.85,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "bc68dd9b-0158-d966-ce12-7cf99e37a532.step",
+   "iou": 0.127415,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 17,
+    "TORUS": 16,
+    "PLANE": 8
+   },
+   "drawn": 0.56,
+   "seconds": 32.98,
+   "steps": 15,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "be2e3ed5-9390-23a4-4596-46ea5d00ecef.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 6,
+   "faces": {
+    "CYLINDER": 10,
+    "PLANE": 6,
+    "CONE": 6
+   },
+   "drawn": 0.24,
+   "seconds": 24.39,
+   "steps": 10,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "bed26ae7-a95e-c8b3-11ac-afc85f355899.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 8,
+    "CONE": 4,
+    "PLANE": 4
+   },
+   "drawn": 0.18,
+   "seconds": 4.14,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "bf745e55-0eb5-7331-7d31-36f61f715023.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 38
+   },
+   "drawn": 0.13,
+   "seconds": 16.99,
+   "steps": 17,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "bfd0b27d-e712-df67-0183-c749fa88a08b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 15
+   },
+   "drawn": 0.11,
+   "seconds": 0.3,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c071ac03-400a-dbb2-4320-ec8652ea0832.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 11,
+    "CONE": 5,
+    "CYLINDER": 6
+   },
+   "drawn": 0.17,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "c16513c6-5425-a864-9be3-b85dea463017.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "CONE": 2,
+    "PLANE": 8
+   },
+   "drawn": 0.13,
+   "seconds": 2.91,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c1eef8fa-bc5f-362f-044d-f1de339047f6.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22
+   },
+   "drawn": 0.12,
+   "seconds": 0.52,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c2575c6e-76d8-3943-225d-e79663d7a011.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 30
+   },
+   "drawn": 0.23,
+   "seconds": 0.65,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c29929a7-eaf9-ccc2-265b-4db0726654f5.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10
+   },
+   "drawn": 0.08,
+   "seconds": 0.18,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c2aac8fc-a4f6-6570-f1c9-a44b6f572b61.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 8,
+    "TORUS": 2,
+    "PLANE": 4
+   },
+   "drawn": 1.05,
+   "seconds": 12.4,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c2fdfb56-eeae-7471-a599-6d16448c035e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 24,
+    "CYLINDER": 2
+   },
+   "drawn": 0.25,
+   "seconds": 1.16,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c3f70a68-d6ef-0d6e-08b5-071bc4df9ea3.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 34,
+    "CYLINDER": 9
+   },
+   "drawn": 0.33,
+   "seconds": 4.06,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c4f2e037-6a73-25dc-5d04-b0d1cf823a65.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 36,
+    "SPHERE": 16,
+    "TORUS": 8
+   },
+   "drawn": 0.47,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "c534ed2e-c99a-6e8a-03ed-65e32e2661f5.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "PLANE": 3,
+    "CONE": 1
+   },
+   "drawn": 0.13,
+   "seconds": 1.41,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c6290ad4-5b75-6a60-1bce-906e58c6a837.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 9,
+    "CONE": 2,
+    "CYLINDER": 4,
+    "REVOLUTION": 1,
+    "TORUS": 1
+   },
+   "drawn": 0.47,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "c696613c-63f4-d0cb-41d7-1753109c8e88.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 62,
+    "CYLINDER": 4
+   },
+   "drawn": 1.05,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "c7fbefd4-9560-25f4-1ab2-9863ce1d09df.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 21,
+    "CYLINDER": 2
+   },
+   "drawn": 0.17,
+   "seconds": 1.71,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c92b645a-db12-2b99-b90b-7fa0786ca7bf.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "TORUS": 2,
+    "PLANE": 3
+   },
+   "drawn": 0.17,
+   "seconds": 1.54,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c9d651f4-2d36-6d97-6314-8aefa9bb8f7f.step",
+   "iou": 0.209107,
+   "verified": false,
+   "answers": 2,
+   "faces": {
+    "CYLINDER": 10,
+    "CONE": 1,
+    "PLANE": 3,
+    "TORUS": 8
+   },
+   "drawn": 5.74,
+   "seconds": 23.56,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "c9daeed3-ef40-81a1-f397-98d20c7d594e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 10,
+    "CONE": 2,
+    "PLANE": 7
+   },
+   "drawn": 0.23,
+   "seconds": 4.87,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "c9ea5c73-a332-d730-73ad-836315510291.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 16,
+    "CYLINDER": 8
+   },
+   "drawn": 0.35,
+   "seconds": 4.1,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "cd107b03-4049-e59e-1241-459a05417166.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 6,
+    "CYLINDER": 3
+   },
+   "drawn": 0.19,
+   "seconds": 0.61,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "cd447790-a0b1-d134-9e08-77af2951d8ca.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 14
+   },
+   "drawn": 0.56,
+   "seconds": 2.09,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "ce323436-d11c-32f7-6df0-856f596dbfdd.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 8
+   },
+   "drawn": 0.81,
+   "seconds": 3.81,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "cf2ed086-518d-a149-09c8-f9898d566cfc.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 11,
+    "CYLINDER": 3
+   },
+   "drawn": 0.19,
+   "seconds": 0.86,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "cf7a94cd-a494-ddd8-78d7-e8fabfbb1e73.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 7,
+   "faces": {
+    "PLANE": 15,
+    "CYLINDER": 14
+   },
+   "drawn": 0.63,
+   "seconds": 16.83,
+   "steps": 3,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "cf91b8a8-8d02-8ef0-1a2a-c9a1a62e2aba.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 9,
+    "BSPLINE": 1,
+    "CYLINDER": 2,
+    "TORUS": 1
+   },
+   "drawn": 0.23,
+   "seconds": 6.46,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "cfa384e2-44f0-ab51-ac14-a06f443821c2.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 20,
+    "CYLINDER": 20,
+    "SPHERE": 8
+   },
+   "drawn": 0.41,
+   "seconds": 12.6,
+   "steps": 14,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d06c8c0a-733b-4a56-8772-49443541810e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10
+   },
+   "drawn": 0.11,
+   "seconds": 0.37,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d0d12ce6-3ab5-1a3f-2e63-b2828a8fb003.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22
+   },
+   "drawn": 0.15,
+   "seconds": 0.77,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d2458157-31df-bf0f-e402-9ea86550a91c.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 37,
+    "CYLINDER": 15
+   },
+   "drawn": 0.72,
+   "seconds": 36.52,
+   "steps": 20,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d33865a5-15c9-82ce-da55-2680403e7f98.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 44,
+    "CYLINDER": 20,
+    "BSPLINE": 12,
+    "TORUS": 4
+   },
+   "drawn": 1.69,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "d4acb135-b00c-a9b1-9296-0105703828bf.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 6,
+    "PLANE": 3
+   },
+   "drawn": 0.25,
+   "seconds": 19.95,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d4d497b8-211c-ed00-a1a4-fd8cc3043730.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 36,
+    "CYLINDER": 1
+   },
+   "drawn": 0.35,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "d4d826ad-8444-beb8-eda7-5a965e11cf39.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 24,
+    "CYLINDER": 9
+   },
+   "drawn": 0.81,
+   "seconds": 5.93,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d5211617-fe3b-936d-7f8d-4f6fd276e8b8.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 6,
+    "CONE": 6
+   },
+   "drawn": 0.82,
+   "seconds": 14.26,
+   "steps": 12,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d53cd11b-6473-77fd-32f0-50d4532ac65c.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 43,
+    "CYLINDER": 7
+   },
+   "drawn": 1.27,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "d54d14fa-fe44-8f8f-2712-3a0b4e559147.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 95,
+    "CYLINDER": 9,
+    "BSPLINE": 3
+   },
+   "drawn": 1.88,
+   "seconds": 38.58,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d584a26f-a9d2-6b19-35ba-27b6cb0c9028.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10
+   },
+   "drawn": 0.13,
+   "seconds": 0.31,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d6b9b5b9-4c40-5096-6ecd-5c85cc5ac529.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18
+   },
+   "drawn": 0.28,
+   "seconds": 0.79,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d8bf2f5b-b832-e3c8-84fc-66d57bc29783.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8,
+    "CYLINDER": 6
+   },
+   "drawn": 0.34,
+   "seconds": 1.09,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d922e7b3-6624-9176-087a-68352e3b68f0.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 14,
+    "CYLINDER": 2
+   },
+   "drawn": 0.41,
+   "seconds": 1.12,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "d9efb0a6-9cd8-8903-d397-61c3fac03747.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 4,
+    "CONE": 4,
+    "PLANE": 9
+   },
+   "drawn": 4.34,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "da151fd8-3e9c-6239-0e00-13e0d5093539.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 63
+   },
+   "drawn": 0.46,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "da198949-2cff-91ef-3f6d-ef5276fc8b37.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "TORUS": 3,
+    "CONE": 2,
+    "CYLINDER": 36,
+    "PLANE": 34,
+    "SPHERE": 20
+   },
+   "drawn": 1.26,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "daeea14d-1e4f-057c-8536-a922da3caa4d.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 16,
+    "CYLINDER": 4
+   },
+   "drawn": 0.84,
+   "seconds": 3.01,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "dbf6997a-2903-1945-31f4-41cbd963c884.step",
+   "iou": 0.999877,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 4,
+    "CONE": 4
+   },
+   "drawn": 0.26,
+   "seconds": 11.1,
+   "steps": 12,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "dd18f76d-d2a1-ef50-8de4-4e1d249ce760.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 23,
+    "CYLINDER": 12
+   },
+   "drawn": 1.16,
+   "seconds": 32.56,
+   "steps": 19,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "dd59a22e-05bb-9c2d-ffeb-a9b92c87870f.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 64,
+    "CONE": 6,
+    "BSPLINE": 10,
+    "CYLINDER": 3
+   },
+   "drawn": 2.56,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "dd5bc5ca-7bed-355f-5a06-a76ea6899ea4.step",
+   "iou": 0.999464,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 7,
+    "CYLINDER": 4,
+    "CONE": 1
+   },
+   "drawn": 0.15,
+   "seconds": 7.93,
+   "steps": 4,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "ddac2e30-4b05-8cbc-061b-0f33fdc9186b.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 38,
+    "PLANE": 16,
+    "BSPLINE": 2,
+    "SPHERE": 20,
+    "TORUS": 2
+   },
+   "drawn": 2.29,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "de578434-03e9-a61f-71b4-bafa1c525814.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 21,
+    "CONE": 6,
+    "CYLINDER": 5
+   },
+   "drawn": 0.7,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "e02314a6-d8fb-6d87-c0b0-be9d0f91d5e7.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 38,
+    "CYLINDER": 2
+   },
+   "drawn": 1.04,
+   "seconds": 4.81,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e0648189-07db-01ef-eea9-a4691da2b297.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 23,
+    "CYLINDER": 18,
+    "CONE": 1
+   },
+   "drawn": 0.45,
+   "seconds": 3.7,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e0a1dbda-1e00-e217-9556-8639649ccabe.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 55,
+    "CYLINDER": 5
+   },
+   "drawn": 0.61,
+   "seconds": 3.68,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e11f2581-bd1b-52d1-a574-fb2b91d3f244.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 3,
+    "PLANE": 71,
+    "TORUS": 1,
+    "CONE": 2
+   },
+   "drawn": 9.02,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "e140d362-211a-d98c-8d64-84a6e8a05f64.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8,
+    "CYLINDER": 2
+   },
+   "drawn": 0.08,
+   "seconds": 0.22,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e20f1f75-25e4-83e5-081d-01be7ca53b29.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 9,
+    "SPHERE": 6,
+    "PLANE": 10
+   },
+   "drawn": 0.15,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "e3194458-890f-9433-03ec-f280b639e10b.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 4,
+    "CONE": 4,
+    "CYLINDER": 5
+   },
+   "drawn": 0.13,
+   "seconds": 4.38,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e3e7a4cc-29ea-e19b-139a-a2e7327e4f5e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 4,
+    "CONE": 2,
+    "PLANE": 3
+   },
+   "drawn": 0.08,
+   "seconds": 2.64,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e543c044-47e4-19a7-a22d-91c5b13e0c0d.step",
+   "iou": 0.999308,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 25,
+    "BSPLINE": 4,
+    "CYLINDER": 1
+   },
+   "drawn": 0.34,
+   "seconds": 22.25,
+   "steps": 17,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "e615f281-7ac3-6b41-d53a-905576c72077.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 38
+   },
+   "drawn": 0.38,
+   "seconds": 22.86,
+   "steps": 17,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "e7d33c11-97b6-0469-c8c7-863204b9f024.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CONE": 3,
+    "TORUS": 1,
+    "PLANE": 4,
+    "CYLINDER": 5
+   },
+   "drawn": 0.51,
+   "seconds": 11.8,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e861bd07-d5cd-2a54-7093-c3143041d6ff.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 5,
+    "PLANE": 11,
+    "CONE": 2
+   },
+   "drawn": 0.31,
+   "seconds": 6.3,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e90b9d2a-b963-087f-23ef-7988fc0c965a.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 4,
+    "CONE": 2,
+    "PLANE": 3
+   },
+   "drawn": 0.27,
+   "seconds": 5.57,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e91e782b-47a0-eb8b-f53e-0d43a55af498.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 20,
+    "CYLINDER": 1
+   },
+   "drawn": 0.12,
+   "seconds": 0.57,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e927dad0-54af-adf3-e13a-102f1441d532.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 2,
+   "faces": {
+    "CYLINDER": 6,
+    "CONE": 6,
+    "PLANE": 7
+   },
+   "drawn": 0.2,
+   "seconds": 24.43,
+   "steps": 6,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e93d6842-0f97-9d5e-33a2-90ab4f0063f5.step",
+   "iou": 1.0,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 10,
+    "CYLINDER": 1
+   },
+   "drawn": 0.15,
+   "seconds": 1.39,
+   "steps": 3,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "e9467d36-3e97-0111-05ac-16e55f4e503b.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "BSPLINE": 82,
+    "PLANE": 3,
+    "CYLINDER": 1,
+    "CONE": 1
+   },
+   "drawn": 5.54,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "e94e438e-de89-0496-40b6-8a29512ab30e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 1,
+    "PLANE": 7
+   },
+   "drawn": 0.06,
+   "seconds": 0.31,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e96ace79-1440-39a1-f326-e27543ac1cda.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "CONE": 4,
+    "PLANE": 4
+   },
+   "drawn": 0.1,
+   "seconds": 2.2,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e976c771-a88f-d99c-6271-6761e4eeb236.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 12,
+    "BSPLINE": 1,
+    "CYLINDER": 1
+   },
+   "drawn": 0.13,
+   "seconds": 0.34,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e9d71a5c-4a2e-2a25-668c-50933d4664fc.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 6,
+    "CONE": 1,
+    "TORUS": 1,
+    "PLANE": 3
+   },
+   "drawn": 0.2,
+   "seconds": 4.39,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "e9d96790-1218-dd1f-5ae4-06077c3578dd.step",
+   "iou": 0.174603,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CONE": 1,
+    "TORUS": 4,
+    "PLANE": 6,
+    "CYLINDER": 1
+   },
+   "drawn": 0.26,
+   "seconds": 17.98,
+   "steps": 2,
+   "measured": false,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "ec3bf420-804c-c6bc-960d-81e26c750ecc.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "TORUS": 1,
+    "PLANE": 8
+   },
+   "drawn": 0.24,
+   "seconds": 3.46,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "ecca0cfe-28cd-609e-651f-d45eb9fbb3cb.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 20
+   },
+   "drawn": 0.17,
+   "seconds": 2.64,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "ed20de0f-cb76-5c36-787e-0864ddd34484.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 22,
+    "SPHERE": 12,
+    "PLANE": 18
+   },
+   "drawn": 1.77,
+   "seconds": 36.67,
+   "steps": 27,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "ed31bae2-4a16-41f4-21eb-23fc4a1635e5.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "TORUS": 2,
+    "PLANE": 8
+   },
+   "drawn": 0.63,
+   "seconds": 2.44,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "ee115516-30f3-b054-59cf-1e071bd5fd30.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 12,
+    "CYLINDER": 6
+   },
+   "drawn": 0.12,
+   "seconds": 0.39,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "ee2f8d49-7999-c23b-2958-d4a4eafdbc2c.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 34,
+    "CYLINDER": 3
+   },
+   "drawn": 0.28,
+   "seconds": 8.86,
+   "steps": 11,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "ee58e746-256a-ac3c-a438-6873a8a9f062.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 4,
+    "CONE": 1,
+    "PLANE": 4
+   },
+   "drawn": 0.1,
+   "seconds": 1.72,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "eea3227c-e20e-c8c3-6f25-110b4d8b07de.step",
+   "iou": 0.961965,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 57,
+    "CYLINDER": 3,
+    "BSPLINE": 10
+   },
+   "drawn": 0.53,
+   "seconds": 10.69,
+   "steps": 3,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "eecc23c3-3107-b4c7-31e4-a560c7f467ff.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 20
+   },
+   "drawn": 0.28,
+   "seconds": 0.7,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "eef1ebee-d2ce-63ee-be5e-f1479315a9e8.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 15
+   },
+   "drawn": 0.07,
+   "seconds": 0.33,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "ef5f97a2-b32b-27c9-12fd-9c5b90c9e538.step",
+   "iou": 1.0,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 21,
+    "TORUS": 2,
+    "CYLINDER": 8
+   },
+   "drawn": 0.49,
+   "seconds": 13.03,
+   "steps": 10,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "f07b6b44-ac8c-8e04-79f8-bd2214958f35.step",
+   "iou": 0.590604,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 52,
+    "CYLINDER": 5,
+    "CONE": 2,
+    "BSPLINE": 2
+   },
+   "drawn": 0.63,
+   "seconds": 51.97,
+   "steps": 51,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "f0fd22a5-1590-ba7f-e732-7521c3acc191.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 8,
+   "faces": {
+    "PLANE": 38
+   },
+   "drawn": 0.21,
+   "seconds": 12.96,
+   "steps": 15,
+   "measured": true,
+   "only_answer": false
+  },
+  {
+   "part": "f167a495-eef9-0460-07b6-30a4484f44a2.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8,
+    "CYLINDER": 6
+   },
+   "drawn": 0.11,
+   "seconds": 0.28,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "f1986f84-4f1c-adf7-e90c-46de4a7551fe.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "BSPLINE": 9,
+    "PLANE": 10,
+    "CYLINDER": 3
+   },
+   "drawn": 5.7,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "f1a9b160-5278-d632-3122-675f48e2d3cf.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 11,
+    "CYLINDER": 4
+   },
+   "drawn": 0.12,
+   "seconds": 0.77,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "f235408d-3d2b-83e1-e588-31a41a838cbf.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8
+   },
+   "drawn": 0.22,
+   "seconds": 0.43,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "f329590d-4651-97d5-866b-f8a6e3b33229.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 13,
+    "CONE": 7,
+    "PLANE": 42,
+    "TORUS": 1
+   },
+   "drawn": 2.7,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "f3b97c1e-8b66-46ac-6c04-22c6b2f68452.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22
+   },
+   "drawn": 0.14,
+   "seconds": 0.49,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "f4079b5d-9344-cc5f-65f4-2db6a45b3580.step",
+   "iou": 0.98806,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 7,
+    "CONE": 1
+   },
+   "drawn": 0.1,
+   "seconds": 1.08,
+   "steps": 2,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "f48d2a1a-2393-9fba-f6e5-165d010f6b58.step",
+   "iou": 0.999734,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 30,
+    "CYLINDER": 14,
+    "SPHERE": 8,
+    "TORUS": 4
+   },
+   "drawn": 0.63,
+   "seconds": 11.12,
+   "steps": 5,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "f5776fc5-fd30-ba40-c6b2-8c99f85351cb.step",
+   "iou": 0.998988,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 11
+   },
+   "drawn": 0.16,
+   "seconds": 0.41,
+   "steps": 1,
+   "measured": false,
+   "only_answer": true
+  },
+  {
+   "part": "f672fae0-555b-93ea-fa63-765935bae371.step",
+   "iou": 0.675377,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 2,
+    "CONE": 3,
+    "PLANE": 2,
+    "TORUS": 1
+   },
+   "drawn": 0.55,
+   "seconds": 18.85,
+   "steps": 1,
+   "measured": false,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "f84f8646-f584-879f-461d-1328ca032c4a.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 76,
+    "CYLINDER": 7
+   },
+   "drawn": 0.67,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "f8d83c9e-11d7-cec6-44ab-d882111289a2.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 43
+   },
+   "drawn": 0.43,
+   "seconds": 2.23,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "f91c745d-941d-9f28-527f-1a5f29251bb8.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 32,
+    "BSPLINE": 2
+   },
+   "drawn": 0.29,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "f959f729-35dc-f877-1c51-ef3a7bcea1b3.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 17,
+    "CYLINDER": 4
+   },
+   "drawn": 0.59,
+   "seconds": 2.06,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "f97b7120-7614-0500-900b-0185d8fdc13c.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 24,
+    "CYLINDER": 4
+   },
+   "drawn": 0.3,
+   "seconds": 5.1,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "f996fc16-c44d-f94b-0945-209600f1b4e5.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 56,
+    "BSPLINE": 10,
+    "CYLINDER": 2,
+    "CONE": 4
+   },
+   "drawn": 1.12,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "f9f72030-111c-5716-0a18-06e9ad19b9b2.step",
+   "iou": 0.342663,
+   "verified": false,
+   "answers": 5,
+   "faces": {
+    "PLANE": 32,
+    "CYLINDER": 12,
+    "SPHERE": 8
+   },
+   "drawn": 0.33,
+   "seconds": 46.53,
+   "steps": 19,
+   "measured": true,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "f9f92298-a58a-a0d5-3b1c-f68054cbfa18.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 37,
+    "CYLINDER": 5
+   },
+   "drawn": 0.33,
+   "seconds": 1.72,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "fa92a371-d8cf-1552-025b-196544edf401.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 8,
+    "CYLINDER": 6
+   },
+   "drawn": 0.15,
+   "seconds": 0.37,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "fad75c4c-58f1-2309-6ec9-b1e0af2f9c8b.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "PLANE": 83,
+    "CYLINDER": 1,
+    "CONE": 2,
+    "BSPLINE": 4
+   },
+   "drawn": 4.74,
+   "error": "stopped after 60 s"
+  },
+  {
+   "part": "fc6db98a-9f62-2073-afa9-957685e2fe62.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 22,
+    "CYLINDER": 4
+   },
+   "drawn": 0.18,
+   "seconds": 1.0,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "fcb66176-31ed-add9-80a3-bc5947483157.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 11,
+    "CYLINDER": 2
+   },
+   "drawn": 0.1,
+   "seconds": 0.54,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "fcee2928-d166-236f-b804-e0ea791c6ded.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 20,
+    "CYLINDER": 3
+   },
+   "drawn": 0.22,
+   "seconds": 0.97,
+   "steps": 2,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "fe1744c0-793c-1a23-1316-d026f2ed01a8.step",
+   "iou": 0.0,
+   "verified": false,
+   "answers": 0,
+   "faces": {
+    "CYLINDER": 2,
+    "TORUS": 2,
+    "PLANE": 9
+   },
+   "drawn": 0.21,
+   "seconds": 1.98
+  },
+  {
+   "part": "fe32cbac-03e3-d5ff-d1d0-adae01bd8bdf.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 18,
+    "CYLINDER": 5
+   },
+   "drawn": 0.25,
+   "seconds": 1.85,
+   "steps": 4,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "fef4ab24-57bf-d078-603e-d8128f61f18e.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 25,
+    "CYLINDER": 9
+   },
+   "drawn": 0.28,
+   "seconds": 1.45,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "ff023b59-276c-9b09-51bb-ca93fd713608.step",
+   "iou": 0.999,
+   "verified": false,
+   "answers": 1,
+   "faces": {
+    "PLANE": 11,
+    "CONE": 1,
+    "CYLINDER": 6
+   },
+   "drawn": 0.17,
+   "seconds": 8.78,
+   "steps": 2,
+   "measured": false,
+   "only_answer": false,
+   "among_answers": false
+  },
+  {
+   "part": "ff605903-005d-d292-b407-0b3c245ba0de.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "PLANE": 84,
+    "BSPLINE": 3,
+    "CYLINDER": 2
+   },
+   "drawn": 0.59,
+   "seconds": 4.7,
+   "steps": 3,
+   "measured": true,
+   "only_answer": true
+  },
+  {
+   "part": "ff88e7f1-2439-dd79-d2c9-b75d0bdee640.step",
+   "iou": 1.0,
+   "verified": true,
+   "answers": 1,
+   "faces": {
+    "CYLINDER": 3,
+    "CONE": 1,
+    "PLANE": 4
+   },
+   "drawn": 0.06,
+   "seconds": 0.7,
+   "steps": 1,
+   "measured": true,
+   "only_answer": true
+  }
+ ]
+}

@@ -2,6 +2,8 @@
 
 Turns a three-view drawing of a part into a 3D model, then draws the model again to check that it matches.
 
+![A three-view drawing on the left and the 3D part rebuilt from it on the right](docs/example.png)
+
 You give it a DXF file with front, top and right views. You get a STEP file and a short [build123d](https://github.com/gumyr/build123d) script you can edit. It runs on an ordinary CPU and needs no training.
 
 ```console
@@ -14,14 +16,20 @@ Verified: drawing the part again gives the same lines.
 
 Each part was drawn, rebuilt from the drawing alone, and compared with the original.
 
-| 1,005 generated parts | |
-|:--|--:|
-| Rebuilt exactly (IoU above 0.9999) | 1,003 |
-| Passed the redraw check | 1,002 |
-| Passed the check but wrong | 0 |
-| Median time per part | 0.2 s |
+| | Autodesk parts | Generated parts |
+|:--|--:|--:|
+| Parts | 430 | 1,005 |
+| Rebuilt exactly (IoU above 0.9999) | 312 (73%) | 1,003 (99.8%) |
+| Passed the redraw check | 307 | 1,003 |
+| Passed as the only possible part, but wrong | 0 | 0 |
+| Ran out of time (60 s) | 71 | 0 |
+| Median time per part | 1.2 s | 0.2 s |
 
-These are simple parts from ten families, such as plates with holes, brackets and flanges. They are the easy case, and results on real-world parts have not been measured yet. The result for each part is in [`results/exact_generated_parts.json`](results/exact_generated_parts.json).
+- **Autodesk parts** are every part in one test file of [Zero-To-CAD](https://huggingface.co/datasets/ADSKAILab/Zero-To-CAD-100k). They include cones, spheres, fillets and freeform surfaces. This is not a blind test, because some of these parts were used to find and fix bugs. Of the 237 parts with only flat and cylindrical faces, 221 were rebuilt exactly. For 7 parts the CAD kernel could not compare the two models, so they are not counted as exact, and the "wrong" row leaves them out.
+- **Generated parts** are simple shapes from ten families, such as plates with holes, brackets and flanges. They are the easy case.
+- **Several answers:** three views don't always describe just one part. For 29 of the 307 Autodesk parts that passed, other parts fit the drawing too, or the search stopped before ruling them out.
+
+The result for each part is in [`results/`](results).
 
 ## How it works
 
@@ -32,10 +40,11 @@ These are simple parts from ten families, such as plates with holes, brackets an
 
 If more than one part fits the drawing, the solver returns the others too. If the drawing contradicts itself, it reports the lines that don't fit.
 
-## What it can't do yet
+## What it can and can't do
 
-- **Shapes:** every face must be edge-on in at least one view. That covers extrudes, cuts, holes and rounded edges along the three main directions. Cones, spheres, countersinks and faces tilted in two directions don't work, and fail the check.
-- **Drawings:** the DXF must be to scale, in third-angle layout, with hidden lines on their own layer or linetype. Remove borders, dimensions and notes first. Scans and photos don't work.
+- **Shapes that work:** extrudes, cuts, holes and rounded edges along the three main directions, sloped faces, chamfers, countersinks, cones, spheres, and fillets on turned parts.
+- **Shapes that don't:** freeform surfaces, most fillets that run around corners, and faces tilted in ways the three views don't show edge-on. Parts with many cones often run out of time.
+- **Drawings:** the DXF must be to scale, in third-angle layout (top view above the front view, right view beside it), with hidden lines on their own layer or linetype. Borders, title blocks, dimensions, notes and centre lines are ignored. Scans and photos don't work.
 - **Section views** are not read.
 
 ## Install
@@ -57,6 +66,7 @@ python -m drawing2part plate.dxf
 
 | To do this | Run |
 |:--|:--|
+| Try it in the browser | `streamlit run drawing2part/app/streamlit_app.py` |
 | Repeat the benchmark | `python scripts/evaluate_exact.py data/parts` |
 | Run the tests | `python -m pytest` |
 
