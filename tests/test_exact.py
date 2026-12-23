@@ -1,5 +1,6 @@
 import math
 
+import ezdxf
 import pytest
 from build123d import (
     Axis,
@@ -110,6 +111,41 @@ def test_dxf_round_trip(tmp_path):
     assert answer.verified
     volume = sum(s.volume for s in answer.part.solids())
     assert volume == pytest.approx(40 * 30 * 20 - 10 * math.pi * 16 - 30 * math.pi * 9)
+
+
+def test_dxf_with_border_and_notes(tmp_path):
+    path = tmp_path / "part.dxf"
+    write_dxf(draw(PARTS["blind hole"]), path)
+    doc = ezdxf.readfile(path)
+    space = doc.modelspace()
+    for grow in (30, 34):  # a double border
+        space.add_lwpolyline(
+            [(-20 - grow, -10 - grow), (90 + grow, -10 - grow), (90 + grow, 60 + grow),
+             (-20 - grow, 60 + grow)], close=True,
+        )
+    space.add_lwpolyline([(60, -35), (115, -35), (115, -20), (60, -20)], close=True)
+    space.add_line((60, -28), (115, -28))
+    space.add_text("Plate", dxfattribs={"insert": (62, -26)})
+    doc.layers.add("CENTER")
+    space.add_line((3, -15), (3, 60), {"layer": "CENTER"})
+    space.add_linear_dim(base=(0, -16), p1=(-20, -10), p2=(20, -10)).render()
+    doc.saveas(path)
+    answer = reconstruct(read_dxf(path)).answers[0]
+    assert answer.verified
+    volume = sum(s.volume for s in answer.part.solids())
+    assert volume == pytest.approx(40 * 30 * 20 - 10 * math.pi * 9)
+
+
+def test_dxf_with_views_out_of_line_is_refused(tmp_path):
+    doc = ezdxf.new()
+    for x, y in ((0, 0), (3, 40), (50, 0)):
+        doc.modelspace().add_lwpolyline(
+            [(x, y), (x + 20, y), (x + 20, y + 20), (x, y + 20)], close=True
+        )
+    path = tmp_path / "part.dxf"
+    doc.saveas(path)
+    with pytest.raises(ValueError, match="line up"):
+        read_dxf(path)
 
 
 def test_script_builds_the_same_part():

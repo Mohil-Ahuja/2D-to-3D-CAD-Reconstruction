@@ -97,18 +97,25 @@ class PrismTable:
             or (gain[:, j] > 0).any() != (gain[:, j - 1] > 0).any()
             or not strict
         ]
-        best = (0.0, None)
-        for a, i in enumerate(changes):
-            region = np.ones(len(atoms), bool)
-            covered = np.zeros(len(atoms))
-            for low, high in zip(changes[a:], changes[a + 1:]):
-                region &= full[:, low:high].all(axis=1)
-                covered += gain[:, low:high].sum(axis=1)
-                chosen = region if strict else covered > 0
-                value = covered[chosen].sum()
-                if value > best[0] * (1 + 1e-9):
-                    best = (value, (chosen.copy(), i, high))
-        return best
+        bounds = np.array(changes)
+        amount = np.add.reduceat(gain, bounds[:-1], axis=1)
+        free = np.logical_and.reduceat(full, bounds[:-1], axis=1)
+        useful = np.flatnonzero((amount > 0).any(axis=1))
+        some, open_ = amount[useful], free[useful]
+        best, found = 0.0, None
+        for a in range(len(changes) - 1):
+            covered = np.cumsum(some[:, a:], axis=1)
+            if strict:
+                covered = covered * np.logical_and.accumulate(open_[:, a:], axis=1)
+            values = np.maximum(covered, 0).sum(axis=0)
+            n = int(np.argmax(values > values.max() * (1 - 1e-9)))
+            if values[n] > best * (1 + 1e-9):
+                best, found = float(values[n]), (a, a + n + 1)
+        if found is None:
+            return 0.0, None
+        a, b = found
+        chosen = free[:, a:b].all(axis=1) if strict else amount[:, a:b].sum(axis=1) > 0
+        return best, (chosen, changes[a], changes[b])
 
     def mask(self, choice):
         region, i, j = choice
@@ -450,8 +457,10 @@ class Planner:
         starts += [[(ADD, a), (KEEP, b)] for a in hulls for b in hulls if a is not b]
         starts.append([(ADD, hulls[0]), (KEEP, hulls[1]), (KEEP, hulls[2])])
         around = [(t, t.hull(self.target)) for t in self.turned]
-        starts += [[(ADD, a)] for a in around if a[1].any()]
-        starts += [[(ADD, h), (KEEP, a)] for a in around[:4] if a[1].any() for h in hulls]
+        around = [(self.volume[self._mask(a)].sum(), n, a) for n, a in enumerate(around)]
+        around = [a for size, _, a in sorted(around, reverse=True)[:4] if size > 0]
+        starts += [[(ADD, a)] for a in around]
+        starts += [[(ADD, h), (KEEP, a)] for a in around for h in hulls]
         runs, most = [], 60
         for blocks in (False, True):
             if blocks and most <= 12:

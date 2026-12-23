@@ -75,6 +75,19 @@ class Piece:
             return not self.rising
         return v > self.at(0, u)
 
+    def mask(self, us, vs):
+        """`above` for every point of a grid."""
+        c = self.curve
+        if isinstance(c, Arc):
+            h = np.sqrt(np.maximum(0.0, c.radius**2 - (us - c.center[0]) ** 2))
+            at = c.center[1] + (h if self.upper else -h)
+        else:
+            at = c.p[1] + (c.q[1] - c.p[1]) * (us - c.p[0]) / (c.q[0] - c.p[0])
+        table = vs[None, :] > at[:, None]
+        table[us <= self.lo[0]] = self.rising
+        table[us >= self.hi[0]] = not self.rising
+        return table
+
 
 def _crossings(a, b, tol):
     """Points where two curves meet, ends included."""
@@ -157,7 +170,7 @@ def _is_straight(curve, tol):
     )
 
 # Where to look for neighbours across a grid plane, as fractions of a box.
-FEW = (0.0317, 0.2681, 0.5119, 0.7643, 0.9703), (0.0409, 0.2333, 0.4871, 0.7727, 0.9587)
+FEW = [[0.0317, 0.2681, 0.5119, 0.7643, 0.9703], [0.0409, 0.2333, 0.4871, 0.7727, 0.9587]]
 MANY = [[(n + shift) / 16 for n in range(16)] for shift in (0.507, 0.451)]
 
 
@@ -167,6 +180,7 @@ class ViewGrid:
     def __init__(self, view, curves, grid, tol, round_edges=(), freeform=()):
         self.view, self.tol, self.freeform = view, tol, freeform
         self.lines = (grid[view.u], grid[view.v])
+        self.known = {}  # point -> its box and signature
         self.pieces = defaultdict(list)  # box -> pieces
         # walls[a][i, k]: what is drawn on grid line i of axis a, interval k.
         self.walls = (defaultdict(int), defaultdict(int))
@@ -300,7 +314,14 @@ class ViewGrid:
     def signature(self, box, u, v):
         """Which side of each piece in the box a point is on."""
         pieces = self.pieces.get(box)
-        return tuple(p.above(u, v) for p in pieces if p.extruded) if pieces else ()
+        if not pieces:
+            return ()
+        # Many points in space share a place in the view.
+        known = self.known.get((u, v))
+        if known is None or known[0] != box:
+            known = box, tuple(p.above(u, v) for p in pieces if p.extruded)
+            self.known[u, v] = known
+        return known[1]
 
     def region(self, u, v):
         """The box and signature at a point, or None outside the grid."""
@@ -475,7 +496,17 @@ class Cells:
 
     @functools.cached_property
     def _busy_columns(self):
-        return {(v.name, box[v.u], box[v.v]) for box in self.crossed for v in VIEWS}
+        """The slanted surfaces behind each box of each view that has any."""
+        found = {}
+        for box, surfaces in self.crossed.items():
+            for v in VIEWS:
+                here = found.setdefault((v.name, box[v.u], box[v.v]), {})
+                here.update((id(s), s) for s in surfaces)
+        return {column: list(here.values()) for column, here in found.items()}
+
+    def surfaces(self, view, u, v):
+        """The round and tilted faces that a line of sight through a box may meet."""
+        return self._busy_columns.get((view.name, u, v), ())
 
     def key(self, point):
         """The cell that holds a point, or None outside the drawing."""
@@ -552,23 +583,8 @@ class Cells:
                 for a in range(3)
             ]
             full = tuple(len(t) for t in ticks)
-            masks = []  # (view or None, which samples are on the far side)
-            for g in crowded:
-                u, v = g.view.u, g.view.v
-                place = [1, 1, 1]
-                place[u], place[v] = full[u], full[v]
-                for piece in g.pieces[box[u], box[v]]:
-                    if piece.extruded:
-                        table = np.array([[piece.above(x, y) for y in ticks[v]] for x in ticks[u]])
-                        # The first axis of a view always comes first in space as well.
-                        masks.append((g, np.broadcast_to(table.reshape(place), full), piece))
-            for r in rings:
-                masks.append((None, r.mask(ticks), r))
-            code = np.zeros(full, int)
-            for _, mask, _ in masks:
-                code = code * 2 + mask
-                if code.max() > 2**40:
-                    code = np.unique(code, return_inverse=True)[1].reshape(full)
+            masks = self._masks(box, ticks)
+            code = _code(masks, full)
             _, where, counts = np.unique(code, return_index=True, return_counts=True)
             for spot, count in zip(where, counts):
                 index = np.unravel_index(spot, full)
@@ -584,6 +600,23 @@ class Cells:
             if self.void[key[0]]:
                 self.union(None, key)
             self.find(key)
+
+    def _masks(self, box, ticks):
+        """Per surface in a box: (view or None, which points are on one side, surface)."""
+        full = tuple(len(t) for t in ticks)
+        masks = []
+        for g in self.views:
+            u, v = g.view.u, g.view.v
+            place = [1, 1, 1]
+            place[u], place[v] = full[u], full[v]
+            for piece in g.pieces.get((box[u], box[v]), ()):
+                if piece.extruded:
+                    # The first axis of a view always comes first in space as well.
+                    table = piece.mask(ticks[u], ticks[v]).reshape(place)
+                    masks.append((g, np.broadcast_to(table, full), piece))
+        for r in self.crossed[box]:
+            masks.append((None, r.mask(ticks), r))
+        return masks
 
     def _find_creases(self, masks, ticks, width):
         """Note where two surfaces cross away from every grid line and drawn curve."""
@@ -674,7 +707,7 @@ class Cells:
                             drawn &= g.walls[side].get((i, index[other]), 0) > 0
                         if drawn:
                             continue
-                        point, sides = [0.0] * 3, []
+                        sides = []
                         for n in (i - 1, i):
                             box = tuple({**index, axis: n}[a] for a in range(3))
                             if not 0 <= n < self.shape[axis]:
@@ -686,16 +719,32 @@ class Cells:
                         if len(sides) == 2:
                             self.union(*sides)
                             continue
-                        many = any(
-                            tuple({**index, axis: n}[a] for a in range(3)) in self.busy
-                            for n in (i - 1, i)
-                        )
-                        for fj in MANY[0] if many else FEW[0]:
-                            for fk in MANY[1] if many else FEW[1]:
-                                for a, n, f in ((first, j, fj), (second, k, fk)):
-                                    low, high = self.grid[a][n], self.grid[a][n + 1]
-                                    point[a] = low + (high - low) * f
-                                point[axis] = at - nudge
-                                before = self.key(point)
-                                point[axis] = at + nudge
-                                self.union(before, self.key(point))
+                        boxes = [tuple({**index, axis: n}[a] for a in range(3)) for n in (i - 1, i)]
+                        spots = MANY if self.busy.intersection(boxes) else FEW
+                        ticks, masks = [None] * 3, []
+                        for a, n, spread in ((first, j, spots[0]), (second, k, spots[1])):
+                            low, high = self.grid[a][n], self.grid[a][n + 1]
+                            ticks[a] = low + (high - low) * np.array(spread)
+                        for box, side in zip(boxes, (at - nudge, at + nudge)):
+                            if box in self.crossed:
+                                ticks[axis] = np.array([side])
+                                masks += self._masks(box, ticks)
+                        ticks[axis] = np.array([at])
+                        full = tuple(len(t) for t in ticks)
+                        for spot in np.unique(_code(masks, full), return_index=True)[1]:
+                            where = np.unravel_index(spot, full)
+                            point = [float(ticks[a][where[a]]) for a in range(3)]
+                            point[axis] = at - nudge
+                            before = self.key(point)
+                            point[axis] = at + nudge
+                            self.union(before, self.key(point))
+
+
+def _code(masks, shape):
+    """One number per point that tells apart the points on different sides."""
+    code = np.zeros(shape, int)
+    for _, mask, _ in masks:
+        code = code * 2 + mask
+        if code.max() > 2**40:
+            code = np.unique(code, return_inverse=True)[1].reshape(shape)
+    return code

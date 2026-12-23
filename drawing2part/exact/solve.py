@@ -1,6 +1,5 @@
 """Finds which cells are solid so that the part gives exactly the drawing."""
 
-import itertools
 import math
 
 from ortools.sat.python import cp_model
@@ -174,7 +173,7 @@ class Solver:
                     if piece.extruded and piece.spans(side, value):
                         angle = math.atan(piece.slope(side, value) * direction[which])
                         stops.append((piece.at(side, value), angle))
-        for surface in itertools.chain(*cells.rings.values(), cells.slopes):
+        for surface in cells.surfaces(view, *spot[1:]):
             stops += surface.meets(view, point, direction)
         stops.sort()
         place = [0.0] * 3
